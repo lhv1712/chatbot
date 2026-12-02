@@ -1,0 +1,8 @@
+{
+  "base_url": "http://127.0.0.1:8080",
+  "model": "local",
+  "lora": null,
+  "max_tokens": 512,
+  "temperature": 0.3,
+  "timeout": 60
+}

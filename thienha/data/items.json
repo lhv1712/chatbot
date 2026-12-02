@@ -1,0 +1,285 @@
+[
+  {
+    "id": "minh-quang-giap",
+    "name": "Minh Quang giáp",
+    "type": "armor",
+    "rarity": "rare",
+    "description": "Vật phẩm Minh Quang giáp.",
+    "stats": {
+      "def": 18,
+      "hp": 90
+    },
+    "effects": [],
+    "price": 450,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "hoa-truong",
+    "name": "Hỏa trưởng",
+    "type": "misc",
+    "rarity": "rare",
+    "description": "Vật phẩm Hỏa trưởng.",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 30,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "oi-thuong-han-hai",
+    "name": "Đội thương Hãn Hải",
+    "type": "weapon",
+    "rarity": "common",
+    "description": "Vật phẩm Đội thương Hãn Hải.",
+    "stats": {
+      "atk": 8
+    },
+    "effects": [],
+    "price": 120,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "kho-vu-khi",
+    "name": "kho vũ khí",
+    "type": "misc",
+    "rarity": "common",
+    "description": "Vật phẩm kho vũ khí.",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 10,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "kho-luong-thuc",
+    "name": "kho lương thực",
+    "type": "misc",
+    "rarity": "common",
+    "description": "Vật phẩm kho lương thực.",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 10,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "ong-cung-ta-huu-ve-thi-suat-tuong-quan",
+    "name": "Đông Cung tả hữu vệ thị suất tướng quân",
+    "type": "weapon",
+    "rarity": "common",
+    "description": "Vật phẩm Đông Cung tả hữu vệ thị suất tướng quân.",
+    "stats": {
+      "atk": 8
+    },
+    "effects": [],
+    "price": 120,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "con-chau-ly-hieu-cung",
+    "name": "con cháu Lý Hiếu Cung",
+    "type": "weapon",
+    "rarity": "common",
+    "description": "Vật phẩm con cháu Lý Hiếu Cung.",
+    "stats": {
+      "atk": 8
+    },
+    "effects": [],
+    "price": 120,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "no-ban-lien-thanh",
+    "name": "nỏ bắn liên thanh",
+    "type": "misc",
+    "rarity": "common",
+    "description": "Vật phẩm nỏ bắn liên thanh.",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 10,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "luong-trung",
+    "name": "Lương Trung",
+    "type": "misc",
+    "rarity": "common",
+    "description": "Vật phẩm Lương Trung.",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 10,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "thuong-tao",
+    "name": "Thương Tào",
+    "type": "weapon",
+    "rarity": "common",
+    "description": "Vật phẩm Thương Tào.",
+    "stats": {
+      "atk": 8
+    },
+    "effects": [],
+    "price": 120,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "no-ten",
+    "name": "nỏ tên",
+    "type": "misc",
+    "rarity": "common",
+    "description": "Vật phẩm nỏ tên.",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 10,
+    "stackable": false,
+    "source": "canonical"
+  },
+  {
+    "id": "vu-khi-lanh-tieu-chuan",
+    "name": "Vũ khí lạnh tiêu chuẩn",
+    "type": "weapon",
+    "rarity": "common",
+    "description": "Vũ khí lạnh tiêu chuẩn: Hoành đao (đặc trưng của quân đội Tùy - Đường), trường thương, kích, cung nỏ và khiên chắn dùng cho bộ binh lẫn kỵ binh.",
+    "stats": {
+      "atk": 8
+    },
+    "effects": [],
+    "price": 120,
+    "stackable": false,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "no-cai-tien-cong-thanh-khi",
+    "name": "Nỏ cải tiến & Công thành khí",
+    "type": "weapon",
+    "rarity": "rare",
+    "description": "Nỏ cải tiến & Công thành khí: Các loại liên châu nỏ, nỏ bắn đá (máy bắn đá), xe xung thành, thang mây được cải tiến cơ cấu cơ học để tăng tầm bắn và sức công phá trong các trận vây thành.",
+    "stats": {
+      "atk": 24
+    },
+    "effects": [],
+    "price": 360,
+    "stackable": false,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "hoa-khi-so-khai",
+    "name": "Hỏa khí sơ khai",
+    "type": "weapon",
+    "rarity": "rare",
+    "description": "Hỏa khí sơ khai: Thuốc nổ đen, hỏa tiễn, bom lửa và các loại dầu hỏa dùng trong hỏa công, thủ thành hoặc thủy chiến.",
+    "stats": {
+      "atk": 24
+    },
+    "effects": [],
+    "price": 360,
+    "stackable": false,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "minh-quang-khai-trong-giap",
+    "name": "Minh Quang Khải & Trọng Giáp",
+    "type": "armor",
+    "rarity": "rare",
+    "description": "Minh Quang Khải & Trọng Giáp: Các bộ giáp sắt tinh xảo trang bị cho lực lượng tinh nhuệ và kỵ binh nặng, giúp tăng khả năng sinh tồn trong các trận giáp lá cà đẫm máu.",
+    "stats": {
+      "def": 18,
+      "hp": 90
+    },
+    "effects": [],
+    "price": 450,
+    "stackable": false,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "trang-bi-ky-binh",
+    "name": "Trang bị kỵ binh",
+    "type": "armor",
+    "rarity": "rare",
+    "description": "Trang bị kỵ binh: Yên ngựa, bàn đạp đôi và móng ngựa sắt giúp tối ưu hóa sức mạnh xung kích của kỵ binh.",
+    "stats": {
+      "def": 18,
+      "hp": 90
+    },
+    "effects": [],
+    "price": 450,
+    "stackable": false,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "binh-phu-ho-phu",
+    "name": "Binh phù & Hổ phù",
+    "type": "token",
+    "rarity": "common",
+    "description": "Binh phù & Hổ phù: Tín vật bằng đồng hoặc ngọc dùng để điều động binh mã của triều đình và các lộ quân phiệt.",
+    "stats": {
+      "leadership": 5
+    },
+    "effects": [],
+    "price": 200,
+    "stackable": false,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "thanh-chi-mat-thu",
+    "name": "Thánh chỉ & Mật thư",
+    "type": "token",
+    "rarity": "common",
+    "description": "Thánh chỉ & Mật thư: Các văn thư đóng ấn triều đình dùng trong đấu tranh chính trị, ly gián và tình báo giữa các thế lực (như Dương Nguyên Khánh, Lý Thế Dân, Vương Thế Sung, Đậu Kiến Đức).",
+    "stats": {
+      "leadership": 5
+    },
+    "effects": [],
+    "price": 200,
+    "stackable": false,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "luong-thao-quan-nhu",
+    "name": "Lương thảo & Quân nhu",
+    "type": "logistics",
+    "rarity": "common",
+    "description": "Lương thảo & Quân nhu: Yếu tố sống còn quyết định thành bại của các chiến dịch lớn, bao gồm lương khô, muối sắt, thuốc trị thương (kim sang dược).",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 20,
+    "stackable": true,
+    "source": "VAT PHAM.txt"
+  },
+  {
+    "id": "tien-te-tai-nguyen",
+    "name": "Tiền tệ & Tài nguyên",
+    "type": "logistics",
+    "rarity": "common",
+    "description": "Tiền tệ & Tài nguyên: Tiền đồng (Ngũ Thù tiền), vàng bạc, lụa là và đặc biệt là mỏ sắt, mỏ muối dùng để nuôi quân và đúc binh khí.",
+    "stats": {
+      "hp": 10
+    },
+    "effects": [],
+    "price": 20,
+    "stackable": true,
+    "source": "VAT PHAM.txt"
+  }
+]

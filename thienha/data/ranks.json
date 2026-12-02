@@ -1,0 +1,4121 @@
+{
+  "systems": [
+    {
+      "id": "quan-che-nha-minh",
+      "name": "Quan chế nhà Minh",
+      "category": "civil",
+      "groups": [
+        {
+          "id": "tuoc-hieu",
+          "name": "Tước hiệu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ngoai-thich",
+          "name": "Ngoại thích",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "cong",
+          "name": "Công",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "hau",
+          "name": "Hầu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ba",
+          "name": "Bá",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "quan-cong",
+          "name": "Quận công",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "quan-hau",
+          "name": "Quận hầu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "quan-ba",
+          "name": "Quận bá",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "huyen-tu",
+          "name": "Huyện tử",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "huyen-nam",
+          "name": "Huyện nam",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "hoang-than",
+          "name": "Hoàng thân",
+          "type": "group",
+          "duties": "Theo Minh chế, con trưởng của Vương là Thế tử (世子), cháu trưởng là Thế tôn (世孙). Con trai khác phong Quận vương, con trưởng quận vương là Trưởng tử. Minh Thành Tổ ban đầu được phong Yên vương (燕王), con trưởng của ông, Chu Cao Xí (tức Minh Nhân Tông) phong là Yên thế tử (燕世子), còn con trai thứ, Chu Cao Hú phong làm Cao Dương quận vương.",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "phu-giup-trong-cung",
+          "name": "Phụ giúp trong cung",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-nhan-phu",
+          "name": "Tông Nhân Phủ",
+          "type": "group",
+          "duties": "Tông Nhân phủ cơ quan được thành lập vào năm Hồng Vũ thứ 3 (1370) bởi Minh Thái Tổ với tên gọi Đại Tông Chính viện [大宗正院]. Sang năm Hồng Vũ thứ 22 (1389), chính thức đổi tên thành [Tông Nhân phủ]. Đây là nơi phụ trách quản lý danh sách tông tộc chín đời của Hoàng đế nhà Minh, đúng hạn bổ sung ghi chép phổ hệ của Đế vương, ghi chép trai gái đích thứ trong gia đình các tông thất, danh xưng phong hiệu, tự chức tập vị, năm sinh mất, việc cưới gả, an táng, ... tất cả mọi việc liên quan. Phàm là tông thất có việc thỉnh cầu, đều do Tông nhân phủ trình báo lên Hoàng đế, lại tiến cử hiền tài, ghi chép thành công thất bại đều do Tông nhân phủ ghi chép.",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tong-nhan-lenh",
+              "name": "Tông Nhân lệnh",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhất phẩm",
+              "note": "Tông Nhân phủ",
+              "parent": "tong-nhan-phu"
+            },
+            {
+              "id": "ta-tong-chinh",
+              "name": "Tả Tông chính",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhất phẩm",
+              "note": "Tông Nhân phủ",
+              "parent": "tong-nhan-phu"
+            },
+            {
+              "id": "huu-tong-chinh",
+              "name": "Hữu Tông chính",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhất phẩm",
+              "note": "Tông Nhân phủ",
+              "parent": "tong-nhan-phu"
+            },
+            {
+              "id": "ta-tong-nhan",
+              "name": "Tả Tông nhân",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhất phẩm",
+              "note": "Tông Nhân phủ",
+              "parent": "tong-nhan-phu"
+            },
+            {
+              "id": "huu-tong-nhan",
+              "name": "Hữu Tông nhân",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhất phẩm",
+              "note": "Tông Nhân phủ",
+              "parent": "tong-nhan-phu"
+            },
+            {
+              "id": "kinh-lich",
+              "name": "Kinh lịch",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": "Tông Nhân phủ kinh lịch ty",
+              "parent": "tong-nhan-phu"
+            }
+          ]
+        },
+        {
+          "id": "tam-cong",
+          "name": "Tam công",
+          "type": "group",
+          "duties": "Tam công, tức danh xưng bao gồm ba chức vị Thái sư, Thái phó và Thái bảo thời Minh, hàm Chính nhất phẩm; phụ trách phụ giúp Hoàng đế xử lý những quốc sự quan trọng, địa vị cực cao. Năm Hồng Vũ thứ 3 (1370), Minh Thái Tổ Chu Nguyên Chương phong Lý Thiện Trường làm Thái sư, Từ Đạt làm Thái phó, Thường Ngộ Xuân làm Thái bảo. Đến thời Kiến Văn, Tam công bị hủy bỏ. Thẳng đến năm Vĩnh Lạc thứ 20 (1422), Minh Thành Tổ Chu Đệ cho khôi phục Tam công nhưng không còn là chức quan thực thụ. Năm Tuyên Đức thứ 3, Minh Tuyên Tông phong Anh Quốc công Trương Phụ làm Thái sư, Kiềm Quốc công Mộc Thạnh làm Thái phó, Trần Mậu làm Thái bảo, lúc bấy giờ, Tam công là chức quan có thực quyền. Tuy nhiên từ sau thời Tuyên Đức, Chính Thống, Tam công trở thành chức suông, làm hàm ban tặng cho các văn võ đại thần có công.[1]",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "thai-su",
+              "name": "Thái sư",
+              "type": "office",
+              "quantity": "1 / Không giới hạn",
+              "rank": "Chính nhất phẩm",
+              "note": null,
+              "parent": "tam-cong"
+            },
+            {
+              "id": "thai-pho",
+              "name": "Thái phó",
+              "type": "office",
+              "quantity": "1 / Không giới hạn",
+              "rank": "Chính nhất phẩm",
+              "note": null,
+              "parent": "tam-cong"
+            },
+            {
+              "id": "thai-bao",
+              "name": "Thái bảo",
+              "type": "office",
+              "quantity": "1 / Không giới hạn",
+              "rank": "Chính nhất phẩm",
+              "note": null,
+              "parent": "tam-cong"
+            }
+          ]
+        },
+        {
+          "id": "tam-co",
+          "name": "Tam cô",
+          "type": "group",
+          "duties": "Tam cô, hay Tam thiếu, là danh xưng chung của Thiếu sư, Thiếu phó và Thiếu bảo của nhà Minh, Tòng nhất phẩm; phụ trách phụ giúp Hoàng đế xử lý những quốc sự quan trọng, chức vụ quan trọng. Năm Hồng Vũ thứ 3 (1370), Minh Thải Tổ Chu Nguyên Chương thiết lập Thiếu sư, Thiếu phó và Thiếu bảo nhưng chưa định phong ai. Đến thời Kiến Văn, Tam cô bị hủy bỏ. Thẳng đến năm Vĩnh Lạc thứ 20 (1422), Minh Thành Tổ Chu Đệ cho khôi phục Tam cô nhưng không còn là chức quan thực thụ. Năm Tuyên Đức thứ 3, Minh Tuyên Tông phong Kiển Nghĩa làm Thiếu sư, Dương Sĩ Kỳ làm Thiếu phó, Hạ Nguyên Cát làm Thiếu bảo, Tam cô là chức quan có thực quyền. Tuy nhiên từ sau thời Tuyên Đức, Chính Thống, Tam cô trở thành chức suông, làm hàm ban tặng cho các văn võ đại thần có công.[1]",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "thieu-su",
+              "name": "Thiếu sư",
+              "type": "office",
+              "quantity": "1 / Không giới hạn",
+              "rank": "Tòng nhất phẩm",
+              "note": null,
+              "parent": "tam-co"
+            },
+            {
+              "id": "thieu-pho",
+              "name": "Thiếu phó",
+              "type": "office",
+              "quantity": "1 / Không giới hạn",
+              "rank": "Tòng nhất phẩm",
+              "note": null,
+              "parent": "tam-co"
+            },
+            {
+              "id": "thieu-bao",
+              "name": "Thiếu bảo",
+              "type": "office",
+              "quantity": "1 / Không giới hạn",
+              "rank": "Tòng nhất phẩm",
+              "note": null,
+              "parent": "tam-co"
+            }
+          ]
+        },
+        {
+          "id": "phu-giup-thai-tu",
+          "name": "Phụ giúp Thái tử",
+          "type": "group",
+          "duties": "Minh triều Thái tử Tam sư, chính là danh xưng chung của Thái tử Thái sư, Thái tử Thái phó và Thái tử Thái bảo thời nhà Minh, Tòng nhất phẩm. Ban đầu, những người đảm nhậm những vị trí này chịu trách nhiệm dạy dỗ cho Thái tử, là phụ thần của Đông cung, về sau đều trở thành chức suông. Năm Hồng Vũ thứ 1 (1368), bởi vì Minh Thái Tổ Chu Nguyên Chương thường xuyên phải thân chinh, cân nhắc lúc Thái tử giám quốc, tái thiết chế độ quan viên, sẽ xảy ra hiềm khích, liền lệnh cho mệnh thần triều đình chiếu cố mọi việc trong Đông cung, nhưng chưa có chức vụ Thái tử Tam sư.",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thai-tu-tam-su",
+          "name": "Thái tử Tam sư",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "thai-tu-thai-su",
+              "name": "Thái tử Thái sư",
+              "type": "office",
+              "quantity": "Không giới hạn",
+              "rank": "Tòng nhất phẩm",
+              "note": null,
+              "parent": "thai-tu-tam-su"
+            },
+            {
+              "id": "thai-tu-thai-pho",
+              "name": "Thái tử Thái phó",
+              "type": "office",
+              "quantity": "Không giới hạn",
+              "rank": "Tòng nhất phẩm",
+              "note": null,
+              "parent": "thai-tu-tam-su"
+            },
+            {
+              "id": "thai-tu-thai-bao",
+              "name": "Thái tử Thái bảo",
+              "type": "office",
+              "quantity": "Không giới hạn",
+              "rank": "Tòng nhất phẩm",
+              "note": null,
+              "parent": "thai-tu-tam-su"
+            }
+          ]
+        },
+        {
+          "id": "thai-tu-tam-thieu",
+          "name": "Thái tử Tam thiếu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "thai-tu-thieu-su",
+              "name": "Thái tử Thiếu sư",
+              "type": "office",
+              "quantity": "Không giới hạn",
+              "rank": "Chính nhị phẩm",
+              "note": null,
+              "parent": "thai-tu-tam-thieu"
+            },
+            {
+              "id": "thai-tu-thieu-pho",
+              "name": "Thái tử Thiếu phó",
+              "type": "office",
+              "quantity": "Không giới hạn",
+              "rank": "Chính nhị phẩm",
+              "note": null,
+              "parent": "thai-tu-tam-thieu"
+            },
+            {
+              "id": "thai-tu-thieu-bao",
+              "name": "Thái tử Thiếu bảo",
+              "type": "office",
+              "quantity": "Không giới hạn",
+              "rank": "Chính nhị phẩm",
+              "note": null,
+              "parent": "thai-tu-tam-thieu"
+            }
+          ]
+        },
+        {
+          "id": "chiem-su-phu",
+          "name": "Chiêm sự phủ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chiem-su-phu",
+          "name": "Chiêm sự phủ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "chiem-su",
+              "name": "Chiêm sự",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính tam phẩm",
+              "note": null,
+              "parent": "chiem-su-phu"
+            },
+            {
+              "id": "thieu-chiem-su",
+              "name": "Thiếu chiêm sự",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính tứ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu"
+            },
+            {
+              "id": "phu-thua",
+              "name": "Phủ thừa",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": null,
+              "parent": "chiem-su-phu"
+            },
+            {
+              "id": "chu-bo",
+              "name": "Chủ bộ",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng thất phẩm",
+              "note": "Chiêm sự phủ Chủ bộ thính",
+              "parent": "chiem-su-phu"
+            },
+            {
+              "id": "luc-su",
+              "name": "Lục sự",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính cửu phẩm",
+              "note": null,
+              "parent": "chiem-su-phu"
+            },
+            {
+              "id": "thong-su-xa-nhan",
+              "name": "Thông sự xá nhân",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng cửu phẩm",
+              "note": null,
+              "parent": "chiem-su-phu"
+            }
+          ]
+        },
+        {
+          "id": "chiem-su-phu-ta-xuan-phuong",
+          "name": "Chiêm sự phủ Tả xuân phường",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "dai-hoc-si",
+              "name": "Đại học sĩ",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            },
+            {
+              "id": "ta-thu-su",
+              "name": "Tả Thứ sử",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            },
+            {
+              "id": "ta-du-duc",
+              "name": "Tả Dụ đức",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng ngũ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            },
+            {
+              "id": "ta-trung-duan",
+              "name": "Tả Trung Duẫn",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            },
+            {
+              "id": "ta-tan-thien",
+              "name": "Tả Tán thiện",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng lục phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            },
+            {
+              "id": "ta-ti-truc-lang",
+              "name": "Tả ti Trực lang",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng lục phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            },
+            {
+              "id": "ta-thanh-ky-lang",
+              "name": "Tả thanh Kỷ lang",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng bát phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            },
+            {
+              "id": "ta-ti-gian",
+              "name": "Tả ti gián",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng cửu phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ta-xuan-phuong"
+            }
+          ]
+        },
+        {
+          "id": "chiem-su-phu-huu-xuan-phuong",
+          "name": "Chiêm sự phủ Hữu xuân phường",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "dai-hoc-si",
+              "name": "Đại học sĩ",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            },
+            {
+              "id": "huu-thu-su",
+              "name": "Hữu Thứ sử",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            },
+            {
+              "id": "huu-du-duc",
+              "name": "Hữu Dụ đức",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng ngũ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            },
+            {
+              "id": "huu-trung-duan",
+              "name": "Hữu Trung Duẫn",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            },
+            {
+              "id": "huu-tan-thien",
+              "name": "Hữu Tán thiện",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng lục phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            },
+            {
+              "id": "huu-ti-truc-lang",
+              "name": "Hữu ti Trực lang",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng lục phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            },
+            {
+              "id": "huu-thanh-ky-lang",
+              "name": "Hữu thanh Kỷ lang",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng bát phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            },
+            {
+              "id": "huu-ti-gian",
+              "name": "Hữu ti gián",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng cửu phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-huu-xuan-phuong"
+            }
+          ]
+        },
+        {
+          "id": "chiem-su-phu-ti-kinh-cuc",
+          "name": "Chiêm sự phủ Ti kinh cục",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tien-ma",
+              "name": "Tiển mã",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng ngũ phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ti-kinh-cuc"
+            },
+            {
+              "id": "giao-thu",
+              "name": "Giáo thư",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính cửu phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ti-kinh-cuc"
+            },
+            {
+              "id": "chinh-tu",
+              "name": "Chính tự",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Tòng cửu phẩm",
+              "note": null,
+              "parent": "chiem-su-phu-ti-kinh-cuc"
+            }
+          ]
+        },
+        {
+          "id": "thai-y-vien",
+          "name": "Thái y viện",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thai-y-vien",
+          "name": "Thái y viện",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "vien-su",
+              "name": "Viện sử",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": null,
+              "parent": "thai-y-vien"
+            },
+            {
+              "id": "vien-phan",
+              "name": "Viện phán",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": null,
+              "parent": "thai-y-vien"
+            },
+            {
+              "id": "ngu-y",
+              "name": "Ngự y",
+              "type": "office",
+              "quantity": "10",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "thai-y-vien"
+            }
+          ]
+        },
+        {
+          "id": "thai-y-vien-sinh-duoc-kho",
+          "name": "Thái y viện Sinh dược khố",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "dai-su",
+              "name": "Đại sử",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Không phẩm hàm",
+              "note": null,
+              "parent": "thai-y-vien-sinh-duoc-kho"
+            },
+            {
+              "id": "pho-su",
+              "name": "Phó sử",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Không phẩm hàm",
+              "note": null,
+              "parent": "thai-y-vien-sinh-duoc-kho"
+            }
+          ]
+        },
+        {
+          "id": "thai-y-vien-hue-dan-duoc-cuc",
+          "name": "Thái y viện Huệ dân dược cục",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "dai-su",
+              "name": "Đại sử",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Không phẩm hàm",
+              "note": null,
+              "parent": "thai-y-vien-hue-dan-duoc-cuc"
+            },
+            {
+              "id": "pho-su",
+              "name": "Phó sử",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Không phẩm hàm",
+              "note": null,
+              "parent": "thai-y-vien-hue-dan-duoc-cuc"
+            }
+          ]
+        },
+        {
+          "id": "nu-quan",
+          "name": "Nữ quan",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "xem-them-nu-quan",
+          "name": "Xem thêm: Nữ quan",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thuong-cung-cuc",
+          "name": "Thượng cung cục",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "thuong-cung",
+              "name": "Thượng cung",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính ngũ phẩm",
+              "note": "Chịu tránh nhiệm dẫn đường cho Trung cung. Quản lý việc xuất nạp văn tịch của lục cục.",
+              "parent": "thuong-cung-cuc"
+            }
+          ]
+        },
+        {
+          "id": "tu-ki-ty",
+          "name": "Tư Kí ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-ki",
+              "name": "Tư kí",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng ấn. Ghi chép sổ sách việc ra vào của các ty, xem xét và đóng dấu rồi cấp",
+              "parent": "tu-ki-ty"
+            },
+            {
+              "id": "dien-ki",
+              "name": "Điển kí",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-ki-ty"
+            },
+            {
+              "id": "chuong-ki",
+              "name": "Chưởng kí",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-ki-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "6",
+              "rank": null,
+              "note": "Chưởng chấp văn thư",
+              "parent": "tu-ki-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-ngon-ty",
+          "name": "Tư Ngôn ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-ngon",
+              "name": "Tư ngôn",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng quản việc truyền gọi khải tấu. Truyền chỉ cho các Mệnh phụ khi cần triều hạ Trung cung",
+              "parent": "tu-ngon-ty"
+            },
+            {
+              "id": "dien-ngon",
+              "name": "Điển ngôn",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-ngon-ty"
+            },
+            {
+              "id": "chuong-ngon",
+              "name": "Chưởng ngôn",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-ngon-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "4",
+              "rank": null,
+              "note": null,
+              "parent": "tu-ngon-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-bac-ty",
+          "name": "Tư Bạc ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-bac",
+              "name": "Tư bạc",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng quản việc ghi danh, danh tịch, ban thưởng của cung nhân.",
+              "parent": "tu-bac-ty"
+            },
+            {
+              "id": "dien-bac",
+              "name": "Điển bạc",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-bac-ty"
+            },
+            {
+              "id": "chuong-bac",
+              "name": "Chưởng bạc",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-bac-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "6",
+              "rank": null,
+              "note": null,
+              "parent": "tu-bac-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-vi-ty",
+          "name": "Tư Vi ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-vi",
+              "name": "Tư vi",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Phụ trách việc khóa cài các cổng cung cấm.",
+              "parent": "tu-vi-ty"
+            },
+            {
+              "id": "dien-vi",
+              "name": "Điển vi",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-vi-ty"
+            },
+            {
+              "id": "chuong-vi",
+              "name": "Chưởng vi",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-vi-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "4",
+              "rank": null,
+              "note": null,
+              "parent": "tu-vi-ty"
+            }
+          ]
+        },
+        {
+          "id": "thuong-nghi-cuc",
+          "name": "Thượng nghi cục",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "thuong-nghi",
+              "name": "Thượng nghi",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính ngũ phẩm",
+              "note": "Chưởng quản lễ nghi, quản lý mọi việc trong cuộc sống hằng ngay",
+              "parent": "thuong-nghi-cuc"
+            },
+            {
+              "id": "dong-su",
+              "name": "Đồng sử",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Quản lý thứ tự đồ ăn tiến vua, ghi chép lại việc hầu hạ của hậu phi.",
+              "parent": "thuong-nghi-cuc"
+            }
+          ]
+        },
+        {
+          "id": "tu-tich-ty",
+          "name": "Tư Tịch ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-tich",
+              "name": "Tư tịch",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Quản lý 4 bộ kinh sách cùng bút viết bàn kỷ.",
+              "parent": "tu-tich-ty"
+            },
+            {
+              "id": "dien-tich",
+              "name": "Điển tịch",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-tich-ty"
+            },
+            {
+              "id": "chuong-tich",
+              "name": "Chưởng tịch",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-tich-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "10",
+              "rank": null,
+              "note": null,
+              "parent": "tu-tich-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-nhac-ty",
+          "name": "Tư Nhạc ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-nhac",
+              "name": "Tư nhạc",
+              "type": "office",
+              "quantity": "4",
+              "rank": "Chính lục phẩm",
+              "note": "Chịu trách nhiệm hướng dẫn Nhạc kỹ Nhạc nhân luyện chuyện đàn hát và kỹ thuật ca múa đánh trống",
+              "parent": "tu-nhac-ty"
+            },
+            {
+              "id": "dien-ngon",
+              "name": "Điển ngôn",
+              "type": "office",
+              "quantity": "4",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-nhac-ty"
+            },
+            {
+              "id": "chuong-ngon",
+              "name": "Chưởng ngôn",
+              "type": "office",
+              "quantity": "4",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-nhac-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "2",
+              "rank": null,
+              "note": null,
+              "parent": "tu-nhac-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-tan-ty",
+          "name": "Tư Tân ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-tan",
+              "name": "Tư tân",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng quản việc tiếp đón khách, triều kiến, thiết yến và ban thưởng.",
+              "parent": "tu-tan-ty"
+            },
+            {
+              "id": "dien-tan",
+              "name": "Điển tân",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-tan-ty"
+            },
+            {
+              "id": "chuong-tan",
+              "name": "Chưởng tân",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-tan-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "2",
+              "rank": null,
+              "note": null,
+              "parent": "tu-tan-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-tan-ty",
+          "name": "Tư Tán ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-tan",
+              "name": "Tư tán",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng quản tiếp đón khách, triều kiến, yến thực, hỗ trợ và dẫn đường cho Đại thần trong triều.",
+              "parent": "tu-tan-ty"
+            },
+            {
+              "id": "dien-tan",
+              "name": "Điển tán",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-tan-ty"
+            },
+            {
+              "id": "chuong-tan",
+              "name": "Chưởng tán",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-tan-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "2",
+              "rank": null,
+              "note": null,
+              "parent": "tu-tan-ty"
+            }
+          ]
+        },
+        {
+          "id": "thuong-phuc-cuc",
+          "name": "Thượng phục cục",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "thuong-phuc",
+              "name": "Thượng phục",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính ngũ phẩm",
+              "note": "Chưởng quản việc cung cấp số lượng y phục và chế tác thải chương; quản lý các đồ đạc như lễ phục, lễ khí, thang mộc của Hoàng đế",
+              "parent": "thuong-phuc-cuc"
+            }
+          ]
+        },
+        {
+          "id": "tu-bao-ty",
+          "name": "Tư Bảo ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-bao",
+              "name": "Tư bảo",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Quản lý các vật bảo như ngọc khắc ngự phù cùng họa phẩm",
+              "parent": "tu-bao-ty"
+            },
+            {
+              "id": "dien-bao",
+              "name": "Điển bảo",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-bao-ty"
+            },
+            {
+              "id": "chuong-bao",
+              "name": "Chưởng bảo",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-bao-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "4",
+              "rank": null,
+              "note": null,
+              "parent": "tu-bao-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-y-ty",
+          "name": "Tư Y ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-y",
+              "name": "Tư y",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng quản y phục, trang sức",
+              "parent": "tu-y-ty"
+            },
+            {
+              "id": "dien-y",
+              "name": "Điển y",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-y-ty"
+            },
+            {
+              "id": "chuong-y",
+              "name": "Chưởng y",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-y-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "4",
+              "rank": null,
+              "note": null,
+              "parent": "tu-y-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-suc-ty",
+          "name": "Tư Sức ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-suc",
+              "name": "Tư sức",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng quản khăn lược, cao mộc.",
+              "parent": "tu-suc-ty"
+            },
+            {
+              "id": "dien-suc",
+              "name": "Điển sức",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-suc-ty"
+            },
+            {
+              "id": "chuong-suc",
+              "name": "Chưởng sức",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-suc-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "2",
+              "rank": null,
+              "note": null,
+              "parent": "tu-suc-ty"
+            }
+          ]
+        },
+        {
+          "id": "tu-truong-ty",
+          "name": "Tư Trượng ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "tu-truong",
+              "name": "Tư trượng",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính lục phẩm",
+              "note": "Chưởng quản nghi vệ.",
+              "parent": "tu-truong-ty"
+            },
+            {
+              "id": "dien-truong",
+              "name": "Điển trượng",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính thất phẩm",
+              "note": null,
+              "parent": "tu-truong-ty"
+            },
+            {
+              "id": "chuong-truong",
+              "name": "Chưởng trượng",
+              "type": "office",
+              "quantity": "2",
+              "rank": "Chính bát phẩm",
+              "note": null,
+              "parent": "tu-truong-ty"
+            },
+            {
+              "id": "nu-su",
+              "name": "Nữ sử",
+              "type": "office",
+              "quantity": "2",
+              "rank": null,
+              "note": null,
+              "parent": "tu-truong-ty"
+            }
+          ]
+        },
+        {
+          "id": "thuong-thuc-cuc",
+          "name": "Thượng thực cục",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "trung-uong",
+          "name": "Trung ương",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "trung-thu-lenh",
+          "name": "Trung thư lệnh",
+          "type": "group",
+          "duties": "Thời kỳ đầu nhà Minh cũng đặt Trung thư tỉnh với Tả Hữu Thừa tướng đứng đầu. Năm Hồng Vũ thứ 13 (1380), Minh Thái Tổ bãi bỏ Trung thư tỉnh, phế chức vụ Thừa tướng, mọi công việc triều chính do Hoàng đế tự quyết. Chế độ Tể tướng bị bãi bỏ từ đây. Sau, Hoàng đế do nhiều công việc nên đặt ra chức vụ Nội các đại học sĩ (内阁大学士) hàm Chính ngũ phẩm, đảm nhận công việc văn thư. Sau do chức vụ này trở nên quan trọng, thành ra Đại học sĩ có thể coi như là đảm nhận công việc của Tể tướng, xưng là Phụ thần (辅臣), làm việc tại Thủ phụ (首辅).",
+          "parent": "quan-che-nha-minh",
+          "offices": [
+            {
+              "id": "ta-thua-tuong",
+              "name": "Tả Thừa tướng",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhất phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "huu-thua-tuong",
+              "name": "Hữu Thừa tướng",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhất phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "binh-chuong-chinh-su",
+              "name": "Bình chương chính sự",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng nhất phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "ta-thua",
+              "name": "Tả thừa",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhị phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "huu-thua",
+              "name": "Hữu thừa",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính nhị phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "tham-tri-chinh-su",
+              "name": "Tham tri chính sự",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng nhị phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "lang-trung",
+              "name": "Lang trung",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": "Trung thư tỉnh Tả ty",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "lang-trung",
+              "name": "Lang trung",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính ngũ phẩm",
+              "note": "Trung thư tỉnh Hữu ty",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "vien-ngoai-lang",
+              "name": "Viên ngoại lang",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính lục phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "do-su",
+              "name": "Đô sự",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính thất phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "kiem-giao",
+              "name": "Kiểm giáo",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Chính thất phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "chieu-ma",
+              "name": "Chiếu ma",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng thất phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            },
+            {
+              "id": "quan-cau",
+              "name": "Quản câu",
+              "type": "office",
+              "quantity": "1",
+              "rank": "Tòng thất phẩm",
+              "note": "Trung thư tỉnh",
+              "parent": "trung-thu-lenh"
+            }
+          ]
+        },
+        {
+          "id": "noi-cac",
+          "name": "Nội các",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "bai-chi-tiet-noi-cac-nha-minh",
+          "name": "Bài chi tiết: Nội các nhà Minh",
+          "type": "group",
+          "duties": "Nội các ban đầu là chỉ cơ cấu tư vấn của hoàng đế, về sau trở thành cơ cấu quyết sách tối cao trên thực tế của triều Minh, địa vị thủ phụ có khi sánh với tể tướng, có quyền \"phiếu nghĩ\". Chu Nguyên Chương sau khi phế bỏ chế độ trung thư tỉnh và thừa tướng, đích thân xử lý chính vụ, có khi bị kiệt sức, do vậy thiết lập chế độ tứ phụ để phụ tá chính sự, song không hiệu quả, đến năm Hồng Vũ thứ mười bảy (1384) thì bãi bỏ. Sau đó, Chu Nguyên Chương mời một số vị hàn lâm học sĩ giúp phụ tá, các quan chức hàn lâm học sĩ này phỏng theo chế độ cũ học sĩ quán các Đường – Tống, được cho là \"Mỗ mỗ điện (các) đại học sĩ\", bậc quan chỉ có chính ngũ phẩm. Đây chính là cơ cấu nội các",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "luc-bo",
+          "name": "Lục bộ",
+          "type": "group",
+          "duties": "Hình, Công, Hộ, Binh, Lại, Lễ bao gồm 1 Thượng thư với hàm chánh nhị phẩm, sau Thị lang gồm hai người với hàm chánh tam phẩm. Dưới nữa là Lang trung hàm chánh ngũ phẩm và Viên ngoại lang hàm tòng ngũ phẩm, Chủ sự chính lục phẩm. Ngoài ra, một số bộ còn có Kiểm hiệu, Trưởng sứ, Phó sứ",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ngoai-tam-giam",
+          "name": "Ngoại tam giám",
+          "type": "group",
+          "duties": "Ngoại tam giám bao gồm Quốc tử giám, Khâm thiên giám, Thượng lâm uyển giám. Khâm thiên giám phụ trách quan trắc chiêm tinh. Quốc tử giám là cơ cấu giáo dục chính thức tối cao, cũng là cơ cấu lãnh đạo quan học toàn quốc, có một tế tửu hàm chính tứ phẩm, một ty nghiệp hàm chính ngũ phẩm, một người giám thừa, năm đại phu, 15 trợ giáo, 10 học chính, 7 học lục, 1 điển bộ, 1 điển tịch, 2 điển soạn. Thượng lâm uyển giám phụ trách quản lý ngự hoa viên, bãi chăn thả và vườn rau của hoàng đế.",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "nhi-thap-tu-nha-mon",
+          "name": "Nhị thập tứ nha môn",
+          "type": "group",
+          "duties": "Nội thập nhị giám là sở quan của hoạn quan, bao gồm ti lễ, nội cung, ngự dụng, ty thiết, ngự mã, thần cung, thượng thiện, thượng bảo, ấn thụ, trực điện, thượng y và đô tri, trong đó ti lễ giám là quan trọng nhất. Thái giám cầm bút viết văn trong thời kỳ hoạn quan chuyên quyền cực đoan còn thay thế hoàng đế phê chuẩn công văn. Ngoài ra, trong cung còn thiết lập 4 ty (tích tân, chung cổ, bảo sao, hỗn đường), 8 cục (binh trượng, ngân tác, hoán y, cân mạo, châm công, nội chức nhiễm, tửu thố diện, ti uyển), hợp thành 24 nha môn nội quan",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-sat-vien",
+          "name": "Đô sát viện",
+          "type": "group",
+          "duties": "Tả Hữu Đô ngự sử (tức là Trưởng quan Đô sát viện):không hạn định; hàm Chính nhị phẩm.",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-lich-1-nguoi-ham-chinh-luc-pham",
+          "name": "Kinh lịch:1 người;hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-su-1-nguoi-ham-chinh-that-pham",
+          "name": "Đô sự:1 người;hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tu-vu-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Tư vụ:1 người;hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "giam-sat-ngu-su-1-nguoi-ham-chinh-that-pham",
+          "name": "Giám sát ngự sử:1 người;hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ngu-tu",
+          "name": "Ngũ tự",
+          "type": "group",
+          "duties": "Gồm 5 tự là Đại lý tự, Thái thường tự, Quang lộc tự, Thái bộc tự và Hồng lô tự. Mỗi tự đều đặt 1 Tự khanh đứng đầu, hàm Chính tam phẩm. Phó là từ 1 tới 2 Tự thiếu khanh hàm chính tứ phẩm và các quan Tự thừa, Giám thừa, Bình sự (Đại lý tự), Hiệp luật lang (Thái thường tự), Chủ bộ giúp việc.",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "han-lam-vien",
+          "name": "Hàn lâm viện",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "han-lam-hoc-si-1-nguoi-ham-chinh-ngu-pham",
+          "name": "Hàn lâm học sĩ:1 người; hàm Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thi-doc-hoc-si-2-nguoi-ham-tong-ngu-pham",
+          "name": "Thị độc học sĩ:2 người; hàm Tòng ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thi-giang-hoc-si-2-nguoi-ham-tong-ngu-pham",
+          "name": "Thị giảng học sĩ:2 người; hàm Tòng ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thi-doc-2-nguoi-ham-chinh-luc-pham",
+          "name": "Thị độc:2 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thi-giang-2-nguoi-ham-chinh-luc-pham",
+          "name": "Thị giảng:2 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ngu-kinh-bac-si-9-nguoi-ham-chinh-bat-pham",
+          "name": "Ngũ kinh bác sĩ:9 người;hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-tich",
+          "name": "Điển tịch",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "khong-muc",
+          "name": "Khổng mục",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "bien-tu",
+          "name": "Biên tu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "vuong-phu-truong-su-ty",
+          "name": "Vương phủ trưởng sứ ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ta-huu-truong-su-1-nguoi-ham-chinh-ngu-pham",
+          "name": "Tả hữu trưởng sứ:1 người; hàm Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-bo-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Điển bộ:1 người; hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tham-ly-chinh-1-nguoi-ham-chinh-luc-pham",
+          "name": "Thẩm lý chính:1 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tham-ly-pho-1-nguoi-ham-chinh-that-pham",
+          "name": "Thẩm lý phó:1 người;hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-thien-chinh-1-nguoi-ham-chinh-bat-pham",
+          "name": "Điển thiện chính:1 người; hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-thien-pho-1-nguoi-ham-tong-bat-pham",
+          "name": "Điển thiện phó:1 người;hàm Tòng bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "phung-tu-chinh-1-nguoi-ham-chinh-bat-pham",
+          "name": "Phụng từ chính:1 người; hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "phung-tu-pho-1-nguoi-ham-tong-bat-pham",
+          "name": "Phụng từ phó:1 người;hàm Tòng bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-nhac-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Điển nhạc:1 người;hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-bao-chinh-1-nguoi-ham-chinh-bat-pham",
+          "name": "Điển bảo chính:1 người; hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-bao-pho-1-nguoi-ham-tong-bat-pham",
+          "name": "Điển bảo phó:1 người;hàm Tòng bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ky-thien-2-nguoi-ham-chinh-luc-pham",
+          "name": "Kỷ thiện:2 người;hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "luong-y-chinh-1-nguoi-ham-chinh-bat-pham",
+          "name": "Lương y chính:1 người; hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "luong-y-pho-1-nguoi-ham-tong-bat-pham",
+          "name": "Lương y phó:1 người;hàm Tòng bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-nghi-chinh-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Điển nghi chính:1 người; hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-nghi-pho-1-nguoi-ham-tong-cuu-pham",
+          "name": "Điển nghi phó:1 người;hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "cong-chinh-1-nguoi-ham-chinh-bat-pham",
+          "name": "Công chính:1 người;hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "cong-pho-1-nguoi-ham-tong-bat-pham-sau-phe-bo",
+          "name": "Công phó:1 người;hàm Tòng bát phẩm. Sau phế bỏ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ban-doc-1-nguoi-ham-tong-cuu-pham",
+          "name": "Bạn độc:1 người; hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "giao-du-vo-han-dinh-ham-tong-cuu-pham",
+          "name": "Giáo dụ:vô hạn định;hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dan-le-xa-2-nguoi-vo-nhap-luu",
+          "name": "Dẫn lễ xả:2 người;Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thuong-dai-su-1-nguoi-vo-nhap-luu",
+          "name": "Thương đại sứ:1 người;Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thuong-pho-dai-su-1-nguoi-vo-nhap-luu-sau-phe-bo",
+          "name": "Thương phó đại sứ:1 người;Vô nhập lưu. Sau phế bỏ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kho-dai-su-1-nguoi-vo-nhap-luu",
+          "name": "Khố đại sứ:1 người;Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kho-pho-dai-su-1-nguoi-vo-nhap-luu-sau-phe-bo",
+          "name": "Khố phó đại sứ:1 người;Vô nhập lưu. Sau phế bỏ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thuong-bao-ty",
+          "name": "Thượng bảo ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "khanh-1-nguoi-ham-chinh-ngu-pham",
+          "name": "Khanh: 1 người; hàm Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thieu-khanh-1-nguoi-ham-tong-ngu-pham",
+          "name": "Thiếu khanh: 1 người; hàm Tòng ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ty-thua-3-nguoi-ham-chinh-luc-pham",
+          "name": "Ty thừa: 3 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ngu-thanh-binh-ma-chi-huy-su",
+          "name": "Ngũ thành binh mã chỉ huy sứ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chi-huy-1-nguoi-noi-ham-chinh-luc-pham",
+          "name": "Chỉ huy: 1 người/nơi; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "pho-chi-huy-1-nguoi-noi-ham-tong-luc-pham",
+          "name": "Phó chỉ huy: 1 người/nơi; hàm Tòng lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "lai-muc-1-nguoi-noi-vo-nhap-luu",
+          "name": "Lại mục: 1 người/nơi;Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thuan-thien-phu-va-ung-thien-phu",
+          "name": "Thuận thiên phủ và Ứng Thiên Phủ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "phu-doan-1-nguoi-ham-chinh-tam-pham",
+          "name": "Phủ doãn: 1 người; hàm Chính tam phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "phu-thua-1-nguoi-ham-chinh-tu-pham",
+          "name": "Phủ thừa: 1 người; hàm Chính tứ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-trung-1-nguoi-ham-chinh-ngu-pham",
+          "name": "Trị trung: 1 người; hàm Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thieu-doan-1-nguoi-ham-chinh-luc-pham",
+          "name": "Thiếu doãn: 1 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thong-phan-3-nguoi-ham-chinh-luc-pham",
+          "name": "Thông phán:3 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thoi-quan-1-nguoi-ham-tong-luc-pham",
+          "name": "Thôi quan: 1 người; hàm Tòng lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "nho-hoc-giao-du-1-nguoi-ham-tong-cuu-pham",
+          "name": "Nho học giáo dụ: 1 người; hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "huan-dao-1-nguoi-vo-nhap-luu",
+          "name": "Huấn đạo: 1 người; Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-lich-1-nguoi-ham-tong-that-pham",
+          "name": "Kinh lịch: 1 người; hàm Tòng thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-su-1-nguoi-ham-tong-bat-pham",
+          "name": "Tri sự: 1 người; hàm Tòng bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dia-phuong",
+          "name": "Địa phương",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thua-tuyen-bo-chinh-su-ty",
+          "name": "Thừa tuyên bố chính sứ ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "bo-chinh-su-1-nguoi-ham-tong-tam-pham",
+          "name": "Bố chính sứ: 1 người; hàm Tòng tam phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ta-huu-tham-chinh-1-nguoi-chinh-tu-pham",
+          "name": "Tả Hữu Tham chính: 1 người; Chính tứ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ta-huu-tham-nghi-ham-tong-tu-pham",
+          "name": "Tả, Hữu Tham nghị: hàm Tòng tứ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-lich-1-nguoi-ham-tong-luc-pham",
+          "name": "Kinh lịch: 1 người; hàm Tòng lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-su-1-nguoi-ham-tong-that-pham",
+          "name": "Đô sự: 1 người; hàm Tòng thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kiem-hieu-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Kiểm hiệu: 1 người; hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dai-su-2-nguoi-ham-tong-cuu-pham",
+          "name": "Đại sứ: 2 người; hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "pho-su-2-nguoi-vo-nhap-luu",
+          "name": "Phó sứ: 2 người;vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "de-hinh-an-sat-su-ty",
+          "name": "Đề hình án sát sứ ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "an-sat-su-1-nguoi-ham-chinh-tu-pham",
+          "name": "Án sát sứ:1 người; hàm Chính tứ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "an-sat-pho-su-1-nguoi-ham-tong-tu-pham",
+          "name": "Án sát phó sứ:1 người; hàm tòng tứ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thiem-su-vo-han-dinh-ham-chinh-ngu-pham",
+          "name": "Thiêm sự:vô hạn định; hàm Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-lich-1-nguoi-ham-chinh-that-pham",
+          "name": "Kinh lịch:1 người;hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-su-1-nguoi-ham-chinh-bat-pham",
+          "name": "Tri sự:1 người;hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chieu-ma-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Chiếu ma:1 người;hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kiem-hieu-1-nguoi-ham-tong-cuu-pham",
+          "name": "Kiểm hiệu:1 người;hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ty-nguc-1-nguoi-ham-tong-cuu-pham",
+          "name": "Ty ngục:1 người;hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "cap-phu",
+          "name": "Cấp phủ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-phu-1-nguoi-ham-chinh-ngu-pham",
+          "name": "Tri phủ:1 người; hàm Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-phu-dong-tri-vo-han-dinh-ham-tong-ngu-pham",
+          "name": "Tri phủ Đồng tri:vô hạn định; hàm Tòng ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thong-phan-vo-han-dinh-ham-chinh-luc-pham",
+          "name": "Thông phán:vô hạn định; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thoi-quan-ham-chinh-that-pham",
+          "name": "Thôi quan: hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-su-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Tri sự:1 người; hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kiem-hieu-1-nguoi-vo-nhap-luu",
+          "name": "Kiểm hiệu:1 người;Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ty-nguc-1-nguoi-vo-nhap-luu",
+          "name": "Ty ngục:1 người;Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "cap-chau",
+          "name": "Cấp châu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-chau-1-nguoi-ham-tong-ngu-pham",
+          "name": "Tri châu:1 người; hàm Tòng ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-chau-dong-tri-vo-han-dinh-ham-tong-luc-pham",
+          "name": "Tri châu Đồng tri:vô hạn định; hàm Tòng lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "phan-quan-vo-han-dinh-ham-tong-that-pham",
+          "name": "Phán quan:vô hạn định; hàm Tòng thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "lai-muc-1-nguoi-vo-nhap-luu",
+          "name": "Lại mục:1 người; Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "cap-huyen",
+          "name": "Cấp Huyện",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-huyen-1-nguoi-ham-chinh-that-pham",
+          "name": "Tri huyện:1 người; hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "huyen-thua-1-nguoi-ham-chinh-bat-pham",
+          "name": "Huyện thừa:1 người; hàm Chính bát phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chu-bo-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Chủ bộ:1 người; hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dien-su-1-nguoi-ham-tong-cuu-pham",
+          "name": "Điển sứ:1 người; hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tuan-kiem-ty",
+          "name": "Tuần kiểm ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tuan-kiem-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Tuần kiểm:1 người, hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tuan-kiem-pho-1-nguoi-ham-tong-cuu-pham",
+          "name": "Tuần kiểm phó:1 người, hàm tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ngu-quan-do-doc-phu",
+          "name": "Ngũ quân Đô đốc phủ",
+          "type": "group",
+          "duties": "Năm Hồng Vũ 13 (1380), triều đình đổi Đại đô đốc phủ làm Trung, Tả, Hữu, Tiền, Hậu ngũ quân đô đốc phủ, thống lĩnh quân đội toàn quốc",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ta-huu-do-doc-1-nguoi-ham-chinh-nhat-pham",
+          "name": "Tả Hữu Đô đốc: 1 người; hàm Chính nhất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-doc-dong-tri-vo-han-dinh-ham-tong-nhat-pham",
+          "name": "Đô đốc đồng tri:Vô hạn định; hàm Tòng nhất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-doc-thiem-su-vo-han-dinh-ham-chinh-nhi-pham",
+          "name": "Đô đốc thiêm sự:Vô hạn định; hàm Chính nhị phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-lich",
+          "name": "Kinh lịch",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-su",
+          "name": "Đô sự",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-chi-huy-su-ty",
+          "name": "Đô chỉ huy sứ ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-chi-huy-su-1-nguoi-ham-chinh-nhi-pham",
+          "name": "Đô chỉ huy sứ: 1 người; hàm Chính nhị phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-chi-huy-su-dong-tri-2-nguoi-ham-tong-nhi-pham",
+          "name": "Đô chỉ huy sứ đồng tri: 2 người; hàm Tòng nhị phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-chi-huy-su-thiem-su-4-nguoi-ham-chinh-tam-pham",
+          "name": "Đô chỉ huy sứ thiêm sự: 4 người; hàm Chính tam phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-lich-1-nguoi-ham-chinh-luc-pham",
+          "name": "Kinh lịch: 1 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-su-1-nguoi-ham-chinh-that-pham",
+          "name": "Đô sự: 1 người; hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "doan-su-1-nguoi-ham-chinh-luc-pham",
+          "name": "Đoạn sự: 1 người; hàm Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "pho-doan-su-1-nguoi-ham-chinh-that-pham",
+          "name": "Phó đoạn sự: 1 người; hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "lai-muc-1-nguoi-vo-nhap-luu",
+          "name": "Lại mục: 1 người; Vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ty-nguc-1-nguoi-ham-tong-cuu-pham",
+          "name": "Ty ngục: 1 người; hàm Tòng cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-ve-chi-huy-su-ty",
+          "name": "Kinh vệ chỉ huy sứ ty",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chi-huy-su-1-nguoi-ham-chinh-tam-pham",
+          "name": "Chỉ huy sứ: 1 người; hàm Chính tam phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chi-huy-su-dong-tri-2-nguoi-ham-tong-tam-pham",
+          "name": "Chỉ huy sứ đồng tri: 2 người; hàm Tòng tam phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "do-chi-huy-su-thiem-su-4-nguoi-ham-chinh-tu-pham",
+          "name": "Đô chỉ huy sứ thiêm sự: 4 người; hàm Chính tứ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tran-phu-1-nguoi-ham-chinh-ngu-pham",
+          "name": "Trấn phủ: 1 người; hàm Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "kinh-lich-1-nguoi-ham-chinh-that-pham",
+          "name": "Kinh lịch: 1 người; hàm Chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tri-su-1-nguoi-ham-chinh-cuu-pham",
+          "name": "Tri sự: 1 người; hàm Chính cửu phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thuong-su-1-nguoi-vo-nhap-luu",
+          "name": "Thương sứ: 1 người;vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thuong-pho-su-1-nguoi-vo-nhap-luu",
+          "name": "Thương phó sứ:1 người;vô nhập lưu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "xuong-ve",
+          "name": "Xưởng vệ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "xem-them-xuong-ve",
+          "name": "Xem thêm:Xưởng vệ",
+          "type": "group",
+          "duties": "Xưởng vệ bao gồm bốn cơ quan giám sát là Cẩm y vệ được thành lập dưới thời Minh Thái Tổ, Đông xưởng (còn được gọi là Đông hán) được thành lập dưới thời Minh Thành Tổ, Tây xưởng được thành lập dưới thời Minh Hiến Tông và Nội hành xưởng được thành lập dưới thời Minh Vũ Tông. Ngoại trừ Cẩm y vệ do một vị quan quản lý, ba Xưởng đều do hoàng đế trực tiếp điều hành với sự cố vấn của các hoạn quan.",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "cam-y-ve",
+          "name": "Cẩm y vệ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "1-chi-huy-su-chinh-tam-pham",
+          "name": "1 Chỉ huy sứ:Chính Tam phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "2-chi-huy-dong-tri-tong-tam-pham",
+          "name": "2 Chỉ huy đồng tri-Tòng tam phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "2-chi-huy-thiem-su-chinh-tu-pham",
+          "name": "2 Chỉ huy thiêm sự-Chính tứ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "14-thien-ho-chinh-ngu-pham",
+          "name": "14 Thiên hộ-Chính ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "pho-thien-ho-tong-ngu-pham",
+          "name": "Phó Thiên hộ- Tòng ngũ phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ba-ho-chinh-luc-pham",
+          "name": "Bá hộ - Chính lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "thi-ba-ho-tong-luc-pham",
+          "name": "Thí Bá hộ- Tòng lục phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-ky-chinh-that-pham",
+          "name": "Tổng kỳ- chính thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tieu-ky-tong-that-pham",
+          "name": "Tiểu kỳ-Tòng thất phẩm",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "luc-si-hieu-uy-cam-y-pho-thong",
+          "name": "Lực sĩ, Hiệu uý-Cẩm y phổ thông",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dong-tap-su-xuong",
+          "name": "Đông tập sự xưởng",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "dong-xuong-quan-giao-bien-su-thai-giam",
+          "name": "Đông xưởng quan giáo biện sự thái giám",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chuong-hinh-thien-ho",
+          "name": "Chưởng hình thiên hộ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "ly-hinh-ba-ho",
+          "name": "Lý hình bá hộ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chuong-ban",
+          "name": "Chưởng ban",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "linh-ban",
+          "name": "Lĩnh ban",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tay-xuong",
+          "name": "Tây xưởng",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tan-giai-huan-giai",
+          "name": "Tản giai, huân giai",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tan-quan-van",
+          "name": "Tản quan văn",
+          "type": "group",
+          "duties": "Chính nhất phẩm hàm Đặc tiến Vinh lộc Đại phu, Đặc tiến Quang lộc Đại phu",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-nhat-pham-ham-vinh-loc-dai-phu-quang-loc-dai-phu",
+          "name": "Tòng nhất phẩm hàm Vinh lộc Đại phu, Quang lộc Đại phu",
+          "type": "group",
+          "duties": "Chính nhị phẩm hàm Tư đức Đại phu, Tư chính Đại phu, Tư thiện Đại phu",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-ngu-pham-ham-phung-chinh-dai-phu-phung-nghi-dai-phu",
+          "name": "Chính ngũ phẩm hàm Phụng chính Đại phu, Phụng nghị Đại phu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-ngu-pham-ham-phung-truc-dai-phu-phung-huan-dai-phu",
+          "name": "Tòng ngũ phẩm hàm Phụng trực Đại phu, Phụng huấn Đại phu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-luc-pham-ham-thua-duc-lang-thua-truc-lang",
+          "name": "Chính lục phẩm hàm Thừa đức Lang, Thừa trực Lang",
+          "type": "group",
+          "duties": "Tòng lục phẩm hàm Nho lâm Lang (Tuyên đức Lang), Thừa vụ Lang",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-that-pham-ham-chinh-si-lang-thung-si-lang",
+          "name": "Tòng thất phẩm hàm Chỉnh sĩ Lang, Thung sĩ Lang",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-bat-pham-ham-tu-chuc-lang-dich-cong-lang",
+          "name": "Chính bát phẩm hàm Tu chức Lang, Địch công Lang",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-bat-pham-ham-tu-chuc-ta-lang-dich-cong-ta-lang",
+          "name": "Tòng bát phẩm hàm Tu chức Tá lang, Địch công Tá lang",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-cuu-pham-ham-tuong-si-lang-dang-su-lang",
+          "name": "Chính cửu phẩm hàm Tướng sĩ Lang, Đăng sự Lang",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-cuu-pham-ham-tuong-si-ta-lang-dang-si-ta-lang",
+          "name": "Tòng cửu phẩm hàm Tướng sĩ Tá lang, Đăng sĩ Tá lang",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tan-quan-vo",
+          "name": "Tản quan võ",
+          "type": "group",
+          "duties": "Chính nhất phẩm hàm Đặc tiến Vinh lộc Đại phu, Đặc tiến Quang lộc Đại phu",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-nhat-pham-ham-vinh-loc-dai-phu-quang-loc-dai-phu",
+          "name": "Tòng nhất phẩm hàm Vinh lộc Đại phu, Quang lộc Đại phu",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-nhi-pham-ham-long-ho-tuong-quan-kim-ngo-tuong-quan",
+          "name": "Chính nhị phẩm hàm Long hổ Tướng quân, Kim ngô Tướng quân",
+          "type": "group",
+          "duties": "Tòng nhị phẩm hàm Phụng quốc Tướng quân, Định quốc Tướng quân, Trấn quốc Tướng quân",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-ngu-pham-ham-vo-tiet-tuong-quan-vo-duc-tuong-quan",
+          "name": "Chính ngũ phẩm hàm Võ tiết Tướng quân, Võ đức Tướng quân",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-ngu-pham-ham-vo-nghi-tuong-quan-vo-luc-tuong-quan",
+          "name": "Tòng ngũ phẩm hàm Võ nghị Tướng quân, Võ lực Tướng quân",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-luc-pham-ham-chieu-tin-hieu-uy-thua-tin-hieu-uy",
+          "name": "Chính lục phẩm hàm Chiêu tín Hiệu úy, Thừa tín Hiệu úy",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-luc-pham-ham-trung-vu-hieu-uy-trung-hien-hieu-uy",
+          "name": "Tòng lục phẩm hàm Trung vũ Hiệu úy, Trung hiển Hiệu úy",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-that-pham-den-tong-cuu-pham-khong-co",
+          "name": "Chính thất phẩm đến Tòng cửu phẩm không có",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "huan-quan-van",
+          "name": "Huân quan văn",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-nhat-pham-ham-ta-huu-tru-quoc",
+          "name": "Chính nhất phẩm hàm Tả hữu Trụ quốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-nhat-pham-ham-tru-quoc",
+          "name": "Tòng nhất phẩm hàm Trụ quốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-nhi-pham-ham-chinh-tri-thuong-khanh",
+          "name": "Chính nhị phẩm hàm Chính trị Thượng khanh",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-nhi-pham-ham-chinh-tri-khanh",
+          "name": "Tòng nhị phẩm hàm Chính trị Khanh",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-tam-pham-ham-tu-tri-doan",
+          "name": "Chính tam phẩm hàm Tư trị Doãn",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-tam-pham-ham-tu-tri-thieu-doan",
+          "name": "Tòng tam phẩm hàm Tư trị Thiếu doãn",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-tu-pham-ham-tan-tri-doan",
+          "name": "Chính tứ phẩm hàm Tán trị Doãn",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-tu-pham-ham-tan-tri-thieu-doan",
+          "name": "Tòng tứ phẩm hàm Tán trị Thiếu doãn",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-ngu-pham-ham-tu-chinh-thu-doan",
+          "name": "Chính ngũ phẩm hàm Tu chính thứ doãn",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-ngu-pham-ham-hiep-chinh-thu-doan",
+          "name": "Tòng ngũ phẩm hàm Hiệp chính thứ doãn",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-luc-pham-den-tong-cuu-pham-khong-co",
+          "name": "Chính lục phẩm đến Tòng cửu phẩm không có",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "huan-quan-vo",
+          "name": "Huân quan võ",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-nhat-pham-ham-ta-huu-tru-quoc",
+          "name": "Chính nhất phẩm hàm Tả hữu Trụ quốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-nhat-pham-ham-tru-quoc",
+          "name": "Tòng nhất phẩm hàm Trụ quốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-nhi-pham-ham-thuong-ho-quan",
+          "name": "Chính nhị phẩm hàm Thượng hộ quân",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-nhi-pham-ham-ho-quan",
+          "name": "Tòng nhị phẩm hàm Hộ quân",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-tam-pham-ham-thuong-kinh-xa-do-doc",
+          "name": "Chính tam phẩm hàm Thượng kinh xa đô đốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-tam-pham-ham-khinh-xa-do-doc",
+          "name": "Tòng tam phẩm hàm Khinh xa đô đốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-tu-pham-ham-thuong-ki-do-doc",
+          "name": "Chính tứ phẩm hàm Thượng kị đô đốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-tu-pham-ham-ki-do-doc",
+          "name": "Tòng tứ phẩm hàm Kị đô đốc",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-ngu-pham-ham-kieu-ky-uy",
+          "name": "Chính ngũ phẩm hàm Kiêu kỵ úy",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-ngu-pham-ham-phi-ky-uy",
+          "name": "Tòng ngũ phẩm hàm Phi Kỵ úy",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-luc-pham-ham-van-ky-uy",
+          "name": "Chính lục phẩm hàm Vân Kỵ úy",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "tong-luc-pham-ham-vo-ky-uy",
+          "name": "Tòng lục phẩm hàm Võ Kỵ úy",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "chinh-that-pham-den-tong-cuu-pham-khong-co",
+          "name": "Chính thất phẩm đến Tòng cửu phẩm không có",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "che-do-luong-bong-cua-quan-chuc",
+          "name": "Chế độ lương bổng của quan chức",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "nam-hong-vu-thu-4-nam-1371",
+          "name": "Năm Hồng Vũ thứ 4 (Năm 1371)",
+          "type": "group",
+          "duties": "",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        },
+        {
+          "id": "nam-hong-vu-thu-13-nam-1380",
+          "name": "Năm Hồng Vũ thứ 13 (Năm 1380)",
+          "type": "group",
+          "duties": "Trương Đình Ngọc 1974, Quyển 72: “太師、太傅、太保為三公，正一品；少師、少傅、少保為三孤，從一品掌佐天子，理陰陽，經邦弘化，其職至重。無定員，無專授。洪武三年，授李善長太師，徐達太傅。先是，常遇春已贈太保。三孤無兼領者。建文、永樂間罷公、孤官，仁宗複設。永樂二十二年八月，複置三公、三少。宣德三年，敕太師、英國公張輔，少師、吏部尚書蹇義，少傅、兵部尚書、華蓋殿大學士楊士奇，少保兼太子少傅、戶部尚書夏原吉，各輟所領，侍左右，咨訪政事。公孤之官，幾於專授。逮義、原吉卒，士奇還領閣務。自此以後，公、孤但虛銜，為勳戚文武大臣加官、贈官。而文臣無生加三公者，惟贈乃得之。嘉靖二年加楊廷和太傅，辭不受。其後文臣得加三公惟張居正，萬曆九年加太傅，十年加太師。”",
+          "parent": "quan-che-nha-minh",
+          "offices": []
+        }
+      ]
+    }
+  ],
+  "offices": [
+    {
+      "id": "tong-nhan-lenh",
+      "name": "Tông Nhân lệnh",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhất phẩm",
+      "note": "Tông Nhân phủ",
+      "parent": "tong-nhan-phu"
+    },
+    {
+      "id": "ta-tong-chinh",
+      "name": "Tả Tông chính",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhất phẩm",
+      "note": "Tông Nhân phủ",
+      "parent": "tong-nhan-phu"
+    },
+    {
+      "id": "huu-tong-chinh",
+      "name": "Hữu Tông chính",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhất phẩm",
+      "note": "Tông Nhân phủ",
+      "parent": "tong-nhan-phu"
+    },
+    {
+      "id": "ta-tong-nhan",
+      "name": "Tả Tông nhân",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhất phẩm",
+      "note": "Tông Nhân phủ",
+      "parent": "tong-nhan-phu"
+    },
+    {
+      "id": "huu-tong-nhan",
+      "name": "Hữu Tông nhân",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhất phẩm",
+      "note": "Tông Nhân phủ",
+      "parent": "tong-nhan-phu"
+    },
+    {
+      "id": "kinh-lich",
+      "name": "Kinh lịch",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": "Tông Nhân phủ kinh lịch ty",
+      "parent": "tong-nhan-phu"
+    },
+    {
+      "id": "thai-su",
+      "name": "Thái sư",
+      "type": "office",
+      "quantity": "1 / Không giới hạn",
+      "rank": "Chính nhất phẩm",
+      "note": null,
+      "parent": "tam-cong"
+    },
+    {
+      "id": "thai-pho",
+      "name": "Thái phó",
+      "type": "office",
+      "quantity": "1 / Không giới hạn",
+      "rank": "Chính nhất phẩm",
+      "note": null,
+      "parent": "tam-cong"
+    },
+    {
+      "id": "thai-bao",
+      "name": "Thái bảo",
+      "type": "office",
+      "quantity": "1 / Không giới hạn",
+      "rank": "Chính nhất phẩm",
+      "note": null,
+      "parent": "tam-cong"
+    },
+    {
+      "id": "thieu-su",
+      "name": "Thiếu sư",
+      "type": "office",
+      "quantity": "1 / Không giới hạn",
+      "rank": "Tòng nhất phẩm",
+      "note": null,
+      "parent": "tam-co"
+    },
+    {
+      "id": "thieu-pho",
+      "name": "Thiếu phó",
+      "type": "office",
+      "quantity": "1 / Không giới hạn",
+      "rank": "Tòng nhất phẩm",
+      "note": null,
+      "parent": "tam-co"
+    },
+    {
+      "id": "thieu-bao",
+      "name": "Thiếu bảo",
+      "type": "office",
+      "quantity": "1 / Không giới hạn",
+      "rank": "Tòng nhất phẩm",
+      "note": null,
+      "parent": "tam-co"
+    },
+    {
+      "id": "thai-tu-thai-su",
+      "name": "Thái tử Thái sư",
+      "type": "office",
+      "quantity": "Không giới hạn",
+      "rank": "Tòng nhất phẩm",
+      "note": null,
+      "parent": "thai-tu-tam-su"
+    },
+    {
+      "id": "thai-tu-thai-pho",
+      "name": "Thái tử Thái phó",
+      "type": "office",
+      "quantity": "Không giới hạn",
+      "rank": "Tòng nhất phẩm",
+      "note": null,
+      "parent": "thai-tu-tam-su"
+    },
+    {
+      "id": "thai-tu-thai-bao",
+      "name": "Thái tử Thái bảo",
+      "type": "office",
+      "quantity": "Không giới hạn",
+      "rank": "Tòng nhất phẩm",
+      "note": null,
+      "parent": "thai-tu-tam-su"
+    },
+    {
+      "id": "thai-tu-thieu-su",
+      "name": "Thái tử Thiếu sư",
+      "type": "office",
+      "quantity": "Không giới hạn",
+      "rank": "Chính nhị phẩm",
+      "note": null,
+      "parent": "thai-tu-tam-thieu"
+    },
+    {
+      "id": "thai-tu-thieu-pho",
+      "name": "Thái tử Thiếu phó",
+      "type": "office",
+      "quantity": "Không giới hạn",
+      "rank": "Chính nhị phẩm",
+      "note": null,
+      "parent": "thai-tu-tam-thieu"
+    },
+    {
+      "id": "thai-tu-thieu-bao",
+      "name": "Thái tử Thiếu bảo",
+      "type": "office",
+      "quantity": "Không giới hạn",
+      "rank": "Chính nhị phẩm",
+      "note": null,
+      "parent": "thai-tu-tam-thieu"
+    },
+    {
+      "id": "chiem-su",
+      "name": "Chiêm sự",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính tam phẩm",
+      "note": null,
+      "parent": "chiem-su-phu"
+    },
+    {
+      "id": "thieu-chiem-su",
+      "name": "Thiếu chiêm sự",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính tứ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu"
+    },
+    {
+      "id": "phu-thua",
+      "name": "Phủ thừa",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": null,
+      "parent": "chiem-su-phu"
+    },
+    {
+      "id": "chu-bo",
+      "name": "Chủ bộ",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng thất phẩm",
+      "note": "Chiêm sự phủ Chủ bộ thính",
+      "parent": "chiem-su-phu"
+    },
+    {
+      "id": "luc-su",
+      "name": "Lục sự",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính cửu phẩm",
+      "note": null,
+      "parent": "chiem-su-phu"
+    },
+    {
+      "id": "thong-su-xa-nhan",
+      "name": "Thông sự xá nhân",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng cửu phẩm",
+      "note": null,
+      "parent": "chiem-su-phu"
+    },
+    {
+      "id": "dai-hoc-si",
+      "name": "Đại học sĩ",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "ta-thu-su",
+      "name": "Tả Thứ sử",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "ta-du-duc",
+      "name": "Tả Dụ đức",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng ngũ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "ta-trung-duan",
+      "name": "Tả Trung Duẫn",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "ta-tan-thien",
+      "name": "Tả Tán thiện",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng lục phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "ta-ti-truc-lang",
+      "name": "Tả ti Trực lang",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng lục phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "ta-thanh-ky-lang",
+      "name": "Tả thanh Kỷ lang",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng bát phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "ta-ti-gian",
+      "name": "Tả ti gián",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng cửu phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ta-xuan-phuong"
+    },
+    {
+      "id": "dai-hoc-si",
+      "name": "Đại học sĩ",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "huu-thu-su",
+      "name": "Hữu Thứ sử",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "huu-du-duc",
+      "name": "Hữu Dụ đức",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng ngũ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "huu-trung-duan",
+      "name": "Hữu Trung Duẫn",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "huu-tan-thien",
+      "name": "Hữu Tán thiện",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng lục phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "huu-ti-truc-lang",
+      "name": "Hữu ti Trực lang",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng lục phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "huu-thanh-ky-lang",
+      "name": "Hữu thanh Kỷ lang",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng bát phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "huu-ti-gian",
+      "name": "Hữu ti gián",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng cửu phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-huu-xuan-phuong"
+    },
+    {
+      "id": "tien-ma",
+      "name": "Tiển mã",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng ngũ phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ti-kinh-cuc"
+    },
+    {
+      "id": "giao-thu",
+      "name": "Giáo thư",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính cửu phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ti-kinh-cuc"
+    },
+    {
+      "id": "chinh-tu",
+      "name": "Chính tự",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Tòng cửu phẩm",
+      "note": null,
+      "parent": "chiem-su-phu-ti-kinh-cuc"
+    },
+    {
+      "id": "vien-su",
+      "name": "Viện sử",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": null,
+      "parent": "thai-y-vien"
+    },
+    {
+      "id": "vien-phan",
+      "name": "Viện phán",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": null,
+      "parent": "thai-y-vien"
+    },
+    {
+      "id": "ngu-y",
+      "name": "Ngự y",
+      "type": "office",
+      "quantity": "10",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "thai-y-vien"
+    },
+    {
+      "id": "dai-su",
+      "name": "Đại sử",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Không phẩm hàm",
+      "note": null,
+      "parent": "thai-y-vien-sinh-duoc-kho"
+    },
+    {
+      "id": "pho-su",
+      "name": "Phó sử",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Không phẩm hàm",
+      "note": null,
+      "parent": "thai-y-vien-sinh-duoc-kho"
+    },
+    {
+      "id": "dai-su",
+      "name": "Đại sử",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Không phẩm hàm",
+      "note": null,
+      "parent": "thai-y-vien-hue-dan-duoc-cuc"
+    },
+    {
+      "id": "pho-su",
+      "name": "Phó sử",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Không phẩm hàm",
+      "note": null,
+      "parent": "thai-y-vien-hue-dan-duoc-cuc"
+    },
+    {
+      "id": "thuong-cung",
+      "name": "Thượng cung",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính ngũ phẩm",
+      "note": "Chịu tránh nhiệm dẫn đường cho Trung cung. Quản lý việc xuất nạp văn tịch của lục cục.",
+      "parent": "thuong-cung-cuc"
+    },
+    {
+      "id": "tu-ki",
+      "name": "Tư kí",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng ấn. Ghi chép sổ sách việc ra vào của các ty, xem xét và đóng dấu rồi cấp",
+      "parent": "tu-ki-ty"
+    },
+    {
+      "id": "dien-ki",
+      "name": "Điển kí",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-ki-ty"
+    },
+    {
+      "id": "chuong-ki",
+      "name": "Chưởng kí",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-ki-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "6",
+      "rank": null,
+      "note": "Chưởng chấp văn thư",
+      "parent": "tu-ki-ty"
+    },
+    {
+      "id": "tu-ngon",
+      "name": "Tư ngôn",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng quản việc truyền gọi khải tấu. Truyền chỉ cho các Mệnh phụ khi cần triều hạ Trung cung",
+      "parent": "tu-ngon-ty"
+    },
+    {
+      "id": "dien-ngon",
+      "name": "Điển ngôn",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-ngon-ty"
+    },
+    {
+      "id": "chuong-ngon",
+      "name": "Chưởng ngôn",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-ngon-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "4",
+      "rank": null,
+      "note": null,
+      "parent": "tu-ngon-ty"
+    },
+    {
+      "id": "tu-bac",
+      "name": "Tư bạc",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng quản việc ghi danh, danh tịch, ban thưởng của cung nhân.",
+      "parent": "tu-bac-ty"
+    },
+    {
+      "id": "dien-bac",
+      "name": "Điển bạc",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-bac-ty"
+    },
+    {
+      "id": "chuong-bac",
+      "name": "Chưởng bạc",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-bac-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "6",
+      "rank": null,
+      "note": null,
+      "parent": "tu-bac-ty"
+    },
+    {
+      "id": "tu-vi",
+      "name": "Tư vi",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Phụ trách việc khóa cài các cổng cung cấm.",
+      "parent": "tu-vi-ty"
+    },
+    {
+      "id": "dien-vi",
+      "name": "Điển vi",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-vi-ty"
+    },
+    {
+      "id": "chuong-vi",
+      "name": "Chưởng vi",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-vi-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "4",
+      "rank": null,
+      "note": null,
+      "parent": "tu-vi-ty"
+    },
+    {
+      "id": "thuong-nghi",
+      "name": "Thượng nghi",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính ngũ phẩm",
+      "note": "Chưởng quản lễ nghi, quản lý mọi việc trong cuộc sống hằng ngay",
+      "parent": "thuong-nghi-cuc"
+    },
+    {
+      "id": "dong-su",
+      "name": "Đồng sử",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Quản lý thứ tự đồ ăn tiến vua, ghi chép lại việc hầu hạ của hậu phi.",
+      "parent": "thuong-nghi-cuc"
+    },
+    {
+      "id": "tu-tich",
+      "name": "Tư tịch",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Quản lý 4 bộ kinh sách cùng bút viết bàn kỷ.",
+      "parent": "tu-tich-ty"
+    },
+    {
+      "id": "dien-tich",
+      "name": "Điển tịch",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-tich-ty"
+    },
+    {
+      "id": "chuong-tich",
+      "name": "Chưởng tịch",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-tich-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "10",
+      "rank": null,
+      "note": null,
+      "parent": "tu-tich-ty"
+    },
+    {
+      "id": "tu-nhac",
+      "name": "Tư nhạc",
+      "type": "office",
+      "quantity": "4",
+      "rank": "Chính lục phẩm",
+      "note": "Chịu trách nhiệm hướng dẫn Nhạc kỹ Nhạc nhân luyện chuyện đàn hát và kỹ thuật ca múa đánh trống",
+      "parent": "tu-nhac-ty"
+    },
+    {
+      "id": "dien-ngon",
+      "name": "Điển ngôn",
+      "type": "office",
+      "quantity": "4",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-nhac-ty"
+    },
+    {
+      "id": "chuong-ngon",
+      "name": "Chưởng ngôn",
+      "type": "office",
+      "quantity": "4",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-nhac-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "2",
+      "rank": null,
+      "note": null,
+      "parent": "tu-nhac-ty"
+    },
+    {
+      "id": "tu-tan",
+      "name": "Tư tân",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng quản việc tiếp đón khách, triều kiến, thiết yến và ban thưởng.",
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "dien-tan",
+      "name": "Điển tân",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "chuong-tan",
+      "name": "Chưởng tân",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "2",
+      "rank": null,
+      "note": null,
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "tu-tan",
+      "name": "Tư tán",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng quản tiếp đón khách, triều kiến, yến thực, hỗ trợ và dẫn đường cho Đại thần trong triều.",
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "dien-tan",
+      "name": "Điển tán",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "chuong-tan",
+      "name": "Chưởng tán",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "2",
+      "rank": null,
+      "note": null,
+      "parent": "tu-tan-ty"
+    },
+    {
+      "id": "thuong-phuc",
+      "name": "Thượng phục",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính ngũ phẩm",
+      "note": "Chưởng quản việc cung cấp số lượng y phục và chế tác thải chương; quản lý các đồ đạc như lễ phục, lễ khí, thang mộc của Hoàng đế",
+      "parent": "thuong-phuc-cuc"
+    },
+    {
+      "id": "tu-bao",
+      "name": "Tư bảo",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Quản lý các vật bảo như ngọc khắc ngự phù cùng họa phẩm",
+      "parent": "tu-bao-ty"
+    },
+    {
+      "id": "dien-bao",
+      "name": "Điển bảo",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-bao-ty"
+    },
+    {
+      "id": "chuong-bao",
+      "name": "Chưởng bảo",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-bao-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "4",
+      "rank": null,
+      "note": null,
+      "parent": "tu-bao-ty"
+    },
+    {
+      "id": "tu-y",
+      "name": "Tư y",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng quản y phục, trang sức",
+      "parent": "tu-y-ty"
+    },
+    {
+      "id": "dien-y",
+      "name": "Điển y",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-y-ty"
+    },
+    {
+      "id": "chuong-y",
+      "name": "Chưởng y",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-y-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "4",
+      "rank": null,
+      "note": null,
+      "parent": "tu-y-ty"
+    },
+    {
+      "id": "tu-suc",
+      "name": "Tư sức",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng quản khăn lược, cao mộc.",
+      "parent": "tu-suc-ty"
+    },
+    {
+      "id": "dien-suc",
+      "name": "Điển sức",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-suc-ty"
+    },
+    {
+      "id": "chuong-suc",
+      "name": "Chưởng sức",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-suc-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "2",
+      "rank": null,
+      "note": null,
+      "parent": "tu-suc-ty"
+    },
+    {
+      "id": "tu-truong",
+      "name": "Tư trượng",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính lục phẩm",
+      "note": "Chưởng quản nghi vệ.",
+      "parent": "tu-truong-ty"
+    },
+    {
+      "id": "dien-truong",
+      "name": "Điển trượng",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính thất phẩm",
+      "note": null,
+      "parent": "tu-truong-ty"
+    },
+    {
+      "id": "chuong-truong",
+      "name": "Chưởng trượng",
+      "type": "office",
+      "quantity": "2",
+      "rank": "Chính bát phẩm",
+      "note": null,
+      "parent": "tu-truong-ty"
+    },
+    {
+      "id": "nu-su",
+      "name": "Nữ sử",
+      "type": "office",
+      "quantity": "2",
+      "rank": null,
+      "note": null,
+      "parent": "tu-truong-ty"
+    },
+    {
+      "id": "ta-thua-tuong",
+      "name": "Tả Thừa tướng",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhất phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "huu-thua-tuong",
+      "name": "Hữu Thừa tướng",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhất phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "binh-chuong-chinh-su",
+      "name": "Bình chương chính sự",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng nhất phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "ta-thua",
+      "name": "Tả thừa",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhị phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "huu-thua",
+      "name": "Hữu thừa",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính nhị phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "tham-tri-chinh-su",
+      "name": "Tham tri chính sự",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng nhị phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "lang-trung",
+      "name": "Lang trung",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": "Trung thư tỉnh Tả ty",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "lang-trung",
+      "name": "Lang trung",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính ngũ phẩm",
+      "note": "Trung thư tỉnh Hữu ty",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "vien-ngoai-lang",
+      "name": "Viên ngoại lang",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính lục phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "do-su",
+      "name": "Đô sự",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính thất phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "kiem-giao",
+      "name": "Kiểm giáo",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Chính thất phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "chieu-ma",
+      "name": "Chiếu ma",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng thất phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    },
+    {
+      "id": "quan-cau",
+      "name": "Quản câu",
+      "type": "office",
+      "quantity": "1",
+      "rank": "Tòng thất phẩm",
+      "note": "Trung thư tỉnh",
+      "parent": "trung-thu-lenh"
+    }
+  ],
+  "salaries": {
+    "Năm Hồng Vũ thứ 4 (Năm 1371)": {
+      "Chánh Nhất phẩm": 900,
+      "Tòng Nhất phẩm": 750,
+      "Chánh Nhị phẩm": 600,
+      "Tòng Nhị phẩm": 500,
+      "Chánh Tam phẩm": 400,
+      "Tòng Tam phẩm": 300,
+      "Chánh Tứ phẩm": 270,
+      "Tòng Tứ phẩm": 240,
+      "Chánh Ngũ phẩm": 180,
+      "Tòng Ngũ phẩm": 160,
+      "Chánh Lục phẩm": 100,
+      "Tòng Lục phẩm": 90,
+      "Chánh Thất phẩm": 80,
+      "Tòng Thất phẩm": 75,
+      "Chánh Bát phẩm": 70,
+      "Tòng Bát phẩm": 65,
+      "Chánh Cửu phẩm": 60,
+      "Tòng Cửu phẩm": 50
+    },
+    "Năm Hồng Vũ thứ 13 (Năm 1380)": {
+      "Chánh Nhất phẩm": 1000,
+      "Tòng Nhất phẩm": 900,
+      "Chánh Nhị phẩm": 800,
+      "Tòng Nhị phẩm": 700,
+      "Chánh Tam phẩm": 600,
+      "Tòng Tam phẩm": 500,
+      "Chánh Tứ phẩm": 400,
+      "Tòng Tứ phẩm": 300,
+      "Chánh Ngũ phẩm": 220,
+      "Tòng Ngũ phẩm": 170,
+      "Chánh Lục phẩm": 120,
+      "Tòng Lục phẩm": 100,
+      "Chánh Thất phẩm": 80,
+      "Tòng Thất phẩm": 75,
+      "Chánh Bát phẩm": 70,
+      "Tòng Bát phẩm": 65,
+      "Chánh Cửu phẩm": 60,
+      "Tòng Cửu phẩm": 50
+    }
+  }
+}

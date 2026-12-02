@@ -1,0 +1,36 @@
+:root {
+  --bg: #0f1115;
+  --panel: #171a21;
+  --fg: #e6e6e6;
+  --muted: #9aa0a6;
+  --accent: #c9a227;
+  --ok: #2e7d32;
+  --bad: #c62828;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: system-ui, sans-serif; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; background: var(--panel); border-bottom: 1px solid #262a33; }
+.brand { font-weight: 700; color: var(--accent); }
+.badge { padding: 2px 8px; border-radius: 10px; background: #262a33; color: var(--muted); font-size: 12px; }
+.badge.ok { background: var(--ok); color: #fff; }
+.badge.bad { background: var(--bad); color: #fff; }
+.btn { background: #262a33; color: var(--fg); border: 1px solid #333844; border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+.btn.primary { background: var(--accent); color: #111; border-color: var(--accent); }
+.layout { display: grid; grid-template-columns: 1fr 340px; gap: 12px; padding: 12px; height: calc(100vh - 56px); }
+.panel { background: var(--panel); border: 1px solid #262a33; border-radius: 8px; padding: 10px; margin-bottom: 10px; overflow: auto; }
+.panel h3 { margin: 0 0 6px; font-size: 14px; color: var(--accent); }
+.story { display: flex; flex-direction: column; min-height: 0; }
+.log { flex: 1; overflow: auto; white-space: pre-wrap; line-height: 1.5; }
+.line { padding: 1px 0; border-bottom: 1px solid #1d2129; }
+.input { display: flex; gap: 8px; padding-top: 8px; }
+.input input { flex: 1; background: #0d0f14; color: var(--fg); border: 1px solid #333844; border-radius: 6px; padding: 8px; }
+.side { overflow: auto; }
+@media (max-width: 900px) { .layout { grid-template-columns: 1fr; height: auto; } }
+.select { background: #262a33; color: var(--fg); border: 1px solid #333844; border-radius: 6px; padding: 6px; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; }
+.modal.hidden { display: none; }
+.modal-box { background: var(--panel); border: 1px solid #333844; border-radius: 8px; padding: 16px; width: 360px; }
+.modal-box label { display: block; margin: 8px 0; }
+.modal-box input, .modal-box select { width: 100%; background: #0d0f14; color: var(--fg); border: 1px solid #333844; border-radius: 6px; padding: 6px; }
+.attrs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }

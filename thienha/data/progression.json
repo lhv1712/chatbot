@@ -1,0 +1,133 @@
+{
+  "realms": [
+    {
+      "id": "realm-1",
+      "name": "Luyện Khí kỳ (13 tầng)",
+      "group": "Nhân Giới (Hạ Cảnh Giới)",
+      "order": 1,
+      "exp_to_next": 1000,
+      "stat_multiplier": 1.5,
+      "lifespan": "như người thường."
+    },
+    {
+      "id": "realm-2",
+      "name": "Trúc Cơ kỳ",
+      "group": "Nhân Giới (Hạ Cảnh Giới)",
+      "order": 2,
+      "exp_to_next": 4000,
+      "stat_multiplier": 2.0,
+      "lifespan": "200+ năm."
+    },
+    {
+      "id": "realm-3",
+      "name": "Kết Đan kỳ",
+      "group": "Nhân Giới (Hạ Cảnh Giới)",
+      "order": 3,
+      "exp_to_next": 9000,
+      "stat_multiplier": 2.5,
+      "lifespan": "300–500 năm."
+    },
+    {
+      "id": "realm-4",
+      "name": "Nguyên Anh kỳ",
+      "group": "Nhân Giới (Hạ Cảnh Giới)",
+      "order": 4,
+      "exp_to_next": 16000,
+      "stat_multiplier": 3.0,
+      "lifespan": "1.000 năm."
+    },
+    {
+      "id": "realm-5",
+      "name": "Hóa Thần kỳ",
+      "group": "Nhân Giới (Hạ Cảnh Giới)",
+      "order": 5,
+      "exp_to_next": 25000,
+      "stat_multiplier": 3.5,
+      "lifespan": "có thể tới 2.000 năm."
+    },
+    {
+      "id": "realm-6",
+      "name": "Luyện Hư kỳ",
+      "group": "Linh Giới (Trung Cảnh Giới)",
+      "order": 6,
+      "exp_to_next": 36000,
+      "stat_multiplier": 4.0,
+      "lifespan": null
+    },
+    {
+      "id": "realm-7",
+      "name": "Hợp Thể kỳ",
+      "group": "Linh Giới (Trung Cảnh Giới)",
+      "order": 7,
+      "exp_to_next": 49000,
+      "stat_multiplier": 4.5,
+      "lifespan": "tới khoảng 5.000 năm."
+    },
+    {
+      "id": "realm-8",
+      "name": "Đại Thừa kỳ",
+      "group": "Linh Giới (Trung Cảnh Giới)",
+      "order": 8,
+      "exp_to_next": 64000,
+      "stat_multiplier": 5.0,
+      "lifespan": null
+    },
+    {
+      "id": "realm-9",
+      "name": "Chân Tiên",
+      "group": "Tiên Giới (Thượng Cảnh Giới)",
+      "order": 9,
+      "exp_to_next": 81000,
+      "stat_multiplier": 5.5,
+      "lifespan": null
+    },
+    {
+      "id": "realm-10",
+      "name": "Kim Tiên",
+      "group": "Tiên Giới (Thượng Cảnh Giới)",
+      "order": 10,
+      "exp_to_next": 100000,
+      "stat_multiplier": 6.0,
+      "lifespan": null
+    },
+    {
+      "id": "realm-11",
+      "name": "Thái Ất",
+      "group": "Tiên Giới (Thượng Cảnh Giới)",
+      "order": 11,
+      "exp_to_next": 121000,
+      "stat_multiplier": 6.5,
+      "lifespan": null
+    },
+    {
+      "id": "realm-12",
+      "name": "Đại La",
+      "group": "Tiên Giới (Thượng Cảnh Giới)",
+      "order": 12,
+      "exp_to_next": 144000,
+      "stat_multiplier": 7.0,
+      "lifespan": null
+    },
+    {
+      "id": "realm-13",
+      "name": "Đạo Tổ",
+      "group": "Tiên Giới (Thượng Cảnh Giới)",
+      "order": 13,
+      "exp_to_next": 0,
+      "stat_multiplier": 7.5,
+      "lifespan": null
+    }
+  ],
+  "base_stats": {
+    "hp": 100,
+    "atk": 10,
+    "def": 8,
+    "speed": 10
+  },
+  "growth": {
+    "hp": 5,
+    "atk": 1,
+    "def": 1,
+    "speed": 1
+  }
+}

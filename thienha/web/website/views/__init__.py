@@ -1,0 +1,234 @@
+"""P07 web views: SPA + read-only state API + character creation."""
+
+import json
+
+from django.conf import settings
+from django.contrib.auth import login
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.views import LoginView
+from django.http import JsonResponse
+from django.shortcuts import redirect, render
+
+from evennia.accounts.models import AccountDB
+
+import game_data
+from typeclasses.characters import Character
+from typeclasses.exits import Exit
+from typeclasses.items import Item
+from typeclasses.quests import Quest
+from typeclasses.rooms import Room
+from typeclasses.worldstate import get_world_state
+
+GUEST_BACKEND = "evennia.web.utils.backends.CaseInsensitiveModelBackend"
+
+
+def _auto_guest(request):
+    if not request.user.is_authenticated:
+        guest = AccountDB.objects.filter(username="guest").first()
+        if guest:
+            login(request, guest, backend=GUEST_BACKEND)
+            return True
+    return request.user.is_authenticated
+
+
+def game(request):
+    _auto_guest(request)
+    return render(request, "game/index.html", {"browser_sessid": request.session.session_key})
+
+
+def guest_play(request):
+    _auto_guest(request)
+    return redirect("game")
+
+
+def guest_login(request):
+    guest = AccountDB.objects.filter(username="guest").first()
+    if guest:
+        login(request, guest, backend=GUEST_BACKEND)
+        return redirect(request.GET.get("next") or "game")
+    return LoginView.as_view()(request)
+
+
+def _active_char(account):
+    cid = account.db.active_char_id
+    if cid:
+        char = Character.objects.filter(id=cid, db_account=account).first()
+        if char:
+            return char
+    return Character.objects.filter(db_account=account).first()
+
+
+@login_required
+def game_state(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+
+    exits = []
+    if char.location:
+        for e in Exit.objects.filter(db_location=char.location):
+            dest = None
+            if e.db_destination_id:
+                from evennia.objects.models import ObjectDB
+
+                dest = ObjectDB.objects.filter(id=e.db_destination_id).first()
+            exits.append({"direction": e.key, "to": dest.key if dest else None})
+
+    quests = []
+    for qid, state in (char.db.quests or {}).items():
+        quests.append(
+            {
+                "id": qid,
+                "title": qid,
+                "status": state.get("status"),
+                "stage": state.get("stage", 1),
+            }
+        )
+
+    stats = char.effective_stats()
+    realm = char.realm_data()
+    return JsonResponse(
+        {
+            "char": {
+                "name": char.name,
+                "realm": realm.get("name", char.realm),
+                "exp": char.exp,
+                "exp_to_next": char.exp_to_next(),
+                "gold": char.gold,
+                "stats": stats,
+            },
+            "room": {
+                "key": char.location.key if char.location else None,
+                "description": (char.location.db.description if char.location else "") or "",
+                "region_id": (char.location.db.region_id if char.location else None),
+            },
+            "exits": exits,
+            "inventory": char.inventory,
+            "quests": quests,
+            "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
+        }
+    )
+
+
+@login_required
+def game_characters(request):
+    account = request.user
+    active = _active_char(account)
+    chars = Character.objects.filter(db_account=account)
+    return JsonResponse(
+        {
+            "characters": [
+                {"id": c.id, "name": c.name, "active": bool(active and c.id == active.id)}
+                for c in chars
+            ],
+            "active_id": active.id if active else None,
+            "origins": game_data.player().get("origins", []),
+            "attribute_points": game_data.player().get("attribute_points", 5),
+        }
+    )
+
+
+@login_required
+def game_create(request):
+    account = request.user
+    try:
+        data = json.loads(request.body or "{}")
+    except Exception:
+        return JsonResponse({"error": "JSON không hợp lệ"}, status=400)
+
+    name = (data.get("name") or "").strip()
+    origin_id = data.get("origin") or ""
+    attrs = data.get("attrs") or {}
+    if not (2 <= len(name) <= 20):
+        return JsonResponse({"error": "Tên phải 2–20 ký tự."}, status=400)
+    if Character.objects.filter(db_account=account, db_key__iexact=name).exists():
+        return JsonResponse({"error": "Tên đã tồn tại."}, status=400)
+
+    origins = {o["id"]: o for o in game_data.player().get("origins", [])}
+    if origin_id not in origins:
+        return JsonResponse({"error": "Origin không hợp lệ."}, status=400)
+
+    points = int(game_data.player().get("attribute_points", 5))
+    keys = ["atk", "def", "speed", "intelligence", "leadership"]
+    used = 0
+    for k in keys:
+        try:
+            v = int(attrs.get(k, 0))
+        except Exception:
+            return JsonResponse({"error": f"Điểm {k} không hợp lệ."}, status=400)
+        if v < 0:
+            return JsonResponse({"error": f"Điểm {k} phải >= 0."}, status=400)
+        used += v
+    if used > points:
+        return JsonResponse({"error": f"Chỉ có {points} điểm."}, status=400)
+
+    base = dict(game_data.base_stats())
+    bonus = origins[origin_id].get("bonus", {})
+    stats = {
+        "hp": base.get("hp", 100) + bonus.get("hp", 0),
+        "atk": base.get("atk", 10) + bonus.get("atk", 0) + int(attrs.get("atk", 0)),
+        "def": base.get("def", 8) + bonus.get("def", 0) + int(attrs.get("def", 0)),
+        "speed": base.get("speed", 10) + bonus.get("speed", 0) + int(attrs.get("speed", 0)),
+        "intelligence": base.get("intelligence", 10) + bonus.get("intelligence", 0) + int(attrs.get("intelligence", 0)),
+        "leadership": base.get("leadership", 5) + bonus.get("leadership", 0) + int(attrs.get("leadership", 0)),
+    }
+    stats["max_hp"] = stats["hp"]
+
+    start = Room.objects.filter(db_key="duong-phu").first()
+    char = Character.objects.create(
+        db_key=name,
+        db_typeclass_path="typeclasses.characters.Character",
+        db_location=start,
+        db_home=start,
+    )
+    char.account = account
+    char.db.stats = stats
+    char.db.realm = game_data.player().get("start_realm", "realm-1")
+    char.db.exp = 0
+    char.db.gold = 0
+    char.db.inventory = []
+    char.db.equipment = {"weapon": None, "armor": None}
+    char.db.traits = []
+    char.db.quests = {}
+    char.db.flags = {}
+
+    starter = game_data.player().get("start_items") or ["oi-thuong-han-hai"]
+    for item_id in starter:
+        if Item.objects.filter(db_key=item_id).exists():
+            char.add_item(item_id)
+    char.save()
+
+    account.db.active_char_id = char.id
+    account.save()
+
+    state = get_world_state()
+    if state:
+        events = list(state.db.world_events or [])
+        events.append(
+            {
+                "day": state.db.day,
+                "type": "char_create",
+                "message": f"tạo nhân vật {name}",
+                "quest_id": None,
+            }
+        )
+        state.db.world_events = events
+
+    return JsonResponse({"ok": True, "char_id": char.id, "name": name})
+
+
+@login_required
+def game_activate(request):
+    account = request.user
+    try:
+        data = json.loads(request.body or "{}")
+        char_id = int(data.get("char_id"))
+    except Exception:
+        return JsonResponse({"error": "char_id không hợp lệ."}, status=400)
+    char = Character.objects.filter(id=char_id, db_account=account).first()
+    if not char:
+        return JsonResponse({"error": "Không có nhân vật."}, status=404)
+    account.db.active_char_id = char.id
+    account.save()
+    return JsonResponse({"ok": True, "active_id": char.id})

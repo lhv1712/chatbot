@@ -1,0 +1,56 @@
+"""Process manager for Evennia + llama.cpp."""
+import subprocess
+
+from . import paths
+
+
+def start_llama(cfg):
+    if not paths.LLAMA.exists():
+        raise FileNotFoundError(paths.LLAMA)
+    model = cfg.get("model") or ""
+    if not model or not paths.Path(model).exists():
+        raise FileNotFoundError(model)
+    args = [
+        str(paths.LLAMA),
+        "-m",
+        model,
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8080",
+        "-c",
+        str(cfg.get("context", 16384)),
+        "-np",
+        "4",
+        "-ngl",
+        str(cfg.get("ngl", 0)),
+    ]
+    if cfg.get("threads"):
+        args += ["--threads", str(cfg["threads"])]
+    lora = cfg.get("lora")
+    if lora and paths.Path(lora).exists():
+        args += ["--lora", lora]
+    return subprocess.Popen(args, cwd=str(paths.MODELS))
+
+
+def stop_llama(proc):
+    if proc and proc.poll() is None:
+        proc.terminate()
+        try:
+            proc.wait(timeout=10)
+        except Exception:
+            proc.kill()
+
+
+def start_evennia():
+    return subprocess.run([str(paths.EVENNIA), "start"], cwd=str(paths.GAME), check=False)
+
+
+def stop_evennia():
+    return subprocess.run([str(paths.EVENNIA), "stop"], cwd=str(paths.GAME), check=False)
+
+
+def open_game(url):
+    import webbrowser
+
+    webbrowser.open(url)

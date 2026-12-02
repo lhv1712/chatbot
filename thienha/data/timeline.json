@@ -1,0 +1,7527 @@
+[
+  {
+    "order": 1,
+    "event_id": "lan-au-vao-duong-phu",
+    "chapter_id": 1,
+    "volume": 1,
+    "time_label": "Q1 - Ch1"
+  },
+  {
+    "order": 2,
+    "event_id": "nhat-ngon-cuu-inh",
+    "chapter_id": 2,
+    "volume": 1,
+    "time_label": "Q1 - Ch2"
+  },
+  {
+    "order": 3,
+    "event_id": "tieu-muoi-ten-gi",
+    "chapter_id": 3,
+    "volume": 1,
+    "time_label": "Q1 - Ch3"
+  },
+  {
+    "order": 4,
+    "event_id": "y-nho-bat-nat-lon",
+    "chapter_id": 4,
+    "volume": 1,
+    "time_label": "Q1 - Ch4"
+  },
+  {
+    "order": 5,
+    "event_id": "bi-kip-ao-phap",
+    "chapter_id": 5,
+    "volume": 1,
+    "time_label": "Q1 - Ch5"
+  },
+  {
+    "order": 6,
+    "event_id": "bi-kip-ao-phap-2",
+    "chapter_id": 6,
+    "volume": 1,
+    "time_label": "Q1 - Ch6"
+  },
+  {
+    "order": 7,
+    "event_id": "quy-khach-duong-phu",
+    "chapter_id": 7,
+    "volume": 1,
+    "time_label": "Q1 - Ch7"
+  },
+  {
+    "order": 8,
+    "event_id": "tuc-gian-sinh-the",
+    "chapter_id": 8,
+    "volume": 1,
+    "time_label": "Q1 - Ch8"
+  },
+  {
+    "order": 9,
+    "event_id": "chau-muon-hoc-vo",
+    "chapter_id": 9,
+    "volume": 1,
+    "time_label": "Q1 - Ch9"
+  },
+  {
+    "order": 10,
+    "event_id": "su-phu-la-ai",
+    "chapter_id": 10,
+    "volume": 1,
+    "time_label": "Q1 - Ch10"
+  },
+  {
+    "order": 11,
+    "event_id": "ra-tay-tan-oc",
+    "chapter_id": 11,
+    "volume": 1,
+    "time_label": "Q1 - Ch11"
+  },
+  {
+    "order": 12,
+    "event_id": "canh-ba-luyen-vo",
+    "chapter_id": 12,
+    "volume": 1,
+    "time_label": "Q1 - Ch12"
+  },
+  {
+    "order": 13,
+    "event_id": "luyen-vo-o-ay-nuoc",
+    "chapter_id": 13,
+    "volume": 1,
+    "time_label": "Q1 - Ch13"
+  },
+  {
+    "order": 14,
+    "event_id": "gap-o-cua-phu",
+    "chapter_id": 14,
+    "volume": 1,
+    "time_label": "Q1 - Ch14"
+  },
+  {
+    "order": 15,
+    "event_id": "tranh-gianh-quyen-luc-trong-duong-phu",
+    "chapter_id": 15,
+    "volume": 1,
+    "time_label": "Q1 - Ch15"
+  },
+  {
+    "order": 16,
+    "event_id": "hiep-khach-kinh-thanh",
+    "chapter_id": 17,
+    "volume": 1,
+    "time_label": "Q1 - Ch17"
+  },
+  {
+    "order": 17,
+    "event_id": "bach-chien-cong",
+    "chapter_id": 18,
+    "volume": 1,
+    "time_label": "Q1 - Ch18"
+  },
+  {
+    "order": 18,
+    "event_id": "uong-ruou-ly-biet",
+    "chapter_id": 19,
+    "volume": 1,
+    "time_label": "Q1 - Ch19"
+  },
+  {
+    "order": 19,
+    "event_id": "ban-em-ot-nhap-vo-phong",
+    "chapter_id": 20,
+    "volume": 1,
+    "time_label": "Q1 - Ch20"
+  },
+  {
+    "order": 20,
+    "event_id": "bac-nguyen-muu-sinh",
+    "chapter_id": 21,
+    "volume": 1,
+    "time_label": "Q1 - Ch21"
+  },
+  {
+    "order": 21,
+    "event_id": "thu-hoach-lon",
+    "chapter_id": 22,
+    "volume": 1,
+    "time_label": "Q1 - Ch22"
+  },
+  {
+    "order": 22,
+    "event_id": "ban-bao-o-cho",
+    "chapter_id": 23,
+    "volume": 1,
+    "time_label": "Q1 - Ch23"
+  },
+  {
+    "order": 23,
+    "event_id": "tieu-nam-duong-gia",
+    "chapter_id": 24,
+    "volume": 1,
+    "time_label": "Q1 - Ch24"
+  },
+  {
+    "order": 24,
+    "event_id": "nguoi-an-ong-bi-tinh",
+    "chapter_id": 25,
+    "volume": 1,
+    "time_label": "Q1 - Ch25"
+  },
+  {
+    "order": 25,
+    "event_id": "cau-thieu-nien-la-ai",
+    "chapter_id": 26,
+    "volume": 1,
+    "time_label": "Q1 - Ch26"
+  },
+  {
+    "order": 26,
+    "event_id": "kim-khau-a-mo",
+    "chapter_id": 27,
+    "volume": 1,
+    "time_label": "Q1 - Ch27"
+  },
+  {
+    "order": 27,
+    "event_id": "tin-tuc-bat-ngo",
+    "chapter_id": 28,
+    "volume": 1,
+    "time_label": "Q1 - Ch28"
+  },
+  {
+    "order": 28,
+    "event_id": "kim-ao-chuoc-no-ti",
+    "chapter_id": 29,
+    "volume": 1,
+    "time_label": "Q1 - Ch29"
+  },
+  {
+    "order": 29,
+    "event_id": "long-lang-da-soi",
+    "chapter_id": 30,
+    "volume": 1,
+    "time_label": "Q1 - Ch30"
+  },
+  {
+    "order": 30,
+    "event_id": "mau-thuan-gay-gat",
+    "chapter_id": 31,
+    "volume": 1,
+    "time_label": "Q1 - Ch31"
+  },
+  {
+    "order": 31,
+    "event_id": "rong-co-vay-nguoc",
+    "chapter_id": 32,
+    "volume": 1,
+    "time_label": "Q1 - Ch32"
+  },
+  {
+    "order": 32,
+    "event_id": "mua-chuoc-long-nguoi",
+    "chapter_id": 33,
+    "volume": 1,
+    "time_label": "Q1 - Ch33"
+  },
+  {
+    "order": 33,
+    "event_id": "qua-quyet-tu-choi",
+    "chapter_id": 34,
+    "volume": 1,
+    "time_label": "Q1 - Ch34"
+  },
+  {
+    "order": 34,
+    "event_id": "buoi-toi-en-nha-ho-phong",
+    "chapter_id": 35,
+    "volume": 1,
+    "time_label": "Q1 - Ch35"
+  },
+  {
+    "order": 35,
+    "event_id": "vao-cung-vua-hien-ke-thuong",
+    "chapter_id": 36,
+    "volume": 1,
+    "time_label": "Q1 - Ch36"
+  },
+  {
+    "order": 36,
+    "event_id": "vao-cung-vua-hien-ke-ha",
+    "chapter_id": 37,
+    "volume": 1,
+    "time_label": "Q1 - Ch37"
+  },
+  {
+    "order": 37,
+    "event_id": "hoi-en-long",
+    "chapter_id": 38,
+    "volume": 1,
+    "time_label": "Q1 - Ch38"
+  },
+  {
+    "order": 38,
+    "event_id": "xuat-chinh-ot-quyet",
+    "chapter_id": 39,
+    "volume": 1,
+    "time_label": "Q1 - Ch39"
+  },
+  {
+    "order": 39,
+    "event_id": "nghia-tu-vu-van",
+    "chapter_id": 40,
+    "volume": 1,
+    "time_label": "Q1 - Ch40"
+  },
+  {
+    "order": 40,
+    "event_id": "tam-nhin-cua-hai-vien-tuong",
+    "chapter_id": 41,
+    "volume": 1,
+    "time_label": "Q1 - Ch41"
+  },
+  {
+    "order": 41,
+    "event_id": "nhap-ngu-tham-bao",
+    "chapter_id": 42,
+    "volume": 1,
+    "time_label": "Q1 - Ch42"
+  },
+  {
+    "order": 42,
+    "event_id": "an-giau-tai-nang",
+    "chapter_id": 43,
+    "volume": 1,
+    "time_label": "Q1 - Ch43"
+  },
+  {
+    "order": 43,
+    "event_id": "la-tham-chet-nguoi",
+    "chapter_id": 44,
+    "volume": 1,
+    "time_label": "Q1 - Ch44"
+  },
+  {
+    "order": 44,
+    "event_id": "lan-au-gap-tinh-hinh-quan-ich",
+    "chapter_id": 45,
+    "volume": 1,
+    "time_label": "Q1 - Ch45"
+  },
+  {
+    "order": 45,
+    "event_id": "em-tap-kich-tram-canh-gac-cua-ich",
+    "chapter_id": 46,
+    "volume": 1,
+    "time_label": "Q1 - Ch46"
+  },
+  {
+    "order": 46,
+    "event_id": "ban-em-tap-kich-trai-ich",
+    "chapter_id": 47,
+    "volume": 1,
+    "time_label": "Q1 - Ch47"
+  },
+  {
+    "order": 47,
+    "event_id": "truy-sat",
+    "chapter_id": 48,
+    "volume": 1,
+    "time_label": "Q1 - Ch48"
+  },
+  {
+    "order": 48,
+    "event_id": "phat-hien-chu-luc",
+    "chapter_id": 49,
+    "volume": 1,
+    "time_label": "Q1 - Ch49"
+  },
+  {
+    "order": 49,
+    "event_id": "tran-huyet-chien-pha-vay",
+    "chapter_id": 50,
+    "volume": 1,
+    "time_label": "Q1 - Ch50"
+  },
+  {
+    "order": 50,
+    "event_id": "thoat-than-thanh-cong",
+    "chapter_id": 51,
+    "volume": 1,
+    "time_label": "Q1 - Ch51"
+  },
+  {
+    "order": 51,
+    "event_id": "vu-khi-moi",
+    "chapter_id": 52,
+    "volume": 1,
+    "time_label": "Q1 - Ch52"
+  },
+  {
+    "order": 52,
+    "event_id": "ot-pha-trong-em",
+    "chapter_id": 53,
+    "volume": 1,
+    "time_label": "Q1 - Ch53"
+  },
+  {
+    "order": 53,
+    "event_id": "do-tham-doanh-trai-ban-em",
+    "chapter_id": 54,
+    "volume": 1,
+    "time_label": "Q1 - Ch54"
+  },
+  {
+    "order": 54,
+    "event_id": "tuy-ho-ai-chien-thuong",
+    "chapter_id": 55,
+    "volume": 1,
+    "time_label": "Q1 - Ch55"
+  },
+  {
+    "order": 55,
+    "event_id": "tuy-ho-ai-chien-ha",
+    "chapter_id": 56,
+    "volume": 1,
+    "time_label": "Q1 - Ch56"
+  },
+  {
+    "order": 56,
+    "event_id": "lay-cong-chuoc-toi",
+    "chapter_id": 57,
+    "volume": 1,
+    "time_label": "Q1 - Ch57"
+  },
+  {
+    "order": 57,
+    "event_id": "o-lai-thao-nguyen",
+    "chapter_id": 58,
+    "volume": 1,
+    "time_label": "Q1 - Ch58"
+  },
+  {
+    "order": 58,
+    "event_id": "truong-ton-lai-en",
+    "chapter_id": 59,
+    "volume": 1,
+    "time_label": "Q1 - Ch59"
+  },
+  {
+    "order": 59,
+    "event_id": "tieu-tuong-mac-ao-giap-bac",
+    "chapter_id": 60,
+    "volume": 1,
+    "time_label": "Q1 - Ch60"
+  },
+  {
+    "order": 60,
+    "event_id": "lai-gap-co-nhan",
+    "chapter_id": 61,
+    "volume": 1,
+    "time_label": "Q1 - Ch61"
+  },
+  {
+    "order": 61,
+    "event_id": "thien-nga-cua-thao-nguyen",
+    "chapter_id": 62,
+    "volume": 1,
+    "time_label": "Q1 - Ch62"
+  },
+  {
+    "order": 62,
+    "event_id": "khach-khong-moi-ma-en",
+    "chapter_id": 63,
+    "volume": 1,
+    "time_label": "Q1 - Ch63"
+  },
+  {
+    "order": 63,
+    "event_id": "ban-chat-gian-thuong",
+    "chapter_id": 64,
+    "volume": 1,
+    "time_label": "Q1 - Ch64"
+  },
+  {
+    "order": 64,
+    "event_id": "cong-chua-nghia-thanh",
+    "chapter_id": 65,
+    "volume": 1,
+    "time_label": "Q1 - Ch65"
+  },
+  {
+    "order": 65,
+    "event_id": "the-cuc-phuc-tap",
+    "chapter_id": 66,
+    "volume": 1,
+    "time_label": "Q1 - Ch66"
+  },
+  {
+    "order": 66,
+    "event_id": "bay-muu-lap-ke",
+    "chapter_id": 67,
+    "volume": 1,
+    "time_label": "Q1 - Ch67"
+  },
+  {
+    "order": 67,
+    "event_id": "uat-tri-lua-chon",
+    "chapter_id": 68,
+    "volume": 1,
+    "time_label": "Q1 - Ch68"
+  },
+  {
+    "order": 68,
+    "event_id": "sat-phat-quyet-oan",
+    "chapter_id": 69,
+    "volume": 1,
+    "time_label": "Q1 - Ch69"
+  },
+  {
+    "order": 69,
+    "event_id": "uy-chan-ot-quyet-thuong",
+    "chapter_id": 70,
+    "volume": 1,
+    "time_label": "Q1 - Ch70"
+  },
+  {
+    "order": 70,
+    "event_id": "uy-chan-ot-quyet-trung",
+    "chapter_id": 71,
+    "volume": 1,
+    "time_label": "Q1 - Ch71"
+  },
+  {
+    "order": 71,
+    "event_id": "uy-chan-ot-quyet-ha",
+    "chapter_id": 72,
+    "volume": 1,
+    "time_label": "Q1 - Ch72"
+  },
+  {
+    "order": 72,
+    "event_id": "y-chi-kien-cuong-tinh-cam-diu-dang-thuong",
+    "chapter_id": 73,
+    "volume": 1,
+    "time_label": "Q1 - Ch73"
+  },
+  {
+    "order": 73,
+    "event_id": "y-chi-kien-cuong-tinh-cam-diu-dang-ha",
+    "chapter_id": 74,
+    "volume": 1,
+    "time_label": "Q1 - Ch74"
+  },
+  {
+    "order": 74,
+    "event_id": "em-truoc-khi-hoi-kinh",
+    "chapter_id": 75,
+    "volume": 1,
+    "time_label": "Q1 - Ch75"
+  },
+  {
+    "order": 75,
+    "event_id": "tro-ve-kinh-thanh",
+    "chapter_id": 76,
+    "volume": 1,
+    "time_label": "Q1 - Ch76"
+  },
+  {
+    "order": 76,
+    "event_id": "khinh-nguoi-qua-ang",
+    "chapter_id": 77,
+    "volume": 1,
+    "time_label": "Q1 - Ch77"
+  },
+  {
+    "order": 77,
+    "event_id": "an-oan-phan-minh-thuong",
+    "chapter_id": 78,
+    "volume": 1,
+    "time_label": "Q1 - Ch78"
+  },
+  {
+    "order": 78,
+    "event_id": "an-oan-phan-minh-ha",
+    "chapter_id": 79,
+    "volume": 1,
+    "time_label": "Q1 - Ch79"
+  },
+  {
+    "order": 79,
+    "event_id": "tren-uong-gap-quy-nhan",
+    "chapter_id": 80,
+    "volume": 1,
+    "time_label": "Q1 - Ch80"
+  },
+  {
+    "order": 80,
+    "event_id": "cuoc-noi-chuyen-ban-em-o-vuong-phu",
+    "chapter_id": 81,
+    "volume": 1,
+    "time_label": "Q1 - Ch81"
+  },
+  {
+    "order": 81,
+    "event_id": "con-thinh-no-cua-ha-nhuoc",
+    "chapter_id": 82,
+    "volume": 1,
+    "time_label": "Q1 - Ch82"
+  },
+  {
+    "order": 82,
+    "event_id": "em-en-nguoi-xau",
+    "chapter_id": 83,
+    "volume": 1,
+    "time_label": "Q1 - Ch83"
+  },
+  {
+    "order": 83,
+    "event_id": "bien-co-o-cung-nhan-tho-1",
+    "chapter_id": 84,
+    "volume": 1,
+    "time_label": "Q1 - Ch84"
+  },
+  {
+    "order": 84,
+    "event_id": "bien-co-o-cung-nhan-tho-2",
+    "chapter_id": 85,
+    "volume": 1,
+    "time_label": "Q1 - Ch85"
+  },
+  {
+    "order": 85,
+    "event_id": "bien-co-o-cung-nhan-tho-3",
+    "chapter_id": 86,
+    "volume": 1,
+    "time_label": "Q1 - Ch86"
+  },
+  {
+    "order": 86,
+    "event_id": "bien-co-o-cung-nhan-tho-4",
+    "chapter_id": 87,
+    "volume": 1,
+    "time_label": "Q1 - Ch87"
+  },
+  {
+    "order": 87,
+    "event_id": "bien-co-o-cung-nhan-tho-5",
+    "chapter_id": 88,
+    "volume": 1,
+    "time_label": "Q1 - Ch88"
+  },
+  {
+    "order": 88,
+    "event_id": "bien-co-o-cung-nhan-tho-6",
+    "chapter_id": 89,
+    "volume": 1,
+    "time_label": "Q1 - Ch89"
+  },
+  {
+    "order": 89,
+    "event_id": "bien-co-o-cung-nhan-tho-7",
+    "chapter_id": 90,
+    "volume": 1,
+    "time_label": "Q1 - Ch90"
+  },
+  {
+    "order": 90,
+    "event_id": "bien-co-o-cung-nhan-tho-8",
+    "chapter_id": 91,
+    "volume": 1,
+    "time_label": "Q1 - Ch91"
+  },
+  {
+    "order": 91,
+    "event_id": "bien-co-o-cung-nhan-tho-9",
+    "chapter_id": 92,
+    "volume": 1,
+    "time_label": "Q1 - Ch92"
+  },
+  {
+    "order": 92,
+    "event_id": "ua-tre-cua-ai",
+    "chapter_id": 93,
+    "volume": 1,
+    "time_label": "Q1 - Ch93"
+  },
+  {
+    "order": 93,
+    "event_id": "cha-con-ho-ly",
+    "chapter_id": 94,
+    "volume": 1,
+    "time_label": "Q1 - Ch94"
+  },
+  {
+    "order": 94,
+    "event_id": "khan-cap-nhan-lenh",
+    "chapter_id": 95,
+    "volume": 1,
+    "time_label": "Q1 - Ch95"
+  },
+  {
+    "order": 95,
+    "event_id": "nguy-co-trung-trung",
+    "chapter_id": 96,
+    "volume": 1,
+    "time_label": "Q1 - Ch96"
+  },
+  {
+    "order": 96,
+    "event_id": "gap-bao-ong-o-tinh-hinh",
+    "chapter_id": 97,
+    "volume": 1,
+    "time_label": "Q1 - Ch97"
+  },
+  {
+    "order": 97,
+    "event_id": "em-tap-kich-phi-ho",
+    "chapter_id": 98,
+    "volume": 1,
+    "time_label": "Q1 - Ch98"
+  },
+  {
+    "order": 98,
+    "event_id": "su-gia-that-gia",
+    "chapter_id": 99,
+    "volume": 1,
+    "time_label": "Q1 - Ch99"
+  },
+  {
+    "order": 99,
+    "event_id": "nhan-vat-then-chot",
+    "chapter_id": 100,
+    "volume": 2,
+    "time_label": "Q2 - Ch100"
+  },
+  {
+    "order": 100,
+    "event_id": "ca-lon-sa-luoi",
+    "chapter_id": 101,
+    "volume": 2,
+    "time_label": "Q2 - Ch101"
+  },
+  {
+    "order": 101,
+    "event_id": "moi-nguoi-eu-co-tam-y",
+    "chapter_id": 102,
+    "volume": 2,
+    "time_label": "Q2 - Ch102"
+  },
+  {
+    "order": 102,
+    "event_id": "gap-rut-tiep-vien-ai-chau",
+    "chapter_id": 103,
+    "volume": 2,
+    "time_label": "Q2 - Ch103"
+  },
+  {
+    "order": 103,
+    "event_id": "gio-qua-nhan-mon",
+    "chapter_id": 104,
+    "volume": 2,
+    "time_label": "Q2 - Ch104"
+  },
+  {
+    "order": 104,
+    "event_id": "kieu-tuong-tranh-cong",
+    "chapter_id": 105,
+    "volume": 2,
+    "time_label": "Q2 - Ch105"
+  },
+  {
+    "order": 105,
+    "event_id": "lay-ao-thay-lenh",
+    "chapter_id": 106,
+    "volume": 2,
+    "time_label": "Q2 - Ch106"
+  },
+  {
+    "order": 106,
+    "event_id": "ket-qua-xau-nhat",
+    "chapter_id": 107,
+    "volume": 2,
+    "time_label": "Q2 - Ch107"
+  },
+  {
+    "order": 107,
+    "event_id": "manh-tuong-tu-a",
+    "chapter_id": 108,
+    "volume": 2,
+    "time_label": "Q2 - Ch108"
+  },
+  {
+    "order": 108,
+    "event_id": "duong-luong-au-hang",
+    "chapter_id": 109,
+    "volume": 2,
+    "time_label": "Q2 - Ch109"
+  },
+  {
+    "order": 109,
+    "event_id": "sac-thu-o-ba-kieu",
+    "chapter_id": 110,
+    "volume": 2,
+    "time_label": "Q2 - Ch110"
+  },
+  {
+    "order": 110,
+    "event_id": "cuoc-gap-go-nho-tai-quan-ruou",
+    "chapter_id": 111,
+    "volume": 2,
+    "time_label": "Q2 - Ch111"
+  },
+  {
+    "order": 111,
+    "event_id": "tranh-chap-trom-ngua",
+    "chapter_id": 112,
+    "volume": 2,
+    "time_label": "Q2 - Ch112"
+  },
+  {
+    "order": 112,
+    "event_id": "muon-gio-be-mang",
+    "chapter_id": 113,
+    "volume": 2,
+    "time_label": "Q2 - Ch113"
+  },
+  {
+    "order": 113,
+    "event_id": "cong-chua-moi-khach",
+    "chapter_id": 114,
+    "volume": 2,
+    "time_label": "Q2 - Ch114"
+  },
+  {
+    "order": 114,
+    "event_id": "thanh-kiem-tinh-yeu",
+    "chapter_id": 115,
+    "volume": 2,
+    "time_label": "Q2 - Ch115"
+  },
+  {
+    "order": 115,
+    "event_id": "giao-hen-sinh-tu",
+    "chapter_id": 116,
+    "volume": 2,
+    "time_label": "Q2 - Ch116"
+  },
+  {
+    "order": 116,
+    "event_id": "em-truoc-tran-chien",
+    "chapter_id": 117,
+    "volume": 2,
+    "time_label": "Q2 - Ch117"
+  },
+  {
+    "order": 117,
+    "event_id": "tran-au-sinh-tu",
+    "chapter_id": 118,
+    "volume": 2,
+    "time_label": "Q2 - Ch118"
+  },
+  {
+    "order": 118,
+    "event_id": "au-tranh-doi-o",
+    "chapter_id": 119,
+    "volume": 2,
+    "time_label": "Q2 - Ch119"
+  },
+  {
+    "order": 119,
+    "event_id": "thu-han-khac-sau-them",
+    "chapter_id": 120,
+    "volume": 2,
+    "time_label": "Q2 - Ch120"
+  },
+  {
+    "order": 120,
+    "event_id": "dan-quan-vao-bay",
+    "chapter_id": 121,
+    "volume": 2,
+    "time_label": "Q2 - Ch121"
+  },
+  {
+    "order": 121,
+    "event_id": "khen-ngoi-noi-thu-phong",
+    "chapter_id": 122,
+    "volume": 2,
+    "time_label": "Q2 - Ch122"
+  },
+  {
+    "order": 122,
+    "event_id": "giet-ga-doa-khi",
+    "chapter_id": 123,
+    "volume": 2,
+    "time_label": "Q2 - Ch123"
+  },
+  {
+    "order": 123,
+    "event_id": "thieu-nu-gap-canh-kho-xu",
+    "chapter_id": 124,
+    "volume": 2,
+    "time_label": "Q2 - Ch124"
+  },
+  {
+    "order": 124,
+    "event_id": "giup-tien-cuu-nguoi-gap-canh-kho-xu",
+    "chapter_id": 125,
+    "volume": 2,
+    "time_label": "Q2 - Ch125"
+  },
+  {
+    "order": 125,
+    "event_id": "dung-cam-xong-vao-nha-lao-huyen",
+    "chapter_id": 126,
+    "volume": 2,
+    "time_label": "Q2 - Ch126"
+  },
+  {
+    "order": 126,
+    "event_id": "giup-ban-khong-tiec-ca-mang-song",
+    "chapter_id": 127,
+    "volume": 2,
+    "time_label": "Q2 - Ch127"
+  },
+  {
+    "order": 127,
+    "event_id": "trang-si-tan-quynh",
+    "chapter_id": 128,
+    "volume": 2,
+    "time_label": "Q2 - Ch128"
+  },
+  {
+    "order": 128,
+    "event_id": "thuong-tao-tham-quan",
+    "chapter_id": 129,
+    "volume": 2,
+    "time_label": "Q2 - Ch129"
+  },
+  {
+    "order": 129,
+    "event_id": "muon-co-tang-qua",
+    "chapter_id": 130,
+    "volume": 2,
+    "time_label": "Q2 - Ch130"
+  },
+  {
+    "order": 130,
+    "event_id": "trinh-gia-xuan-thuy",
+    "chapter_id": 131,
+    "volume": 2,
+    "time_label": "Q2 - Ch131"
+  },
+  {
+    "order": 131,
+    "event_id": "len-o-thi-mua-qua",
+    "chapter_id": 132,
+    "volume": 2,
+    "time_label": "Q2 - Ch132"
+  },
+  {
+    "order": 132,
+    "event_id": "tiec-mung-sinh-nhat-cong-chua",
+    "chapter_id": 133,
+    "volume": 2,
+    "time_label": "Q2 - Ch133"
+  },
+  {
+    "order": 133,
+    "event_id": "mot-buoc-cung-khong-nhuong",
+    "chapter_id": 134,
+    "volume": 2,
+    "time_label": "Q2 - Ch134"
+  },
+  {
+    "order": 134,
+    "event_id": "thieu-nu-man-thu",
+    "chapter_id": 135,
+    "volume": 2,
+    "time_label": "Q2 - Ch135"
+  },
+  {
+    "order": 135,
+    "event_id": "au-co-kiem-loi",
+    "chapter_id": 136,
+    "volume": 2,
+    "time_label": "Q2 - Ch136"
+  },
+  {
+    "order": 136,
+    "event_id": "kho-phong-am-len",
+    "chapter_id": 137,
+    "volume": 2,
+    "time_label": "Q2 - Ch137"
+  },
+  {
+    "order": 137,
+    "event_id": "tieu-hau-trieu-kien",
+    "chapter_id": 138,
+    "volume": 2,
+    "time_label": "Q2 - Ch138"
+  },
+  {
+    "order": 138,
+    "event_id": "hoa-phuc-tuong-tro",
+    "chapter_id": 139,
+    "volume": 2,
+    "time_label": "Q2 - Ch139"
+  },
+  {
+    "order": 139,
+    "event_id": "cho-dua-vung-chac-moi",
+    "chapter_id": 140,
+    "volume": 2,
+    "time_label": "Q2 - Ch140"
+  },
+  {
+    "order": 140,
+    "event_id": "e-nghi-cua-khai-dan-kha-han",
+    "chapter_id": 141,
+    "volume": 2,
+    "time_label": "Q2 - Ch141"
+  },
+  {
+    "order": 141,
+    "event_id": "giai-thuong-kim-tinh",
+    "chapter_id": 142,
+    "volume": 2,
+    "time_label": "Q2 - Ch142"
+  },
+  {
+    "order": 142,
+    "event_id": "biet-nguoi-biet-ta",
+    "chapter_id": 143,
+    "volume": 2,
+    "time_label": "Q2 - Ch143"
+  },
+  {
+    "order": 143,
+    "event_id": "ten-ban-nhu-tia-chop",
+    "chapter_id": 144,
+    "volume": 2,
+    "time_label": "Q2 - Ch144"
+  },
+  {
+    "order": 144,
+    "event_id": "ca-lot-luoi",
+    "chapter_id": 145,
+    "volume": 2,
+    "time_label": "Q2 - Ch145"
+  },
+  {
+    "order": 145,
+    "event_id": "tam-phuong-oi-chat",
+    "chapter_id": 146,
+    "volume": 2,
+    "time_label": "Q2 - Ch146"
+  },
+  {
+    "order": 146,
+    "event_id": "thay-mot-biet-muoi",
+    "chapter_id": 147,
+    "volume": 2,
+    "time_label": "Q2 - Ch147"
+  },
+  {
+    "order": 147,
+    "event_id": "hoi-ngo-bat-ngo",
+    "chapter_id": 148,
+    "volume": 2,
+    "time_label": "Q2 - Ch148"
+  },
+  {
+    "order": 148,
+    "event_id": "te-vuong-cung-phung",
+    "chapter_id": 149,
+    "volume": 2,
+    "time_label": "Q2 - Ch149"
+  },
+  {
+    "order": 149,
+    "event_id": "hoi-nam-hoa",
+    "chapter_id": 150,
+    "volume": 2,
+    "time_label": "Q2 - Ch150"
+  },
+  {
+    "order": 150,
+    "event_id": "bang-huu-moi-tai-khach-iem",
+    "chapter_id": 151,
+    "volume": 2,
+    "time_label": "Q2 - Ch151"
+  },
+  {
+    "order": 151,
+    "event_id": "giao-kim-luyen-tien",
+    "chapter_id": 152,
+    "volume": 2,
+    "time_label": "Q2 - Ch152"
+  },
+  {
+    "order": 152,
+    "event_id": "gia-yen-o-bui-phu",
+    "chapter_id": 153,
+    "volume": 2,
+    "time_label": "Q2 - Ch153"
+  },
+  {
+    "order": 153,
+    "event_id": "gio-thu-toi-duong-gia",
+    "chapter_id": 154,
+    "volume": 2,
+    "time_label": "Q2 - Ch154"
+  },
+  {
+    "order": 154,
+    "event_id": "phan-phoi-thien-vi",
+    "chapter_id": 155,
+    "volume": 2,
+    "time_label": "Q2 - Ch155"
+  },
+  {
+    "order": 155,
+    "event_id": "tranh-oat-loi-ich",
+    "chapter_id": 156,
+    "volume": 2,
+    "time_label": "Q2 - Ch156"
+  },
+  {
+    "order": 156,
+    "event_id": "mat-bao-tin-tuc",
+    "chapter_id": 157,
+    "volume": 2,
+    "time_label": "Q2 - Ch157"
+  },
+  {
+    "order": 157,
+    "event_id": "xet-hoi-em-hom-o-tu-uong",
+    "chapter_id": 158,
+    "volume": 2,
+    "time_label": "Q2 - Ch158"
+  },
+  {
+    "order": 158,
+    "event_id": "lua-chon-cuoi-cung",
+    "chapter_id": 159,
+    "volume": 2,
+    "time_label": "Q2 - Ch159"
+  },
+  {
+    "order": 159,
+    "event_id": "tra-trang-van-xuan",
+    "chapter_id": 160,
+    "volume": 2,
+    "time_label": "Q2 - Ch160"
+  },
+  {
+    "order": 160,
+    "event_id": "long-phuong-my-ngoc",
+    "chapter_id": 161,
+    "volume": 2,
+    "time_label": "Q2 - Ch161"
+  },
+  {
+    "order": 161,
+    "event_id": "so-tai-ban-cung",
+    "chapter_id": 162,
+    "volume": 2,
+    "time_label": "Q2 - Ch162"
+  },
+  {
+    "order": 162,
+    "event_id": "giau-au-ho-uoi",
+    "chapter_id": 163,
+    "volume": 2,
+    "time_label": "Q2 - Ch163"
+  },
+  {
+    "order": 163,
+    "event_id": "tim-kiem-manh-moi",
+    "chapter_id": 164,
+    "volume": 2,
+    "time_label": "Q2 - Ch164"
+  },
+  {
+    "order": 164,
+    "event_id": "truy-hoi-toi-cung",
+    "chapter_id": 165,
+    "volume": 2,
+    "time_label": "Q2 - Ch165"
+  },
+  {
+    "order": 165,
+    "event_id": "nua-em-tham-van-xuat-tran",
+    "chapter_id": 166,
+    "volume": 2,
+    "time_label": "Q2 - Ch166"
+  },
+  {
+    "order": 166,
+    "event_id": "uy-hiep-bang-tinh-mang",
+    "chapter_id": 167,
+    "volume": 2,
+    "time_label": "Q2 - Ch167"
+  },
+  {
+    "order": 167,
+    "event_id": "ai-uy-hiep-ai",
+    "chapter_id": 168,
+    "volume": 2,
+    "time_label": "Q2 - Ch168"
+  },
+  {
+    "order": 168,
+    "event_id": "bi-ong-cuc-o",
+    "chapter_id": 169,
+    "volume": 2,
+    "time_label": "Q2 - Ch169"
+  },
+  {
+    "order": 169,
+    "event_id": "nam-hoa-kieu-hung",
+    "chapter_id": 170,
+    "volume": 2,
+    "time_label": "Q2 - Ch170"
+  },
+  {
+    "order": 170,
+    "event_id": "cao-biet-o-tuu-lau",
+    "chapter_id": 171,
+    "volume": 2,
+    "time_label": "Q2 - Ch171"
+  },
+  {
+    "order": 171,
+    "event_id": "cha-con-vu-van",
+    "chapter_id": 172,
+    "volume": 2,
+    "time_label": "Q2 - Ch172"
+  },
+  {
+    "order": 172,
+    "event_id": "duong-to-tro-ve",
+    "chapter_id": 173,
+    "volume": 2,
+    "time_label": "Q2 - Ch173"
+  },
+  {
+    "order": 173,
+    "event_id": "song-gio-hoi-phu",
+    "chapter_id": 174,
+    "volume": 2,
+    "time_label": "Q2 - Ch174"
+  },
+  {
+    "order": 174,
+    "event_id": "loi-noi-ep-giai-uu-phien",
+    "chapter_id": 175,
+    "volume": 2,
+    "time_label": "Q2 - Ch175"
+  },
+  {
+    "order": 175,
+    "event_id": "ong-chau-am-phan",
+    "chapter_id": 176,
+    "volume": 2,
+    "time_label": "Q2 - Ch176"
+  },
+  {
+    "order": 176,
+    "event_id": "tuan-tra-truong-thi",
+    "chapter_id": 177,
+    "volume": 2,
+    "time_label": "Q2 - Ch177"
+  },
+  {
+    "order": 177,
+    "event_id": "duong-to-day-chau",
+    "chapter_id": 178,
+    "volume": 2,
+    "time_label": "Q2 - Ch178"
+  },
+  {
+    "order": 178,
+    "event_id": "mui-ten-nghin-vang-1-2",
+    "chapter_id": 179,
+    "volume": 2,
+    "time_label": "Q2 - Ch179"
+  },
+  {
+    "order": 179,
+    "event_id": "tien-gian-ngu-phong",
+    "chapter_id": 180,
+    "volume": 2,
+    "time_label": "Q2 - Ch180"
+  },
+  {
+    "order": 180,
+    "event_id": "cai-trang-vi-hanh",
+    "chapter_id": 181,
+    "volume": 2,
+    "time_label": "Q2 - Ch181"
+  },
+  {
+    "order": 181,
+    "event_id": "tai-vach-mach-rung",
+    "chapter_id": 182,
+    "volume": 2,
+    "time_label": "Q2 - Ch182"
+  },
+  {
+    "order": 182,
+    "event_id": "moi-nguoi-co-lua-chon-rieng",
+    "chapter_id": 183,
+    "volume": 2,
+    "time_label": "Q2 - Ch183"
+  },
+  {
+    "order": 183,
+    "event_id": "thu-hoach-o-mat-that",
+    "chapter_id": 184,
+    "volume": 2,
+    "time_label": "Q2 - Ch184"
+  },
+  {
+    "order": 184,
+    "event_id": "phong-ba-keo-en",
+    "chapter_id": 185,
+    "volume": 2,
+    "time_label": "Q2 - Ch185"
+  },
+  {
+    "order": 185,
+    "event_id": "san-thua-thien",
+    "chapter_id": 186,
+    "volume": 2,
+    "time_label": "Q2 - Ch186"
+  },
+  {
+    "order": 186,
+    "event_id": "nghi-luan-cua-trieu-inh",
+    "chapter_id": 187,
+    "volume": 2,
+    "time_label": "Q2 - Ch187"
+  },
+  {
+    "order": 187,
+    "event_id": "tranh-phong-oi-lap-1-2",
+    "chapter_id": 188,
+    "volume": 2,
+    "time_label": "Q2 - Ch188"
+  },
+  {
+    "order": 188,
+    "event_id": "phai-ban-thuong-ra-sao",
+    "chapter_id": 189,
+    "volume": 2,
+    "time_label": "Q2 - Ch189"
+  },
+  {
+    "order": 189,
+    "event_id": "toi-dinh-chau-te-me",
+    "chapter_id": 190,
+    "volume": 2,
+    "time_label": "Q2 - Ch190"
+  },
+  {
+    "order": 190,
+    "event_id": "nghe-canh-bao-tu-phao-ai",
+    "chapter_id": 191,
+    "volume": 2,
+    "time_label": "Q2 - Ch191"
+  },
+  {
+    "order": 191,
+    "event_id": "xuat-hien-hanh-tung-quan-ich",
+    "chapter_id": 192,
+    "volume": 2,
+    "time_label": "Q2 - Ch192"
+  },
+  {
+    "order": 192,
+    "event_id": "cuoc-chien-au-quyet-tu-o-ai-ot-lua",
+    "chapter_id": 193,
+    "volume": 2,
+    "time_label": "Q2 - Ch193"
+  },
+  {
+    "order": 193,
+    "event_id": "oi-khach-thanh-chu",
+    "chapter_id": 194,
+    "volume": 2,
+    "time_label": "Q2 - Ch194"
+  },
+  {
+    "order": 194,
+    "event_id": "tro-ve-ai-loi",
+    "chapter_id": 195,
+    "volume": 2,
+    "time_label": "Q2 - Ch195"
+  },
+  {
+    "order": 195,
+    "event_id": "am-son-kha-han",
+    "chapter_id": 196,
+    "volume": 2,
+    "time_label": "Q2 - Ch196"
+  },
+  {
+    "order": 196,
+    "event_id": "vong-toc-ai-loi",
+    "chapter_id": 197,
+    "volume": 2,
+    "time_label": "Q2 - Ch197"
+  },
+  {
+    "order": 197,
+    "event_id": "chuoc-lai-thi-the",
+    "chapter_id": 198,
+    "volume": 2,
+    "time_label": "Q2 - Ch198"
+  },
+  {
+    "order": 198,
+    "event_id": "mon-loi-mau-dich",
+    "chapter_id": 199,
+    "volume": 2,
+    "time_label": "Q2 - Ch199"
+  },
+  {
+    "order": 199,
+    "event_id": "tuong-soai-tam-tinh",
+    "chapter_id": 200,
+    "volume": 3,
+    "time_label": "Q3 - Ch200"
+  },
+  {
+    "order": 200,
+    "event_id": "hanh-trinh-tro-ve-sau-tran-tuyet",
+    "chapter_id": 201,
+    "volume": 3,
+    "time_label": "Q3 - Ch201"
+  },
+  {
+    "order": 201,
+    "event_id": "moi-toi-ot-quyet",
+    "chapter_id": 202,
+    "volume": 3,
+    "time_label": "Q3 - Ch202"
+  },
+  {
+    "order": 202,
+    "event_id": "phi-dan-uong",
+    "chapter_id": 203,
+    "volume": 3,
+    "time_label": "Q3 - Ch203"
+  },
+  {
+    "order": 203,
+    "event_id": "ba-nu-nhan",
+    "chapter_id": 204,
+    "volume": 3,
+    "time_label": "Q3 - Ch204"
+  },
+  {
+    "order": 204,
+    "event_id": "su-thuc-ac-oc",
+    "chapter_id": 205,
+    "volume": 3,
+    "time_label": "Q3 - Ch205"
+  },
+  {
+    "order": 205,
+    "event_id": "lay-oc-tri-oc",
+    "chapter_id": 206,
+    "volume": 3,
+    "time_label": "Q3 - Ch206"
+  },
+  {
+    "order": 206,
+    "event_id": "phat-hien-khe-bat",
+    "chapter_id": 207,
+    "volume": 3,
+    "time_label": "Q3 - Ch207"
+  },
+  {
+    "order": 207,
+    "event_id": "khe-bat-giup-suc",
+    "chapter_id": 208,
+    "volume": 3,
+    "time_label": "Q3 - Ch208"
+  },
+  {
+    "order": 208,
+    "event_id": "em-tap-kich-am-son",
+    "chapter_id": 209,
+    "volume": 3,
+    "time_label": "Q3 - Ch209"
+  },
+  {
+    "order": 209,
+    "event_id": "tau-chuong-bien",
+    "chapter_id": 210,
+    "volume": 3,
+    "time_label": "Q3 - Ch210"
+  },
+  {
+    "order": 210,
+    "event_id": "nguoi-tu-kinh-thanh-en",
+    "chapter_id": 211,
+    "volume": 3,
+    "time_label": "Q3 - Ch211"
+  },
+  {
+    "order": 211,
+    "event_id": "khoi-bao-ong",
+    "chapter_id": 212,
+    "volume": 3,
+    "time_label": "Q3 - Ch212"
+  },
+  {
+    "order": 212,
+    "event_id": "huyet-chien-ai-loi-1",
+    "chapter_id": 213,
+    "volume": 3,
+    "time_label": "Q3 - Ch213"
+  },
+  {
+    "order": 213,
+    "event_id": "huyet-chien-ai-loi-2",
+    "chapter_id": 214,
+    "volume": 3,
+    "time_label": "Q3 - Ch214"
+  },
+  {
+    "order": 214,
+    "event_id": "huyet-chien-ai-loi-3",
+    "chapter_id": 215,
+    "volume": 3,
+    "time_label": "Q3 - Ch215"
+  },
+  {
+    "order": 215,
+    "event_id": "mot-tran-thanh-danh",
+    "chapter_id": 216,
+    "volume": 3,
+    "time_label": "Q3 - Ch216"
+  },
+  {
+    "order": 216,
+    "event_id": "thu-nha-tu-kinh-thanh",
+    "chapter_id": 217,
+    "volume": 3,
+    "time_label": "Q3 - Ch217"
+  },
+  {
+    "order": 217,
+    "event_id": "em-truoc-le-vu-lan",
+    "chapter_id": 218,
+    "volume": 3,
+    "time_label": "Q3 - Ch218"
+  },
+  {
+    "order": 218,
+    "event_id": "oan-gia-ngo-hep",
+    "chapter_id": 219,
+    "volume": 3,
+    "time_label": "Q3 - Ch219"
+  },
+  {
+    "order": 219,
+    "event_id": "hoi-en-le-vu-lan",
+    "chapter_id": 220,
+    "volume": 3,
+    "time_label": "Q3 - Ch220"
+  },
+  {
+    "order": 220,
+    "event_id": "giai-tich-nhu-mong",
+    "chapter_id": 221,
+    "volume": 3,
+    "time_label": "Q3 - Ch221"
+  },
+  {
+    "order": 221,
+    "event_id": "luoc-tro-phong-the",
+    "chapter_id": 222,
+    "volume": 3,
+    "time_label": "Q3 - Ch222"
+  },
+  {
+    "order": 222,
+    "event_id": "tieu-su-hoa-ai",
+    "chapter_id": 223,
+    "volume": 3,
+    "time_label": "Q3 - Ch223"
+  },
+  {
+    "order": 223,
+    "event_id": "tinh-oi-am-lanh",
+    "chapter_id": 224,
+    "volume": 3,
+    "time_label": "Q3 - Ch224"
+  },
+  {
+    "order": 224,
+    "event_id": "phung-vieng-phong-ba",
+    "chapter_id": 225,
+    "volume": 3,
+    "time_label": "Q3 - Ch225"
+  },
+  {
+    "order": 225,
+    "event_id": "noi-au-lo-cua-huyen-cam",
+    "chapter_id": 226,
+    "volume": 3,
+    "time_label": "Q3 - Ch226"
+  },
+  {
+    "order": 226,
+    "event_id": "am-hieu-thanh-y",
+    "chapter_id": 227,
+    "volume": 3,
+    "time_label": "Q3 - Ch227"
+  },
+  {
+    "order": 227,
+    "event_id": "ke-moi-cua-vu-van",
+    "chapter_id": 228,
+    "volume": 3,
+    "time_label": "Q3 - Ch228"
+  },
+  {
+    "order": 228,
+    "event_id": "muu-ke-lao-bui",
+    "chapter_id": 229,
+    "volume": 3,
+    "time_label": "Q3 - Ch229"
+  },
+  {
+    "order": 229,
+    "event_id": "quan-su-cua-te-vuong",
+    "chapter_id": 230,
+    "volume": 3,
+    "time_label": "Q3 - Ch230"
+  },
+  {
+    "order": 230,
+    "event_id": "mui-ten-bat-ngo",
+    "chapter_id": 231,
+    "volume": 3,
+    "time_label": "Q3 - Ch231"
+  },
+  {
+    "order": 231,
+    "event_id": "bien-rac-roi-thanh-on-gian",
+    "chapter_id": 232,
+    "volume": 3,
+    "time_label": "Q3 - Ch232"
+  },
+  {
+    "order": 232,
+    "event_id": "hai-vu-an-giet-nguoi-trong-em-trang",
+    "chapter_id": 233,
+    "volume": 3,
+    "time_label": "Q3 - Ch233"
+  },
+  {
+    "order": 233,
+    "event_id": "nhan-mat-chi",
+    "chapter_id": 234,
+    "volume": 3,
+    "time_label": "Q3 - Ch234"
+  },
+  {
+    "order": 234,
+    "event_id": "nguoi-lua-ta-gat",
+    "chapter_id": 235,
+    "volume": 3,
+    "time_label": "Q3 - Ch235"
+  },
+  {
+    "order": 235,
+    "event_id": "gap-co-nhan-o-nui-bac-mang",
+    "chapter_id": 236,
+    "volume": 3,
+    "time_label": "Q3 - Ch236"
+  },
+  {
+    "order": 236,
+    "event_id": "da-yen-cong-chua",
+    "chapter_id": 237,
+    "volume": 3,
+    "time_label": "Q3 - Ch237"
+  },
+  {
+    "order": 237,
+    "event_id": "da-yen-cong-chua-2",
+    "chapter_id": 238,
+    "volume": 3,
+    "time_label": "Q3 - Ch238"
+  },
+  {
+    "order": 238,
+    "event_id": "da-yen-cong-chua-3",
+    "chapter_id": 239,
+    "volume": 3,
+    "time_label": "Q3 - Ch239"
+  },
+  {
+    "order": 239,
+    "event_id": "ke-sach-cua-ke-ninh-than",
+    "chapter_id": 240,
+    "volume": 3,
+    "time_label": "Q3 - Ch240"
+  },
+  {
+    "order": 240,
+    "event_id": "nhan-lam-nguoi-ben-bo-song",
+    "chapter_id": 241,
+    "volume": 3,
+    "time_label": "Q3 - Ch241"
+  },
+  {
+    "order": 241,
+    "event_id": "thu-hoach-ban-au",
+    "chapter_id": 242,
+    "volume": 3,
+    "time_label": "Q3 - Ch242"
+  },
+  {
+    "order": 242,
+    "event_id": "canh-cao-nghiem-khac",
+    "chapter_id": 243,
+    "volume": 3,
+    "time_label": "Q3 - Ch243"
+  },
+  {
+    "order": 243,
+    "event_id": "buoc-phai-lo-dien",
+    "chapter_id": 244,
+    "volume": 3,
+    "time_label": "Q3 - Ch244"
+  },
+  {
+    "order": 244,
+    "event_id": "bay-lien-hoan",
+    "chapter_id": 245,
+    "volume": 3,
+    "time_label": "Q3 - Ch245"
+  },
+  {
+    "order": 245,
+    "event_id": "moi-vao-bay-1-2",
+    "chapter_id": 246,
+    "volume": 3,
+    "time_label": "Q3 - Ch246"
+  },
+  {
+    "order": 246,
+    "event_id": "chon-vo-phai-can-than",
+    "chapter_id": 247,
+    "volume": 3,
+    "time_label": "Q3 - Ch247"
+  },
+  {
+    "order": 247,
+    "event_id": "em-khuya-toi-tham-van-thi",
+    "chapter_id": 248,
+    "volume": 3,
+    "time_label": "Q3 - Ch248"
+  },
+  {
+    "order": 248,
+    "event_id": "duyen-inh-tam-sinh",
+    "chapter_id": 249,
+    "volume": 3,
+    "time_label": "Q3 - Ch249"
+  },
+  {
+    "order": 249,
+    "event_id": "doanh-chau-chi-bien",
+    "chapter_id": 250,
+    "volume": 3,
+    "time_label": "Q3 - Ch250"
+  },
+  {
+    "order": 250,
+    "event_id": "trieu-tap-tuong-tai-te-quan",
+    "chapter_id": 251,
+    "volume": 3,
+    "time_label": "Q3 - Ch251"
+  },
+  {
+    "order": 251,
+    "event_id": "hai-manh-tuong-au-nhau",
+    "chapter_id": 252,
+    "volume": 3,
+    "time_label": "Q3 - Ch252"
+  },
+  {
+    "order": 252,
+    "event_id": "tan-mau-day-con",
+    "chapter_id": 253,
+    "volume": 3,
+    "time_label": "Q3 - Ch253"
+  },
+  {
+    "order": 253,
+    "event_id": "hua-hen-voi-cong-chua",
+    "chapter_id": 254,
+    "volume": 3,
+    "time_label": "Q3 - Ch254"
+  },
+  {
+    "order": 254,
+    "event_id": "muon-binh-ot-quyet",
+    "chapter_id": 255,
+    "volume": 3,
+    "time_label": "Q3 - Ch255"
+  },
+  {
+    "order": 255,
+    "event_id": "si-tin-phat-uy",
+    "chapter_id": 256,
+    "volume": 3,
+    "time_label": "Q3 - Ch256"
+  },
+  {
+    "order": 256,
+    "event_id": "muon-uong-diet-quac",
+    "chapter_id": 257,
+    "volume": 3,
+    "time_label": "Q3 - Ch257"
+  },
+  {
+    "order": 257,
+    "event_id": "hanh-tung-ang-nghi-cua-luc-tra",
+    "chapter_id": 258,
+    "volume": 3,
+    "time_label": "Q3 - Ch258"
+  },
+  {
+    "order": 258,
+    "event_id": "ieu-bat-ngo-em-giao-thua",
+    "chapter_id": 259,
+    "volume": 3,
+    "time_label": "Q3 - Ch259"
+  },
+  {
+    "order": 259,
+    "event_id": "hoa-no-hoa-tan",
+    "chapter_id": 260,
+    "volume": 3,
+    "time_label": "Q3 - Ch260"
+  },
+  {
+    "order": 260,
+    "event_id": "tin-tuc-tuan-tra-phia-bac-en",
+    "chapter_id": 261,
+    "volume": 3,
+    "time_label": "Q3 - Ch261"
+  },
+  {
+    "order": 261,
+    "event_id": "au-moi-buon-lau",
+    "chapter_id": 262,
+    "volume": 3,
+    "time_label": "Q3 - Ch262"
+  },
+  {
+    "order": 262,
+    "event_id": "chau-trai-cau-cuu",
+    "chapter_id": 263,
+    "volume": 3,
+    "time_label": "Q3 - Ch263"
+  },
+  {
+    "order": 263,
+    "event_id": "bang-mat-khong-bang-long",
+    "chapter_id": 264,
+    "volume": 3,
+    "time_label": "Q3 - Ch264"
+  },
+  {
+    "order": 264,
+    "event_id": "vu-van-mat-bao",
+    "chapter_id": 265,
+    "volume": 3,
+    "time_label": "Q3 - Ch265"
+  },
+  {
+    "order": 265,
+    "event_id": "long-quan-kho-do",
+    "chapter_id": 266,
+    "volume": 3,
+    "time_label": "Q3 - Ch266"
+  },
+  {
+    "order": 266,
+    "event_id": "bat-uoc-ca-nguoi-lan-tang-vat",
+    "chapter_id": 267,
+    "volume": 3,
+    "time_label": "Q3 - Ch267"
+  },
+  {
+    "order": 267,
+    "event_id": "i-tuan-phia-ong-truong-thanh",
+    "chapter_id": 268,
+    "volume": 3,
+    "time_label": "Q3 - Ch268"
+  },
+  {
+    "order": 268,
+    "event_id": "su-kien-cao-quynh",
+    "chapter_id": 269,
+    "volume": 3,
+    "time_label": "Q3 - Ch269"
+  },
+  {
+    "order": 269,
+    "event_id": "muu-o-e-vuong-thuong",
+    "chapter_id": 270,
+    "volume": 3,
+    "time_label": "Q3 - Ch270"
+  },
+  {
+    "order": 270,
+    "event_id": "muu-o-e-vuong-ha",
+    "chapter_id": 271,
+    "volume": 3,
+    "time_label": "Q3 - Ch271"
+  },
+  {
+    "order": 271,
+    "event_id": "giam-sat-cung-phan-duong",
+    "chapter_id": 272,
+    "volume": 3,
+    "time_label": "Q3 - Ch272"
+  },
+  {
+    "order": 272,
+    "event_id": "noi-lo-cua-ly-uyen",
+    "chapter_id": 273,
+    "volume": 3,
+    "time_label": "Q3 - Ch273"
+  },
+  {
+    "order": 273,
+    "event_id": "nam-vung-the-chu-ong",
+    "chapter_id": 274,
+    "volume": 3,
+    "time_label": "Q3 - Ch274"
+  },
+  {
+    "order": 274,
+    "event_id": "mot-ban-ghi-chep",
+    "chapter_id": 275,
+    "volume": 3,
+    "time_label": "Q3 - Ch275"
+  },
+  {
+    "order": 275,
+    "event_id": "nghi-ngo-cung-tan-duong",
+    "chapter_id": 276,
+    "volume": 3,
+    "time_label": "Q3 - Ch276"
+  },
+  {
+    "order": 276,
+    "event_id": "tieu-nhan-then-chot",
+    "chapter_id": 277,
+    "volume": 3,
+    "time_label": "Q3 - Ch277"
+  },
+  {
+    "order": 277,
+    "event_id": "su-kien-phong-o",
+    "chapter_id": 278,
+    "volume": 3,
+    "time_label": "Q3 - Ch278"
+  },
+  {
+    "order": 278,
+    "event_id": "ao-te-am-luu",
+    "chapter_id": 279,
+    "volume": 3,
+    "time_label": "Q3 - Ch279"
+  },
+  {
+    "order": 279,
+    "event_id": "nhan-mat-chi-trong-em",
+    "chapter_id": 280,
+    "volume": 3,
+    "time_label": "Q3 - Ch280"
+  },
+  {
+    "order": 280,
+    "event_id": "ao-si-quan-su",
+    "chapter_id": 281,
+    "volume": 3,
+    "time_label": "Q3 - Ch281"
+  },
+  {
+    "order": 281,
+    "event_id": "nen-on-khach-qui",
+    "chapter_id": 282,
+    "volume": 3,
+    "time_label": "Q3 - Ch282"
+  },
+  {
+    "order": 282,
+    "event_id": "bao-loan-o-cho-bac",
+    "chapter_id": 283,
+    "volume": 3,
+    "time_label": "Q3 - Ch283"
+  },
+  {
+    "order": 283,
+    "event_id": "vua-am-vua-xoa",
+    "chapter_id": 284,
+    "volume": 3,
+    "time_label": "Q3 - Ch284"
+  },
+  {
+    "order": 284,
+    "event_id": "au-tri-au-ac",
+    "chapter_id": 285,
+    "volume": 3,
+    "time_label": "Q3 - Ch285"
+  },
+  {
+    "order": 285,
+    "event_id": "hai-canh",
+    "chapter_id": 286,
+    "volume": 3,
+    "time_label": "Q3 - Ch286"
+  },
+  {
+    "order": 286,
+    "event_id": "te-phu-tham-lo",
+    "chapter_id": 287,
+    "volume": 3,
+    "time_label": "Q3 - Ch287"
+  },
+  {
+    "order": 287,
+    "event_id": "man-thu-cuu-te-thien-tai",
+    "chapter_id": 288,
+    "volume": 3,
+    "time_label": "Q3 - Ch288"
+  },
+  {
+    "order": 288,
+    "event_id": "khong-day-vao-tieu-nhan",
+    "chapter_id": 289,
+    "volume": 3,
+    "time_label": "Q3 - Ch289"
+  },
+  {
+    "order": 289,
+    "event_id": "nguoi-khac-bo-thi-ta-dung",
+    "chapter_id": 290,
+    "volume": 3,
+    "time_label": "Q3 - Ch290"
+  },
+  {
+    "order": 290,
+    "event_id": "thoi-gio-gop-lua",
+    "chapter_id": 291,
+    "volume": 3,
+    "time_label": "Q3 - Ch291"
+  },
+  {
+    "order": 291,
+    "event_id": "nguoi-trong-cuoc-thuong-me-muoi",
+    "chapter_id": 292,
+    "volume": 3,
+    "time_label": "Q3 - Ch292"
+  },
+  {
+    "order": 292,
+    "event_id": "ke-hay-tong-tien-quan-vuong",
+    "chapter_id": 293,
+    "volume": 3,
+    "time_label": "Q3 - Ch293"
+  },
+  {
+    "order": 293,
+    "event_id": "nguy-co-gia-ca-luong-thuc",
+    "chapter_id": 294,
+    "volume": 3,
+    "time_label": "Q3 - Ch294"
+  },
+  {
+    "order": 294,
+    "event_id": "quan-lung-am-sau-lung",
+    "chapter_id": 295,
+    "volume": 3,
+    "time_label": "Q3 - Ch295"
+  },
+  {
+    "order": 295,
+    "event_id": "oc-co-gia-chu",
+    "chapter_id": 296,
+    "volume": 3,
+    "time_label": "Q3 - Ch296"
+  },
+  {
+    "order": 296,
+    "event_id": "hoa-thu-thanh-ban",
+    "chapter_id": 297,
+    "volume": 3,
+    "time_label": "Q3 - Ch297"
+  },
+  {
+    "order": 297,
+    "event_id": "tiec-ruou-hong-mon",
+    "chapter_id": 298,
+    "volume": 3,
+    "time_label": "Q3 - Ch298"
+  },
+  {
+    "order": 298,
+    "event_id": "mot-cu-chi-mang",
+    "chapter_id": 299,
+    "volume": 3,
+    "time_label": "Q3 - Ch299"
+  },
+  {
+    "order": 299,
+    "event_id": "gay-ong-ap-lung-ong",
+    "chapter_id": 300,
+    "volume": 4,
+    "time_label": "Q4 - Ch300"
+  },
+  {
+    "order": 300,
+    "event_id": "toi-buoc-uong-cung",
+    "chapter_id": 301,
+    "volume": 4,
+    "time_label": "Q4 - Ch301"
+  },
+  {
+    "order": 301,
+    "event_id": "chien-luoc-tay-vuc",
+    "chapter_id": 302,
+    "volume": 4,
+    "time_label": "Q4 - Ch302"
+  },
+  {
+    "order": 302,
+    "event_id": "ban-chuyen-hon-su",
+    "chapter_id": 303,
+    "volume": 4,
+    "time_label": "Q4 - Ch303"
+  },
+  {
+    "order": 303,
+    "event_id": "chuan-bi-on-dau",
+    "chapter_id": 304,
+    "volume": 4,
+    "time_label": "Q4 - Ch304"
+  },
+  {
+    "order": 304,
+    "event_id": "cung-uong-ruou-hop-can",
+    "chapter_id": 305,
+    "volume": 4,
+    "time_label": "Q4 - Ch305"
+  },
+  {
+    "order": 305,
+    "event_id": "lai-mat-sau-tan-hon",
+    "chapter_id": 306,
+    "volume": 4,
+    "time_label": "Q4 - Ch306"
+  },
+  {
+    "order": 306,
+    "event_id": "lan-au-i-su-tay-vuc",
+    "chapter_id": 307,
+    "volume": 4,
+    "time_label": "Q4 - Ch307"
+  },
+  {
+    "order": 307,
+    "event_id": "song-gio-xuat-binh",
+    "chapter_id": 308,
+    "volume": 4,
+    "time_label": "Q4 - Ch308"
+  },
+  {
+    "order": 308,
+    "event_id": "khong-ngo-gap-nhau",
+    "chapter_id": 309,
+    "volume": 4,
+    "time_label": "Q4 - Ch309"
+  },
+  {
+    "order": 309,
+    "event_id": "cuong-buc-du-do",
+    "chapter_id": 310,
+    "volume": 4,
+    "time_label": "Q4 - Ch310"
+  },
+  {
+    "order": 310,
+    "event_id": "co-vai-on-hoang",
+    "chapter_id": 311,
+    "volume": 4,
+    "time_label": "Q4 - Ch311"
+  },
+  {
+    "order": 311,
+    "event_id": "ban-em-tap-kich-nhu-vien",
+    "chapter_id": 312,
+    "volume": 4,
+    "time_label": "Q4 - Ch312"
+  },
+  {
+    "order": 312,
+    "event_id": "dung-tri-oat-y-ngo",
+    "chapter_id": 313,
+    "volume": 4,
+    "time_label": "Q4 - Ch313"
+  },
+  {
+    "order": 313,
+    "event_id": "chat-ut-uong-lui",
+    "chapter_id": 314,
+    "volume": 4,
+    "time_label": "Q4 - Ch314"
+  },
+  {
+    "order": 314,
+    "event_id": "trieu-cuc-lang-le-bien-oi",
+    "chapter_id": 315,
+    "volume": 4,
+    "time_label": "Q4 - Ch315"
+  },
+  {
+    "order": 315,
+    "event_id": "ma-tac-than-bi",
+    "chapter_id": 316,
+    "volume": 4,
+    "time_label": "Q4 - Ch316"
+  },
+  {
+    "order": 316,
+    "event_id": "em-trang-tron",
+    "chapter_id": 317,
+    "volume": 4,
+    "time_label": "Q4 - Ch317"
+  },
+  {
+    "order": 317,
+    "event_id": "cao-menh-phong-ba",
+    "chapter_id": 318,
+    "volume": 4,
+    "time_label": "Q4 - Ch318"
+  },
+  {
+    "order": 318,
+    "event_id": "tinh-the-lan-tran",
+    "chapter_id": 319,
+    "volume": 4,
+    "time_label": "Q4 - Ch319"
+  },
+  {
+    "order": 319,
+    "event_id": "mieng-nam-mo-bung-bo-dao-gam",
+    "chapter_id": 320,
+    "volume": 4,
+    "time_label": "Q4 - Ch320"
+  },
+  {
+    "order": 320,
+    "event_id": "loi-tien-tri-o-kinh-thanh",
+    "chapter_id": 321,
+    "volume": 4,
+    "time_label": "Q4 - Ch321"
+  },
+  {
+    "order": 321,
+    "event_id": "gan-vua-nhu-gan-ho",
+    "chapter_id": 322,
+    "volume": 4,
+    "time_label": "Q4 - Ch322"
+  },
+  {
+    "order": 322,
+    "event_id": "tren-uong-gap-ly-uyen",
+    "chapter_id": 323,
+    "volume": 4,
+    "time_label": "Q4 - Ch323"
+  },
+  {
+    "order": 323,
+    "event_id": "thai-o-nha-ho-bui",
+    "chapter_id": 324,
+    "volume": 4,
+    "time_label": "Q4 - Ch324"
+  },
+  {
+    "order": 324,
+    "event_id": "canh-cao-nghiem-khac",
+    "chapter_id": 325,
+    "volume": 4,
+    "time_label": "Q4 - Ch325"
+  },
+  {
+    "order": 325,
+    "event_id": "noi-truoc-oat-the",
+    "chapter_id": 326,
+    "volume": 4,
+    "time_label": "Q4 - Ch326"
+  },
+  {
+    "order": 326,
+    "event_id": "kho-be-tuong-tuong",
+    "chapter_id": 327,
+    "volume": 4,
+    "time_label": "Q4 - Ch327"
+  },
+  {
+    "order": 327,
+    "event_id": "ten-oc-tam-ly",
+    "chapter_id": 328,
+    "volume": 4,
+    "time_label": "Q4 - Ch328"
+  },
+  {
+    "order": 328,
+    "event_id": "ngam-mai-phuc-chu-tam-giet-nguoi",
+    "chapter_id": 329,
+    "volume": 4,
+    "time_label": "Q4 - Ch329"
+  },
+  {
+    "order": 329,
+    "event_id": "trieu-uong-oi-chat",
+    "chapter_id": 330,
+    "volume": 4,
+    "time_label": "Q4 - Ch330"
+  },
+  {
+    "order": 330,
+    "event_id": "mot-kiem-xuyen-tam",
+    "chapter_id": 331,
+    "volume": 4,
+    "time_label": "Q4 - Ch331"
+  },
+  {
+    "order": 331,
+    "event_id": "con-co-tham-y-khac",
+    "chapter_id": 332,
+    "volume": 4,
+    "time_label": "Q4 - Ch332"
+  },
+  {
+    "order": 332,
+    "event_id": "tham-vong-cua-nguyen-gia",
+    "chapter_id": 333,
+    "volume": 4,
+    "time_label": "Q4 - Ch333"
+  },
+  {
+    "order": 333,
+    "event_id": "lung-oan-thuy-van",
+    "chapter_id": 334,
+    "volume": 4,
+    "time_label": "Q4 - Ch334"
+  },
+  {
+    "order": 334,
+    "event_id": "lat-long",
+    "chapter_id": 335,
+    "volume": 4,
+    "time_label": "Q4 - Ch335"
+  },
+  {
+    "order": 335,
+    "event_id": "ky-an-tai-ky-chau",
+    "chapter_id": 336,
+    "volume": 4,
+    "time_label": "Q4 - Ch336"
+  },
+  {
+    "order": 336,
+    "event_id": "mui-ten-tren-thuyen",
+    "chapter_id": 337,
+    "volume": 4,
+    "time_label": "Q4 - Ch337"
+  },
+  {
+    "order": 337,
+    "event_id": "van-ao-vu-o",
+    "chapter_id": 338,
+    "volume": 4,
+    "time_label": "Q4 - Ch338"
+  },
+  {
+    "order": 338,
+    "event_id": "hiep-thu-nhat",
+    "chapter_id": 339,
+    "volume": 4,
+    "time_label": "Q4 - Ch339"
+  },
+  {
+    "order": 339,
+    "event_id": "tim-kiem-ot-pha",
+    "chapter_id": 340,
+    "volume": 4,
+    "time_label": "Q4 - Ch340"
+  },
+  {
+    "order": 340,
+    "event_id": "the-sung-giao-hung",
+    "chapter_id": 341,
+    "volume": 4,
+    "time_label": "Q4 - Ch341"
+  },
+  {
+    "order": 341,
+    "event_id": "ngan-dam-sua-sai",
+    "chapter_id": 342,
+    "volume": 4,
+    "time_label": "Q4 - Ch342"
+  },
+  {
+    "order": 342,
+    "event_id": "vu-oan-gia-hoa",
+    "chapter_id": 343,
+    "volume": 4,
+    "time_label": "Q4 - Ch343"
+  },
+  {
+    "order": 343,
+    "event_id": "than-tinh-nhu-nuoc",
+    "chapter_id": 344,
+    "volume": 4,
+    "time_label": "Q4 - Ch344"
+  },
+  {
+    "order": 344,
+    "event_id": "hai-nguoi-phu-nu-lan-au-gap-nhau",
+    "chapter_id": 345,
+    "volume": 4,
+    "time_label": "Q4 - Ch345"
+  },
+  {
+    "order": 345,
+    "event_id": "mon-qua-bat-ngo",
+    "chapter_id": 346,
+    "volume": 4,
+    "time_label": "Q4 - Ch346"
+  },
+  {
+    "order": 346,
+    "event_id": "loi-moi-cua-duong-gia",
+    "chapter_id": 347,
+    "volume": 4,
+    "time_label": "Q4 - Ch347"
+  },
+  {
+    "order": 347,
+    "event_id": "da-tam-lam-loan",
+    "chapter_id": 348,
+    "volume": 4,
+    "time_label": "Q4 - Ch348"
+  },
+  {
+    "order": 348,
+    "event_id": "cong-chua-an-duong",
+    "chapter_id": 349,
+    "volume": 4,
+    "time_label": "Q4 - Ch349"
+  },
+  {
+    "order": 349,
+    "event_id": "thon-nho-o-chuong-nam",
+    "chapter_id": 350,
+    "volume": 4,
+    "time_label": "Q4 - Ch350"
+  },
+  {
+    "order": 350,
+    "event_id": "thanh-chi-toi",
+    "chapter_id": 351,
+    "volume": 4,
+    "time_label": "Q4 - Ch351"
+  },
+  {
+    "order": 351,
+    "event_id": "su-than-huyen-bi",
+    "chapter_id": 352,
+    "volume": 4,
+    "time_label": "Q4 - Ch352"
+  },
+  {
+    "order": 352,
+    "event_id": "ot-quyet-thay-oi-khac-thuong",
+    "chapter_id": 353,
+    "volume": 4,
+    "time_label": "Q4 - Ch353"
+  },
+  {
+    "order": 353,
+    "event_id": "kim-tien-cua-kha-han",
+    "chapter_id": 354,
+    "volume": 4,
+    "time_label": "Q4 - Ch354"
+  },
+  {
+    "order": 354,
+    "event_id": "thien-nga-phuong-bac",
+    "chapter_id": 355,
+    "volume": 4,
+    "time_label": "Q4 - Ch355"
+  },
+  {
+    "order": 355,
+    "event_id": "cong-chua-nghia-thanh",
+    "chapter_id": 356,
+    "volume": 4,
+    "time_label": "Q4 - Ch356"
+  },
+  {
+    "order": 356,
+    "event_id": "thua-dip-hon-loan-pha-vong-vay",
+    "chapter_id": 357,
+    "volume": 4,
+    "time_label": "Q4 - Ch357"
+  },
+  {
+    "order": 357,
+    "event_id": "trong-long-hoang-e-sinh-ngai",
+    "chapter_id": 358,
+    "volume": 4,
+    "time_label": "Q4 - Ch358"
+  },
+  {
+    "order": 358,
+    "event_id": "chuan-bochien-tranh-voi-trieu-tien",
+    "chapter_id": 359,
+    "volume": 4,
+    "time_label": "Q4 - Ch359"
+  },
+  {
+    "order": 359,
+    "event_id": "lam-mua-lam-gio",
+    "chapter_id": 360,
+    "volume": 4,
+    "time_label": "Q4 - Ch360"
+  },
+  {
+    "order": 360,
+    "event_id": "lenh-ieu-binh-cua-binh-bo",
+    "chapter_id": 361,
+    "volume": 4,
+    "time_label": "Q4 - Ch361"
+  },
+  {
+    "order": 361,
+    "event_id": "nha-nho-ngo-sau",
+    "chapter_id": 362,
+    "volume": 4,
+    "time_label": "Q4 - Ch362"
+  },
+  {
+    "order": 362,
+    "event_id": "thai-thu-su-ao",
+    "chapter_id": 363,
+    "volume": 4,
+    "time_label": "Q4 - Ch363"
+  },
+  {
+    "order": 363,
+    "event_id": "vui-buon-cua-duong-gia",
+    "chapter_id": 364,
+    "volume": 4,
+    "time_label": "Q4 - Ch364"
+  },
+  {
+    "order": 364,
+    "event_id": "nguy-co-em-truoc",
+    "chapter_id": 365,
+    "volume": 4,
+    "time_label": "Q4 - Ch365"
+  },
+  {
+    "order": 365,
+    "event_id": "ly-uyen-lo-mieng",
+    "chapter_id": 366,
+    "volume": 4,
+    "time_label": "Q4 - Ch366"
+  },
+  {
+    "order": 366,
+    "event_id": "da-vong-cua-huyen-cam",
+    "chapter_id": 367,
+    "volume": 4,
+    "time_label": "Q4 - Ch367"
+  },
+  {
+    "order": 367,
+    "event_id": "mot-phong-thu",
+    "chapter_id": 368,
+    "volume": 4,
+    "time_label": "Q4 - Ch368"
+  },
+  {
+    "order": 368,
+    "event_id": "long-quan-nhu-ho",
+    "chapter_id": 369,
+    "volume": 4,
+    "time_label": "Q4 - Ch369"
+  },
+  {
+    "order": 369,
+    "event_id": "kien-uc-buc-phan",
+    "chapter_id": 370,
+    "volume": 4,
+    "time_label": "Q4 - Ch370"
+  },
+  {
+    "order": 370,
+    "event_id": "thu-thuc-tich-thien",
+    "chapter_id": 371,
+    "volume": 4,
+    "time_label": "Q4 - Ch371"
+  },
+  {
+    "order": 371,
+    "event_id": "mam-hoa-cua-duong-gia",
+    "chapter_id": 372,
+    "volume": 4,
+    "time_label": "Q4 - Ch372"
+  },
+  {
+    "order": 372,
+    "event_id": "dung-chu-tin-e-lap-nghiep",
+    "chapter_id": 373,
+    "volume": 4,
+    "time_label": "Q4 - Ch373"
+  },
+  {
+    "order": 373,
+    "event_id": "ieu-tra-ban-au-o-quan-te",
+    "chapter_id": 374,
+    "volume": 4,
+    "time_label": "Q4 - Ch374"
+  },
+  {
+    "order": 374,
+    "event_id": "tran-mo-man-cua-vuong-bac",
+    "chapter_id": 375,
+    "volume": 4,
+    "time_label": "Q4 - Ch375"
+  },
+  {
+    "order": 375,
+    "event_id": "tiec-thet-khach-xa",
+    "chapter_id": 376,
+    "volume": 4,
+    "time_label": "Q4 - Ch376"
+  },
+  {
+    "order": 376,
+    "event_id": "sat-nhan-vo-hinh",
+    "chapter_id": 377,
+    "volume": 4,
+    "time_label": "Q4 - Ch377"
+  },
+  {
+    "order": 377,
+    "event_id": "du-ran-ra-khoi-hang",
+    "chapter_id": 378,
+    "volume": 4,
+    "time_label": "Q4 - Ch378"
+  },
+  {
+    "order": 378,
+    "event_id": "duong-huyen-cam-hoi-kinh",
+    "chapter_id": 379,
+    "volume": 4,
+    "time_label": "Q4 - Ch379"
+  },
+  {
+    "order": 379,
+    "event_id": "han-cu-boc-phat",
+    "chapter_id": 380,
+    "volume": 4,
+    "time_label": "Q4 - Ch380"
+  },
+  {
+    "order": 380,
+    "event_id": "trang-si-tu-chat-tay",
+    "chapter_id": 381,
+    "volume": 4,
+    "time_label": "Q4 - Ch381"
+  },
+  {
+    "order": 381,
+    "event_id": "au-a-ngam-trong-quan-truong",
+    "chapter_id": 382,
+    "volume": 4,
+    "time_label": "Q4 - Ch382"
+  },
+  {
+    "order": 382,
+    "event_id": "choi-tro-hai-mat",
+    "chapter_id": 383,
+    "volume": 4,
+    "time_label": "Q4 - Ch383"
+  },
+  {
+    "order": 383,
+    "event_id": "ve-nam-ngu-ong",
+    "chapter_id": 384,
+    "volume": 4,
+    "time_label": "Q4 - Ch384"
+  },
+  {
+    "order": 384,
+    "event_id": "thoat-khoi-me-vong",
+    "chapter_id": 385,
+    "volume": 4,
+    "time_label": "Q4 - Ch385"
+  },
+  {
+    "order": 385,
+    "event_id": "muon-uoc-rut-ra",
+    "chapter_id": 386,
+    "volume": 4,
+    "time_label": "Q4 - Ch386"
+  },
+  {
+    "order": 386,
+    "event_id": "loi-khuyen-cua-hoang-hau",
+    "chapter_id": 387,
+    "volume": 4,
+    "time_label": "Q4 - Ch387"
+  },
+  {
+    "order": 387,
+    "event_id": "vi-khach-bat-ngo",
+    "chapter_id": 388,
+    "volume": 4,
+    "time_label": "Q4 - Ch388"
+  },
+  {
+    "order": 388,
+    "event_id": "tien-le-hau-binh",
+    "chapter_id": 389,
+    "volume": 4,
+    "time_label": "Q4 - Ch389"
+  },
+  {
+    "order": 389,
+    "event_id": "suy-nghi-cua-ly-mat",
+    "chapter_id": 390,
+    "volume": 4,
+    "time_label": "Q4 - Ch390"
+  },
+  {
+    "order": 390,
+    "event_id": "san-bang-ngoa-cuong",
+    "chapter_id": 391,
+    "volume": 4,
+    "time_label": "Q4 - Ch391"
+  },
+  {
+    "order": 391,
+    "event_id": "nhan-tai-ngheo-tung",
+    "chapter_id": 392,
+    "volume": 4,
+    "time_label": "Q4 - Ch392"
+  },
+  {
+    "order": 392,
+    "event_id": "nuoc-soi-lua-bong-o-duong-gia",
+    "chapter_id": 393,
+    "volume": 4,
+    "time_label": "Q4 - Ch393"
+  },
+  {
+    "order": 393,
+    "event_id": "lo-ra-van-e-mau-chot",
+    "chapter_id": 394,
+    "volume": 4,
+    "time_label": "Q4 - Ch394"
+  },
+  {
+    "order": 394,
+    "event_id": "than-nhien-nhu-khong",
+    "chapter_id": 395,
+    "volume": 4,
+    "time_label": "Q4 - Ch395"
+  },
+  {
+    "order": 395,
+    "event_id": "moi-toi-u-chau",
+    "chapter_id": 396,
+    "volume": 4,
+    "time_label": "Q4 - Ch396"
+  },
+  {
+    "order": 396,
+    "event_id": "vu-khi-bi-mat",
+    "chapter_id": 397,
+    "volume": 4,
+    "time_label": "Q4 - Ch397"
+  },
+  {
+    "order": 397,
+    "event_id": "mat-bao-tu-la-nghe",
+    "chapter_id": 398,
+    "volume": 4,
+    "time_label": "Q4 - Ch398"
+  },
+  {
+    "order": 398,
+    "event_id": "ot-nhien-co-chuyen",
+    "chapter_id": 399,
+    "volume": 4,
+    "time_label": "Q4 - Ch399"
+  },
+  {
+    "order": 399,
+    "event_id": "bi-e-doa-xuong-thuyen",
+    "chapter_id": 400,
+    "volume": 5,
+    "time_label": "Q5 - Ch400"
+  },
+  {
+    "order": 400,
+    "event_id": "ai-la-thich-khach",
+    "chapter_id": 401,
+    "volume": 5,
+    "time_label": "Q5 - Ch401"
+  },
+  {
+    "order": 401,
+    "event_id": "nham-chuc-quan-moi",
+    "chapter_id": 402,
+    "volume": 5,
+    "time_label": "Q5 - Ch402"
+  },
+  {
+    "order": 402,
+    "event_id": "binh-loan-tranh-quyen",
+    "chapter_id": 403,
+    "volume": 5,
+    "time_label": "Q5 - Ch403"
+  },
+  {
+    "order": 403,
+    "event_id": "chien-tranh-a-toi",
+    "chapter_id": 404,
+    "volume": 5,
+    "time_label": "Q5 - Ch404"
+  },
+  {
+    "order": 404,
+    "event_id": "ac-toi-ke-tieu-nhan",
+    "chapter_id": 405,
+    "volume": 5,
+    "time_label": "Q5 - Ch405"
+  },
+  {
+    "order": 405,
+    "event_id": "hai-thieu-nien-manh-me",
+    "chapter_id": 406,
+    "volume": 5,
+    "time_label": "Q5 - Ch406"
+  },
+  {
+    "order": 406,
+    "event_id": "ba-luc-luong-the-luc",
+    "chapter_id": 407,
+    "volume": 5,
+    "time_label": "Q5 - Ch407"
+  },
+  {
+    "order": 407,
+    "event_id": "thu-luoi-bat-ca",
+    "chapter_id": 408,
+    "volume": 5,
+    "time_label": "Q5 - Ch408"
+  },
+  {
+    "order": 408,
+    "event_id": "suy-tu-tinh-bao",
+    "chapter_id": 409,
+    "volume": 5,
+    "time_label": "Q5 - Ch409"
+  },
+  {
+    "order": 409,
+    "event_id": "ruc-rich-tung-buoc",
+    "chapter_id": 410,
+    "volume": 5,
+    "time_label": "Q5 - Ch410"
+  },
+  {
+    "order": 410,
+    "event_id": "lay-oc-tri-oc",
+    "chapter_id": 411,
+    "volume": 5,
+    "time_label": "Q5 - Ch411"
+  },
+  {
+    "order": 411,
+    "event_id": "u-chau-dep-yen-quan-giac",
+    "chapter_id": 412,
+    "volume": 5,
+    "time_label": "Q5 - Ch412"
+  },
+  {
+    "order": 412,
+    "event_id": "lieu-ong-loan-chien",
+    "chapter_id": 413,
+    "volume": 5,
+    "time_label": "Q5 - Ch413"
+  },
+  {
+    "order": 413,
+    "event_id": "ton-that-o-thanh-lieu",
+    "chapter_id": 414,
+    "volume": 5,
+    "time_label": "Q5 - Ch414"
+  },
+  {
+    "order": 414,
+    "event_id": "eu-a-hoc-uoc",
+    "chapter_id": 415,
+    "volume": 5,
+    "time_label": "Q5 - Ch415"
+  },
+  {
+    "order": 415,
+    "event_id": "bay-toi-chia-se-phien-muon",
+    "chapter_id": 416,
+    "volume": 5,
+    "time_label": "Q5 - Ch416"
+  },
+  {
+    "order": 416,
+    "event_id": "thuyet-phuc-ly-tinh",
+    "chapter_id": 417,
+    "volume": 5,
+    "time_label": "Q5 - Ch417"
+  },
+  {
+    "order": 417,
+    "event_id": "ly-suy-tu-duong-ngam-nghi",
+    "chapter_id": 418,
+    "volume": 5,
+    "time_label": "Q5 - Ch418"
+  },
+  {
+    "order": 418,
+    "event_id": "lan-au-gap-kien-uc",
+    "chapter_id": 419,
+    "volume": 5,
+    "time_label": "Q5 - Ch419"
+  },
+  {
+    "order": 419,
+    "event_id": "bo-cuc-canh-ben",
+    "chapter_id": 420,
+    "volume": 5,
+    "time_label": "Q5 - Ch420"
+  },
+  {
+    "order": 420,
+    "event_id": "ran-oc-trong-cung",
+    "chapter_id": 421,
+    "volume": 5,
+    "time_label": "Q5 - Ch421"
+  },
+  {
+    "order": 421,
+    "event_id": "da-tam-dan-dan-lo-ra",
+    "chapter_id": 422,
+    "volume": 5,
+    "time_label": "Q5 - Ch422"
+  },
+  {
+    "order": 422,
+    "event_id": "roi-khoi-kinh-thanh-trong-em-tuyet",
+    "chapter_id": 423,
+    "volume": 5,
+    "time_label": "Q5 - Ch423"
+  },
+  {
+    "order": 423,
+    "event_id": "vot-bien-gioi-tieu-diet-phi",
+    "chapter_id": 424,
+    "volume": 5,
+    "time_label": "Q5 - Ch424"
+  },
+  {
+    "order": 424,
+    "event_id": "thu-gui-tu-kinh-thanh",
+    "chapter_id": 425,
+    "volume": 5,
+    "time_label": "Q5 - Ch425"
+  },
+  {
+    "order": 425,
+    "event_id": "nguoi-co-oc",
+    "chapter_id": 426,
+    "volume": 5,
+    "time_label": "Q5 - Ch426"
+  },
+  {
+    "order": 426,
+    "event_id": "khung-hoang-trieu-hoi",
+    "chapter_id": 427,
+    "volume": 5,
+    "time_label": "Q5 - Ch427"
+  },
+  {
+    "order": 427,
+    "event_id": "tuu-lau-o-cho-nam",
+    "chapter_id": 428,
+    "volume": 5,
+    "time_label": "Q5 - Ch428"
+  },
+  {
+    "order": 428,
+    "event_id": "cai-trang-vi-hanh",
+    "chapter_id": 429,
+    "volume": 5,
+    "time_label": "Q5 - Ch429"
+  },
+  {
+    "order": 429,
+    "event_id": "cha-con-nga-bai",
+    "chapter_id": 430,
+    "volume": 5,
+    "time_label": "Q5 - Ch430"
+  },
+  {
+    "order": 430,
+    "event_id": "nguoi-toi-tu-phuong-nam",
+    "chapter_id": 431,
+    "volume": 5,
+    "time_label": "Q5 - Ch431"
+  },
+  {
+    "order": 431,
+    "event_id": "ai-chien-o-quan-te",
+    "chapter_id": 432,
+    "volume": 5,
+    "time_label": "Q5 - Ch432"
+  },
+  {
+    "order": 432,
+    "event_id": "mot-tran-thanh-danh",
+    "chapter_id": 433,
+    "volume": 5,
+    "time_label": "Q5 - Ch433"
+  },
+  {
+    "order": 433,
+    "event_id": "em-truoc-giong-bao",
+    "chapter_id": 434,
+    "volume": 5,
+    "time_label": "Q5 - Ch434"
+  },
+  {
+    "order": 434,
+    "event_id": "khan-truong-bo-tri",
+    "chapter_id": 435,
+    "volume": 5,
+    "time_label": "Q5 - Ch435"
+  },
+  {
+    "order": 435,
+    "event_id": "nguyen-gia-tao-phan",
+    "chapter_id": 436,
+    "volume": 5,
+    "time_label": "Q5 - Ch436"
+  },
+  {
+    "order": 436,
+    "event_id": "huyen-cam-khoi-su",
+    "chapter_id": 437,
+    "volume": 5,
+    "time_label": "Q5 - Ch437"
+  },
+  {
+    "order": 437,
+    "event_id": "uu-lo-cua-duong-quang",
+    "chapter_id": 438,
+    "volume": 5,
+    "time_label": "Q5 - Ch438"
+  },
+  {
+    "order": 438,
+    "event_id": "lua-chon-cua-nguyen-khanh",
+    "chapter_id": 439,
+    "volume": 5,
+    "time_label": "Q5 - Ch439"
+  },
+  {
+    "order": 439,
+    "event_id": "ot-pha-iem-mau-chot",
+    "chapter_id": 440,
+    "volume": 5,
+    "time_label": "Q5 - Ch440"
+  },
+  {
+    "order": 440,
+    "event_id": "loi-thoat-trong-uong-cung",
+    "chapter_id": 441,
+    "volume": 5,
+    "time_label": "Q5 - Ch441"
+  },
+  {
+    "order": 441,
+    "event_id": "oat-vi",
+    "chapter_id": 442,
+    "volume": 5,
+    "time_label": "Q5 - Ch442"
+  },
+  {
+    "order": 442,
+    "event_id": "van-bai-lat-ngua-cuoi-cung",
+    "chapter_id": 443,
+    "volume": 5,
+    "time_label": "Q5 - Ch443"
+  },
+  {
+    "order": 443,
+    "event_id": "nem-chuot-so-vo-o",
+    "chapter_id": 444,
+    "volume": 5,
+    "time_label": "Q5 - Ch444"
+  },
+  {
+    "order": 444,
+    "event_id": "dong-chay-ngam-cuon-trao",
+    "chapter_id": 445,
+    "volume": 5,
+    "time_label": "Q5 - Ch445"
+  },
+  {
+    "order": 445,
+    "event_id": "cau-hien-nhu-khat",
+    "chapter_id": 446,
+    "volume": 5,
+    "time_label": "Q5 - Ch446"
+  },
+  {
+    "order": 446,
+    "event_id": "khung-hoang-tai-nguyen",
+    "chapter_id": 447,
+    "volume": 5,
+    "time_label": "Q5 - Ch447"
+  },
+  {
+    "order": 447,
+    "event_id": "tranh-oat-quang-sat",
+    "chapter_id": 448,
+    "volume": 5,
+    "time_label": "Q5 - Ch448"
+  },
+  {
+    "order": 448,
+    "event_id": "cuoc-tran-ap-tan-bao",
+    "chapter_id": 449,
+    "volume": 5,
+    "time_label": "Q5 - Ch449"
+  },
+  {
+    "order": 449,
+    "event_id": "khuyech-truong-the-luc",
+    "chapter_id": 450,
+    "volume": 5,
+    "time_label": "Q5 - Ch450"
+  },
+  {
+    "order": 450,
+    "event_id": "tinh-toan-sau-lung",
+    "chapter_id": 451,
+    "volume": 5,
+    "time_label": "Q5 - Ch451"
+  },
+  {
+    "order": 451,
+    "event_id": "tinh-toan-sau-lung-2",
+    "chapter_id": 452,
+    "volume": 5,
+    "time_label": "Q5 - Ch452"
+  },
+  {
+    "order": 452,
+    "event_id": "tinh-toan-sau-lung-3",
+    "chapter_id": 453,
+    "volume": 5,
+    "time_label": "Q5 - Ch453"
+  },
+  {
+    "order": 453,
+    "event_id": "nguoi-tu-xa-toi",
+    "chapter_id": 454,
+    "volume": 5,
+    "time_label": "Q5 - Ch454"
+  },
+  {
+    "order": 454,
+    "event_id": "anh-mat-sau-xa",
+    "chapter_id": 455,
+    "volume": 5,
+    "time_label": "Q5 - Ch455"
+  },
+  {
+    "order": 455,
+    "event_id": "mo-k-ay-be",
+    "chapter_id": 456,
+    "volume": 5,
+    "time_label": "Q5 - Ch456"
+  },
+  {
+    "order": 456,
+    "event_id": "bat-ngo-trong-truong-thi",
+    "chapter_id": 457,
+    "volume": 5,
+    "time_label": "Q5 - Ch457"
+  },
+  {
+    "order": 457,
+    "event_id": "giu-lai-uong-lui",
+    "chapter_id": 458,
+    "volume": 5,
+    "time_label": "Q5 - Ch458"
+  },
+  {
+    "order": 458,
+    "event_id": "tai-hoa-vi-noi-danh",
+    "chapter_id": 459,
+    "volume": 5,
+    "time_label": "Q5 - Ch459"
+  },
+  {
+    "order": 459,
+    "event_id": "tim-kiem-quan-tu",
+    "chapter_id": 460,
+    "volume": 5,
+    "time_label": "Q5 - Ch460"
+  },
+  {
+    "order": 460,
+    "event_id": "bac-ot-quyet-cau-vien",
+    "chapter_id": 461,
+    "volume": 5,
+    "time_label": "Q5 - Ch461"
+  },
+  {
+    "order": 461,
+    "event_id": "phong-chau-mo-rong-ve-huong-ong",
+    "chapter_id": 462,
+    "volume": 5,
+    "time_label": "Q5 - Ch462"
+  },
+  {
+    "order": 462,
+    "event_id": "cho-co-hoi",
+    "chapter_id": 463,
+    "volume": 5,
+    "time_label": "Q5 - Ch463"
+  },
+  {
+    "order": 463,
+    "event_id": "loi-tien-tri-tai-kinh-thanh",
+    "chapter_id": 464,
+    "volume": 5,
+    "time_label": "Q5 - Ch464"
+  },
+  {
+    "order": 464,
+    "event_id": "oi-pho-khan-cap",
+    "chapter_id": 465,
+    "volume": 5,
+    "time_label": "Q5 - Ch465"
+  },
+  {
+    "order": 465,
+    "event_id": "tranh-oat-nhan-khau",
+    "chapter_id": 466,
+    "volume": 5,
+    "time_label": "Q5 - Ch466"
+  },
+  {
+    "order": 466,
+    "event_id": "tinh-the-ac-liet",
+    "chapter_id": 467,
+    "volume": 5,
+    "time_label": "Q5 - Ch467"
+  },
+  {
+    "order": 467,
+    "event_id": "muu-sau-ke-hiem",
+    "chapter_id": 468,
+    "volume": 5,
+    "time_label": "Q5 - Ch468"
+  },
+  {
+    "order": 468,
+    "event_id": "con-gian-cua-duong-quang",
+    "chapter_id": 469,
+    "volume": 5,
+    "time_label": "Q5 - Ch469"
+  },
+  {
+    "order": 469,
+    "event_id": "tuan-tra-tai-bac",
+    "chapter_id": 470,
+    "volume": 5,
+    "time_label": "Q5 - Ch470"
+  },
+  {
+    "order": 470,
+    "event_id": "dan-moi-hoa-ve-huong-ong",
+    "chapter_id": 471,
+    "volume": 5,
+    "time_label": "Q5 - Ch471"
+  },
+  {
+    "order": 471,
+    "event_id": "binh-vay-nhan-mon",
+    "chapter_id": 472,
+    "volume": 5,
+    "time_label": "Q5 - Ch472"
+  },
+  {
+    "order": 472,
+    "event_id": "bi-ep-cau-vien",
+    "chapter_id": 473,
+    "volume": 5,
+    "time_label": "Q5 - Ch473"
+  },
+  {
+    "order": 473,
+    "event_id": "ieu-kien-ha-khac",
+    "chapter_id": 474,
+    "volume": 5,
+    "time_label": "Q5 - Ch474"
+  },
+  {
+    "order": 474,
+    "event_id": "cong-chua-a-man",
+    "chapter_id": 475,
+    "volume": 5,
+    "time_label": "Q5 - Ch475"
+  },
+  {
+    "order": 475,
+    "event_id": "vien-quan-a-en",
+    "chapter_id": 476,
+    "volume": 5,
+    "time_label": "Q5 - Ch476"
+  },
+  {
+    "order": 476,
+    "event_id": "ngan-chan-chu-luc",
+    "chapter_id": 477,
+    "volume": 5,
+    "time_label": "Q5 - Ch477"
+  },
+  {
+    "order": 477,
+    "event_id": "cuoc-chien-mo-man-o-nhan-mon",
+    "chapter_id": 478,
+    "volume": 5,
+    "time_label": "Q5 - Ch478"
+  },
+  {
+    "order": 478,
+    "event_id": "oi-quan-anh-up-theo-hai-uong",
+    "chapter_id": 479,
+    "volume": 5,
+    "time_label": "Q5 - Ch479"
+  },
+  {
+    "order": 479,
+    "event_id": "truoc-tay-hinh-quan",
+    "chapter_id": 480,
+    "volume": 5,
+    "time_label": "Q5 - Ch480"
+  },
+  {
+    "order": 480,
+    "event_id": "the-cuc-dan-thay-oi",
+    "chapter_id": 481,
+    "volume": 5,
+    "time_label": "Q5 - Ch481"
+  },
+  {
+    "order": 481,
+    "event_id": "tam-tram-trang-si",
+    "chapter_id": 482,
+    "volume": 5,
+    "time_label": "Q5 - Ch482"
+  },
+  {
+    "order": 482,
+    "event_id": "mot-linh-quan-tuy-cuoi-cung",
+    "chapter_id": 483,
+    "volume": 5,
+    "time_label": "Q5 - Ch483"
+  },
+  {
+    "order": 483,
+    "event_id": "yeu-cau-cua-than",
+    "chapter_id": 484,
+    "volume": 5,
+    "time_label": "Q5 - Ch484"
+  },
+  {
+    "order": 484,
+    "event_id": "an-tron-o-thuong-lac",
+    "chapter_id": 485,
+    "volume": 5,
+    "time_label": "Q5 - Ch485"
+  },
+  {
+    "order": 485,
+    "event_id": "e-vuong-that-tin",
+    "chapter_id": 486,
+    "volume": 5,
+    "time_label": "Q5 - Ch486"
+  },
+  {
+    "order": 486,
+    "event_id": "tran-chien-ngam-ve-tinh-bao",
+    "chapter_id": 487,
+    "volume": 5,
+    "time_label": "Q5 - Ch487"
+  },
+  {
+    "order": 487,
+    "event_id": "lo-so-ho",
+    "chapter_id": 488,
+    "volume": 5,
+    "time_label": "Q5 - Ch488"
+  },
+  {
+    "order": 488,
+    "event_id": "da-tam-cua-ot-quyet",
+    "chapter_id": 489,
+    "volume": 5,
+    "time_label": "Q5 - Ch489"
+  },
+  {
+    "order": 489,
+    "event_id": "phan-chia-ngoa-cuong",
+    "chapter_id": 490,
+    "volume": 5,
+    "time_label": "Q5 - Ch490"
+  },
+  {
+    "order": 490,
+    "event_id": "thanh-lap-vay-canh",
+    "chapter_id": 491,
+    "volume": 5,
+    "time_label": "Q5 - Ch491"
+  },
+  {
+    "order": 491,
+    "event_id": "mo-binh-o-thai-nguyen",
+    "chapter_id": 492,
+    "volume": 5,
+    "time_label": "Q5 - Ch492"
+  },
+  {
+    "order": 492,
+    "event_id": "mot-ten-tieu-binh",
+    "chapter_id": 493,
+    "volume": 5,
+    "time_label": "Q5 - Ch493"
+  },
+  {
+    "order": 493,
+    "event_id": "nhan-co-ve-bac",
+    "chapter_id": 496,
+    "volume": 5,
+    "time_label": "Q5 - Ch496"
+  },
+  {
+    "order": 494,
+    "event_id": "thu-phuc-quan-te",
+    "chapter_id": 497,
+    "volume": 5,
+    "time_label": "Q5 - Ch497"
+  },
+  {
+    "order": 495,
+    "event_id": "phuc-hoi-lai-su-song",
+    "chapter_id": 498,
+    "volume": 5,
+    "time_label": "Q5 - Ch498"
+  },
+  {
+    "order": 496,
+    "event_id": "thau-tom-quan-linh-vo",
+    "chapter_id": 499,
+    "volume": 5,
+    "time_label": "Q5 - Ch499"
+  },
+  {
+    "order": 497,
+    "event_id": "vo-cung-lo-lang",
+    "chapter_id": 500,
+    "volume": 6,
+    "time_label": "Q6 - Ch500"
+  },
+  {
+    "order": 498,
+    "event_id": "ong-son-tai-khoi",
+    "chapter_id": 501,
+    "volume": 6,
+    "time_label": "Q6 - Ch501"
+  },
+  {
+    "order": 499,
+    "event_id": "bo-phieu-bieu-quyet",
+    "chapter_id": 502,
+    "volume": 6,
+    "time_label": "Q6 - Ch502"
+  },
+  {
+    "order": 500,
+    "event_id": "song-quy-quan-lung",
+    "chapter_id": 503,
+    "volume": 6,
+    "time_label": "Q6 - Ch503"
+  },
+  {
+    "order": 501,
+    "event_id": "oc-tam-cua-ly-uyen",
+    "chapter_id": 504,
+    "volume": 6,
+    "time_label": "Q6 - Ch504"
+  },
+  {
+    "order": 502,
+    "event_id": "an-cu-khong-quen-nguy-hiem",
+    "chapter_id": 505,
+    "volume": 6,
+    "time_label": "Q6 - Ch505"
+  },
+  {
+    "order": 503,
+    "event_id": "am-tuyen-cua-oc-co",
+    "chapter_id": 506,
+    "volume": 6,
+    "time_label": "Q6 - Ch506"
+  },
+  {
+    "order": 504,
+    "event_id": "nam-cai-trang-nu",
+    "chapter_id": 507,
+    "volume": 6,
+    "time_label": "Q6 - Ch507"
+  },
+  {
+    "order": 505,
+    "event_id": "tran-chien-o-ai-hai-tu",
+    "chapter_id": 508,
+    "volume": 6,
+    "time_label": "Q6 - Ch508"
+  },
+  {
+    "order": 506,
+    "event_id": "e-lo-da-tam",
+    "chapter_id": 509,
+    "volume": 6,
+    "time_label": "Q6 - Ch509"
+  },
+  {
+    "order": 507,
+    "event_id": "lao-tuong-chon-lua",
+    "chapter_id": 510,
+    "volume": 6,
+    "time_label": "Q6 - Ch510"
+  },
+  {
+    "order": 508,
+    "event_id": "bien-co-o-quan-trung",
+    "chapter_id": 511,
+    "volume": 6,
+    "time_label": "Q6 - Ch511"
+  },
+  {
+    "order": 509,
+    "event_id": "bat-ke-gian-dam-tai-tran",
+    "chapter_id": 512,
+    "volume": 6,
+    "time_label": "Q6 - Ch512"
+  },
+  {
+    "order": 510,
+    "event_id": "nguy-co-dan-en",
+    "chapter_id": 513,
+    "volume": 6,
+    "time_label": "Q6 - Ch513"
+  },
+  {
+    "order": 511,
+    "event_id": "ba-ieu-kien",
+    "chapter_id": 514,
+    "volume": 6,
+    "time_label": "Q6 - Ch514"
+  },
+  {
+    "order": 512,
+    "event_id": "lien-minh-uyen-ot",
+    "chapter_id": 515,
+    "volume": 6,
+    "time_label": "Q6 - Ch515"
+  },
+  {
+    "order": 513,
+    "event_id": "vay-nguy-cuu-trieu",
+    "chapter_id": 516,
+    "volume": 6,
+    "time_label": "Q6 - Ch516"
+  },
+  {
+    "order": 514,
+    "event_id": "tiep-can-ai-quan",
+    "chapter_id": 517,
+    "volume": 6,
+    "time_label": "Q6 - Ch517"
+  },
+  {
+    "order": 515,
+    "event_id": "san-sang-ung-chien",
+    "chapter_id": 518,
+    "volume": 6,
+    "time_label": "Q6 - Ch518"
+  },
+  {
+    "order": 516,
+    "event_id": "tai-chien-ai-loi",
+    "chapter_id": 519,
+    "volume": 6,
+    "time_label": "Q6 - Ch519"
+  },
+  {
+    "order": 517,
+    "event_id": "bien-oi-o-thai-nguyen",
+    "chapter_id": 520,
+    "volume": 6,
+    "time_label": "Q6 - Ch520"
+  },
+  {
+    "order": 518,
+    "event_id": "anh-len-luc-sang-som",
+    "chapter_id": 521,
+    "volume": 6,
+    "time_label": "Q6 - Ch521"
+  },
+  {
+    "order": 519,
+    "event_id": "tung-ra-muoi-nhu",
+    "chapter_id": 522,
+    "volume": 6,
+    "time_label": "Q6 - Ch522"
+  },
+  {
+    "order": 520,
+    "event_id": "muu-ke-than-ky-cua-ly-tinh",
+    "chapter_id": 523,
+    "volume": 6,
+    "time_label": "Q6 - Ch523"
+  },
+  {
+    "order": 521,
+    "event_id": "au-kho-lua-chon",
+    "chapter_id": 524,
+    "volume": 6,
+    "time_label": "Q6 - Ch524"
+  },
+  {
+    "order": 522,
+    "event_id": "anh-em-tranh-cong",
+    "chapter_id": 525,
+    "volume": 6,
+    "time_label": "Q6 - Ch525"
+  },
+  {
+    "order": 523,
+    "event_id": "hoat-ong-ngam-manh-liet",
+    "chapter_id": 526,
+    "volume": 6,
+    "time_label": "Q6 - Ch526"
+  },
+  {
+    "order": 524,
+    "event_id": "phan-kich-o-ha-khau",
+    "chapter_id": 527,
+    "volume": 6,
+    "time_label": "Q6 - Ch527"
+  },
+  {
+    "order": 525,
+    "event_id": "nhuong-lai-mot-thanh",
+    "chapter_id": 528,
+    "volume": 6,
+    "time_label": "Q6 - Ch528"
+  },
+  {
+    "order": 526,
+    "event_id": "ot-thanh",
+    "chapter_id": 529,
+    "volume": 6,
+    "time_label": "Q6 - Ch529"
+  },
+  {
+    "order": 527,
+    "event_id": "su-thay-oi-cua-vuong-inh",
+    "chapter_id": 530,
+    "volume": 6,
+    "time_label": "Q6 - Ch530"
+  },
+  {
+    "order": 528,
+    "event_id": "gia-tuong-cua-oc-co",
+    "chapter_id": 531,
+    "volume": 6,
+    "time_label": "Q6 - Ch531"
+  },
+  {
+    "order": 529,
+    "event_id": "lua-doi-trong-gia-toc",
+    "chapter_id": 532,
+    "volume": 6,
+    "time_label": "Q6 - Ch532"
+  },
+  {
+    "order": 530,
+    "event_id": "quan-chua-binh-duong",
+    "chapter_id": 533,
+    "volume": 6,
+    "time_label": "Q6 - Ch533"
+  },
+  {
+    "order": 531,
+    "event_id": "ao-trang-qua-song",
+    "chapter_id": 534,
+    "volume": 6,
+    "time_label": "Q6 - Ch534"
+  },
+  {
+    "order": 532,
+    "event_id": "cai-chet-cua-huyen-cam",
+    "chapter_id": 535,
+    "volume": 6,
+    "time_label": "Q6 - Ch535"
+  },
+  {
+    "order": 533,
+    "event_id": "that-ung-luc",
+    "chapter_id": 536,
+    "volume": 6,
+    "time_label": "Q6 - Ch536"
+  },
+  {
+    "order": 534,
+    "event_id": "thu-hoach-bat-ngo",
+    "chapter_id": 537,
+    "volume": 6,
+    "time_label": "Q6 - Ch537"
+  },
+  {
+    "order": 535,
+    "event_id": "tinh-the-nguy-cap",
+    "chapter_id": 538,
+    "volume": 6,
+    "time_label": "Q6 - Ch538"
+  },
+  {
+    "order": 536,
+    "event_id": "su-hap-dan-cua-loi-ich",
+    "chapter_id": 539,
+    "volume": 6,
+    "time_label": "Q6 - Ch539"
+  },
+  {
+    "order": 537,
+    "event_id": "hai-su-gia",
+    "chapter_id": 540,
+    "volume": 6,
+    "time_label": "Q6 - Ch540"
+  },
+  {
+    "order": 538,
+    "event_id": "tay-tan-ba-vuong",
+    "chapter_id": 541,
+    "volume": 6,
+    "time_label": "Q6 - Ch541"
+  },
+  {
+    "order": 539,
+    "event_id": "chien-luoc-oi-khang",
+    "chapter_id": 542,
+    "volume": 6,
+    "time_label": "Q6 - Ch542"
+  },
+  {
+    "order": 540,
+    "event_id": "bi-ep-oi-soai",
+    "chapter_id": 543,
+    "volume": 6,
+    "time_label": "Q6 - Ch543"
+  },
+  {
+    "order": 541,
+    "event_id": "anh-vao-tam-ly-la-tren-het",
+    "chapter_id": 544,
+    "volume": 6,
+    "time_label": "Q6 - Ch544"
+  },
+  {
+    "order": 542,
+    "event_id": "mau-thuan-gay-gat",
+    "chapter_id": 545,
+    "volume": 6,
+    "time_label": "Q6 - Ch545"
+  },
+  {
+    "order": 543,
+    "event_id": "song-hung-song-mai-voi-nhau",
+    "chapter_id": 546,
+    "volume": 6,
+    "time_label": "Q6 - Ch546"
+  },
+  {
+    "order": 544,
+    "event_id": "long-da-e-vuong",
+    "chapter_id": 547,
+    "volume": 6,
+    "time_label": "Q6 - Ch547"
+  },
+  {
+    "order": 545,
+    "event_id": "nguy-co-binh-linh-bo-tron",
+    "chapter_id": 548,
+    "volume": 6,
+    "time_label": "Q6 - Ch548"
+  },
+  {
+    "order": 546,
+    "event_id": "vu-chu-to-ra-yeu-the",
+    "chapter_id": 549,
+    "volume": 6,
+    "time_label": "Q6 - Ch549"
+  },
+  {
+    "order": 547,
+    "event_id": "anh-vao-phan-em",
+    "chapter_id": 550,
+    "volume": 6,
+    "time_label": "Q6 - Ch550"
+  },
+  {
+    "order": 548,
+    "event_id": "ba-ngan-ky-binh",
+    "chapter_id": 551,
+    "volume": 6,
+    "time_label": "Q6 - Ch551"
+  },
+  {
+    "order": 549,
+    "event_id": "bi-ep-quyet-chien",
+    "chapter_id": 552,
+    "volume": 6,
+    "time_label": "Q6 - Ch552"
+  },
+  {
+    "order": 550,
+    "event_id": "ke-phan-gian",
+    "chapter_id": 553,
+    "volume": 6,
+    "time_label": "Q6 - Ch553"
+  },
+  {
+    "order": 551,
+    "event_id": "tran-chien-tam-ly",
+    "chapter_id": 554,
+    "volume": 6,
+    "time_label": "Q6 - Ch554"
+  },
+  {
+    "order": 552,
+    "event_id": "mot-em-quan-bien",
+    "chapter_id": 555,
+    "volume": 6,
+    "time_label": "Q6 - Ch555"
+  },
+  {
+    "order": 553,
+    "event_id": "ai-lam-chu-tuong",
+    "chapter_id": 556,
+    "volume": 6,
+    "time_label": "Q6 - Ch556"
+  },
+  {
+    "order": 554,
+    "event_id": "cuoi-uoc-the-tu-tot",
+    "chapter_id": 557,
+    "volume": 6,
+    "time_label": "Q6 - Ch557"
+  },
+  {
+    "order": 555,
+    "event_id": "dung-tri-oat-hoac-ap",
+    "chapter_id": 558,
+    "volume": 6,
+    "time_label": "Q6 - Ch558"
+  },
+  {
+    "order": 556,
+    "event_id": "bui-thi-o-van-hi",
+    "chapter_id": 559,
+    "volume": 6,
+    "time_label": "Q6 - Ch559"
+  },
+  {
+    "order": 557,
+    "event_id": "khong-the-buong-tha",
+    "chapter_id": 560,
+    "volume": 6,
+    "time_label": "Q6 - Ch560"
+  },
+  {
+    "order": 558,
+    "event_id": "phu-au-mot-on-au",
+    "chapter_id": 561,
+    "volume": 6,
+    "time_label": "Q6 - Ch561"
+  },
+  {
+    "order": 559,
+    "event_id": "phu-au-mot-on-au-2",
+    "chapter_id": 562,
+    "volume": 6,
+    "time_label": "Q6 - Ch562"
+  },
+  {
+    "order": 560,
+    "event_id": "phu-au-mot-on-au-3",
+    "chapter_id": 563,
+    "volume": 6,
+    "time_label": "Q6 - Ch563"
+  },
+  {
+    "order": 561,
+    "event_id": "vuong-thi-o-thai-nguyen",
+    "chapter_id": 564,
+    "volume": 6,
+    "time_label": "Q6 - Ch564"
+  },
+  {
+    "order": 562,
+    "event_id": "quan-trung-oi-ap",
+    "chapter_id": 565,
+    "volume": 6,
+    "time_label": "Q6 - Ch565"
+  },
+  {
+    "order": 563,
+    "event_id": "ep-buoc-nhan-lenh",
+    "chapter_id": 566,
+    "volume": 6,
+    "time_label": "Q6 - Ch566"
+  },
+  {
+    "order": 564,
+    "event_id": "so-suat-tri-mang",
+    "chapter_id": 567,
+    "volume": 6,
+    "time_label": "Q6 - Ch567"
+  },
+  {
+    "order": 565,
+    "event_id": "truoc-em-cong-thanh",
+    "chapter_id": 568,
+    "volume": 6,
+    "time_label": "Q6 - Ch568"
+  },
+  {
+    "order": 566,
+    "event_id": "em-tan-cong-thanh-thai-nguyen",
+    "chapter_id": 569,
+    "volume": 6,
+    "time_label": "Q6 - Ch569"
+  },
+  {
+    "order": 567,
+    "event_id": "ke-hoach-co-thay-oi",
+    "chapter_id": 570,
+    "volume": 6,
+    "time_label": "Q6 - Ch570"
+  },
+  {
+    "order": 568,
+    "event_id": "loi-noi-co-ich-cua-khuat-ot",
+    "chapter_id": 571,
+    "volume": 6,
+    "time_label": "Q6 - Ch571"
+  },
+  {
+    "order": 569,
+    "event_id": "bi-ep-lui-quan-ve-nam",
+    "chapter_id": 572,
+    "volume": 6,
+    "time_label": "Q6 - Ch572"
+  },
+  {
+    "order": 570,
+    "event_id": "su-gia-ong-lo",
+    "chapter_id": 573,
+    "volume": 6,
+    "time_label": "Q6 - Ch573"
+  },
+  {
+    "order": 571,
+    "event_id": "su-gia-tay-lo",
+    "chapter_id": 574,
+    "volume": 6,
+    "time_label": "Q6 - Ch574"
+  },
+  {
+    "order": 572,
+    "event_id": "quyen-quy-tao-ap-luc",
+    "chapter_id": 575,
+    "volume": 6,
+    "time_label": "Q6 - Ch575"
+  },
+  {
+    "order": 573,
+    "event_id": "muon-i-khong-de",
+    "chapter_id": 576,
+    "volume": 6,
+    "time_label": "Q6 - Ch576"
+  },
+  {
+    "order": 574,
+    "event_id": "tung-buoc-ep-sat",
+    "chapter_id": 577,
+    "volume": 6,
+    "time_label": "Q6 - Ch577"
+  },
+  {
+    "order": 575,
+    "event_id": "nhan-vat-mau-chot",
+    "chapter_id": 578,
+    "volume": 6,
+    "time_label": "Q6 - Ch578"
+  },
+  {
+    "order": 576,
+    "event_id": "trung-thu-di-nguyet",
+    "chapter_id": 579,
+    "volume": 6,
+    "time_label": "Q6 - Ch579"
+  },
+  {
+    "order": 577,
+    "event_id": "ke-ich-khap-noi",
+    "chapter_id": 580,
+    "volume": 6,
+    "time_label": "Q6 - Ch580"
+  },
+  {
+    "order": 578,
+    "event_id": "nem-a-xuong-gieng",
+    "chapter_id": 581,
+    "volume": 6,
+    "time_label": "Q6 - Ch581"
+  },
+  {
+    "order": 579,
+    "event_id": "giang-o-kinh-hoang-thuong",
+    "chapter_id": 582,
+    "volume": 6,
+    "time_label": "Q6 - Ch582"
+  },
+  {
+    "order": 580,
+    "event_id": "giang-o-kinh-hoang-trung",
+    "chapter_id": 583,
+    "volume": 6,
+    "time_label": "Q6 - Ch583"
+  },
+  {
+    "order": 581,
+    "event_id": "giang-o-kinh-hoang-ha",
+    "chapter_id": 584,
+    "volume": 6,
+    "time_label": "Q6 - Ch584"
+  },
+  {
+    "order": 582,
+    "event_id": "tro-ve-thai-nguyen",
+    "chapter_id": 585,
+    "volume": 6,
+    "time_label": "Q6 - Ch585"
+  },
+  {
+    "order": 583,
+    "event_id": "xao-quyet",
+    "chapter_id": 586,
+    "volume": 6,
+    "time_label": "Q6 - Ch586"
+  },
+  {
+    "order": 584,
+    "event_id": "chuyen-tham-te-nhi",
+    "chapter_id": 587,
+    "volume": 6,
+    "time_label": "Q6 - Ch587"
+  },
+  {
+    "order": 585,
+    "event_id": "thien-ha-ai-bien",
+    "chapter_id": 588,
+    "volume": 6,
+    "time_label": "Q6 - Ch588"
+  },
+  {
+    "order": 586,
+    "event_id": "tam-su-cua-man-thu",
+    "chapter_id": 589,
+    "volume": 6,
+    "time_label": "Q6 - Ch589"
+  },
+  {
+    "order": 587,
+    "event_id": "nuoi-ho-tat-sinh-loan",
+    "chapter_id": 590,
+    "volume": 6,
+    "time_label": "Q6 - Ch590"
+  },
+  {
+    "order": 588,
+    "event_id": "kim-cuong-dan-soi",
+    "chapter_id": 591,
+    "volume": 6,
+    "time_label": "Q6 - Ch591"
+  },
+  {
+    "order": 589,
+    "event_id": "duc-toc-bat-at",
+    "chapter_id": 592,
+    "volume": 6,
+    "time_label": "Q6 - Ch592"
+  },
+  {
+    "order": 590,
+    "event_id": "luoi-no-hoa-sen",
+    "chapter_id": 593,
+    "volume": 6,
+    "time_label": "Q6 - Ch593"
+  },
+  {
+    "order": 591,
+    "event_id": "quan-khuech-hien-ke",
+    "chapter_id": 594,
+    "volume": 6,
+    "time_label": "Q6 - Ch594"
+  },
+  {
+    "order": 592,
+    "event_id": "kieu-hung-o-ha-bac",
+    "chapter_id": 595,
+    "volume": 6,
+    "time_label": "Q6 - Ch595"
+  },
+  {
+    "order": 593,
+    "event_id": "oi-sach-ha-noi",
+    "chapter_id": 596,
+    "volume": 6,
+    "time_label": "Q6 - Ch596"
+  },
+  {
+    "order": 594,
+    "event_id": "ac-su-cua-ly-mat",
+    "chapter_id": 597,
+    "volume": 6,
+    "time_label": "Q6 - Ch597"
+  },
+  {
+    "order": 595,
+    "event_id": "ba-mat-gap-ich",
+    "chapter_id": 598,
+    "volume": 6,
+    "time_label": "Q6 - Ch598"
+  },
+  {
+    "order": 596,
+    "event_id": "gap-go-o-chien-truong",
+    "chapter_id": 599,
+    "volume": 6,
+    "time_label": "Q6 - Ch599"
+  },
+  {
+    "order": 597,
+    "event_id": "nhin-thau-ke-ich",
+    "chapter_id": 600,
+    "volume": 7,
+    "time_label": "Q7 - Ch600"
+  },
+  {
+    "order": 598,
+    "event_id": "luong-cuong-giao-tranh",
+    "chapter_id": 601,
+    "volume": 7,
+    "time_label": "Q7 - Ch601"
+  },
+  {
+    "order": 599,
+    "event_id": "tinh-cu-kho-ong",
+    "chapter_id": 602,
+    "volume": 7,
+    "time_label": "Q7 - Ch602"
+  },
+  {
+    "order": 600,
+    "event_id": "em-tan-cong-ha-noi",
+    "chapter_id": 603,
+    "volume": 7,
+    "time_label": "Q7 - Ch603"
+  },
+  {
+    "order": 601,
+    "event_id": "mat-su-cua-vuong-the-sung",
+    "chapter_id": 604,
+    "volume": 7,
+    "time_label": "Q7 - Ch604"
+  },
+  {
+    "order": 602,
+    "event_id": "do-xet-mau-chot",
+    "chapter_id": 605,
+    "volume": 7,
+    "time_label": "Q7 - Ch605"
+  },
+  {
+    "order": 603,
+    "event_id": "phia-nam-anh-ap-ly-uyen",
+    "chapter_id": 606,
+    "volume": 7,
+    "time_label": "Q7 - Ch606"
+  },
+  {
+    "order": 604,
+    "event_id": "con-bao-dau-hoa",
+    "chapter_id": 607,
+    "volume": 7,
+    "time_label": "Q7 - Ch607"
+  },
+  {
+    "order": 605,
+    "event_id": "lam-tran-tang-soai",
+    "chapter_id": 608,
+    "volume": 7,
+    "time_label": "Q7 - Ch608"
+  },
+  {
+    "order": 606,
+    "event_id": "vu-cuop-nguoi",
+    "chapter_id": 609,
+    "volume": 7,
+    "time_label": "Q7 - Ch609"
+  },
+  {
+    "order": 607,
+    "event_id": "can-loi-giai-thich",
+    "chapter_id": 610,
+    "volume": 7,
+    "time_label": "Q7 - Ch610"
+  },
+  {
+    "order": 608,
+    "event_id": "ngu-su-giam-sat",
+    "chapter_id": 611,
+    "volume": 7,
+    "time_label": "Q7 - Ch611"
+  },
+  {
+    "order": 609,
+    "event_id": "long-nguoi-kho-oan",
+    "chapter_id": 612,
+    "volume": 7,
+    "time_label": "Q7 - Ch612"
+  },
+  {
+    "order": 610,
+    "event_id": "hop-tinh-hop-ly",
+    "chapter_id": 613,
+    "volume": 7,
+    "time_label": "Q7 - Ch613"
+  },
+  {
+    "order": 611,
+    "event_id": "nuot-han-tai-hoang-nong-1-2",
+    "chapter_id": 614,
+    "volume": 7,
+    "time_label": "Q7 - Ch614"
+  },
+  {
+    "order": 612,
+    "event_id": "khach-en-tu-an-duong",
+    "chapter_id": 615,
+    "volume": 7,
+    "time_label": "Q7 - Ch615"
+  },
+  {
+    "order": 613,
+    "event_id": "bat-au-xuat-hien-vet-ran",
+    "chapter_id": 616,
+    "volume": 7,
+    "time_label": "Q7 - Ch616"
+  },
+  {
+    "order": 614,
+    "event_id": "huynh-e-nay-sinh-hiem-khich",
+    "chapter_id": 617,
+    "volume": 7,
+    "time_label": "Q7 - Ch617"
+  },
+  {
+    "order": 615,
+    "event_id": "tro-giup",
+    "chapter_id": 618,
+    "volume": 7,
+    "time_label": "Q7 - Ch618"
+  },
+  {
+    "order": 616,
+    "event_id": "moi-han-mat-nuoc",
+    "chapter_id": 619,
+    "volume": 7,
+    "time_label": "Q7 - Ch619"
+  },
+  {
+    "order": 617,
+    "event_id": "tro-ve-thai-nguyen",
+    "chapter_id": 620,
+    "volume": 7,
+    "time_label": "Q7 - Ch620"
+  },
+  {
+    "order": 618,
+    "event_id": "si-tu-tap-hop",
+    "chapter_id": 621,
+    "volume": 7,
+    "time_label": "Q7 - Ch621"
+  },
+  {
+    "order": 619,
+    "event_id": "tham-thi-o-ngo-hung",
+    "chapter_id": 622,
+    "volume": 7,
+    "time_label": "Q7 - Ch622"
+  },
+  {
+    "order": 620,
+    "event_id": "tiet-lo-thien-co",
+    "chapter_id": 623,
+    "volume": 7,
+    "time_label": "Q7 - Ch623"
+  },
+  {
+    "order": 621,
+    "event_id": "song-to-gio-lon",
+    "chapter_id": 624,
+    "volume": 7,
+    "time_label": "Q7 - Ch624"
+  },
+  {
+    "order": 622,
+    "event_id": "cau-noi-cua-lo-thi",
+    "chapter_id": 625,
+    "volume": 7,
+    "time_label": "Q7 - Ch625"
+  },
+  {
+    "order": 623,
+    "event_id": "cuoc-thi-o-truong-an",
+    "chapter_id": 626,
+    "volume": 7,
+    "time_label": "Q7 - Ch626"
+  },
+  {
+    "order": 624,
+    "event_id": "noi-chien-tay-tan",
+    "chapter_id": 627,
+    "volume": 7,
+    "time_label": "Q7 - Ch627"
+  },
+  {
+    "order": 625,
+    "event_id": "su-gia-tay-tan",
+    "chapter_id": 628,
+    "volume": 7,
+    "time_label": "Q7 - Ch628"
+  },
+  {
+    "order": 626,
+    "event_id": "sap-at-tay-vuc",
+    "chapter_id": 629,
+    "volume": 7,
+    "time_label": "Q7 - Ch629"
+  },
+  {
+    "order": 627,
+    "event_id": "cha-con-chu-thi",
+    "chapter_id": 630,
+    "volume": 7,
+    "time_label": "Q7 - Ch630"
+  },
+  {
+    "order": 628,
+    "event_id": "ten-e-bang-vang-1-2",
+    "chapter_id": 631,
+    "volume": 7,
+    "time_label": "Q7 - Ch631"
+  },
+  {
+    "order": 629,
+    "event_id": "mat-su-trieu-uong",
+    "chapter_id": 632,
+    "volume": 7,
+    "time_label": "Q7 - Ch632"
+  },
+  {
+    "order": 630,
+    "event_id": "gio-ong-on-hoang",
+    "chapter_id": 633,
+    "volume": 7,
+    "time_label": "Q7 - Ch633"
+  },
+  {
+    "order": 631,
+    "event_id": "song-quy-van-quyet",
+    "chapter_id": 634,
+    "volume": 7,
+    "time_label": "Q7 - Ch634"
+  },
+  {
+    "order": 632,
+    "event_id": "truong-an-canh-bao",
+    "chapter_id": 635,
+    "volume": 7,
+    "time_label": "Q7 - Ch635"
+  },
+  {
+    "order": 633,
+    "event_id": "chet-khong-nham-mat",
+    "chapter_id": 636,
+    "volume": 7,
+    "time_label": "Q7 - Ch636"
+  },
+  {
+    "order": 634,
+    "event_id": "au-vo-mom",
+    "chapter_id": 637,
+    "volume": 7,
+    "time_label": "Q7 - Ch637"
+  },
+  {
+    "order": 635,
+    "event_id": "nguy-cap",
+    "chapter_id": 638,
+    "volume": 7,
+    "time_label": "Q7 - Ch638"
+  },
+  {
+    "order": 636,
+    "event_id": "muon-gio-em-tap-kich",
+    "chapter_id": 639,
+    "volume": 7,
+    "time_label": "Q7 - Ch639"
+  },
+  {
+    "order": 637,
+    "event_id": "su-gia-trieu-luong-en-muon",
+    "chapter_id": 640,
+    "volume": 7,
+    "time_label": "Q7 - Ch640"
+  },
+  {
+    "order": 638,
+    "event_id": "hai-yeu-cau",
+    "chapter_id": 641,
+    "volume": 7,
+    "time_label": "Q7 - Ch641"
+  },
+  {
+    "order": 639,
+    "event_id": "tinh-co-gap-mat-tai-cho-bac",
+    "chapter_id": 642,
+    "volume": 7,
+    "time_label": "Q7 - Ch642"
+  },
+  {
+    "order": 640,
+    "event_id": "giuong-ong-kich-tay-1-2",
+    "chapter_id": 643,
+    "volume": 7,
+    "time_label": "Q7 - Ch643"
+  },
+  {
+    "order": 641,
+    "event_id": "ke-manh-tim-hang",
+    "chapter_id": 644,
+    "volume": 7,
+    "time_label": "Q7 - Ch644"
+  },
+  {
+    "order": 642,
+    "event_id": "ke-oat-phi-ho",
+    "chapter_id": 645,
+    "volume": 7,
+    "time_label": "Q7 - Ch645"
+  },
+  {
+    "order": 643,
+    "event_id": "nguy-ao-mat-en",
+    "chapter_id": 646,
+    "volume": 7,
+    "time_label": "Q7 - Ch646"
+  },
+  {
+    "order": 644,
+    "event_id": "ieu-kien-ha-khac-1-2",
+    "chapter_id": 647,
+    "volume": 7,
+    "time_label": "Q7 - Ch647"
+  },
+  {
+    "order": 645,
+    "event_id": "ra-quan-pha-ke",
+    "chapter_id": 648,
+    "volume": 7,
+    "time_label": "Q7 - Ch648"
+  },
+  {
+    "order": 646,
+    "event_id": "thau-tom-thuong-coc",
+    "chapter_id": 649,
+    "volume": 7,
+    "time_label": "Q7 - Ch649"
+  },
+  {
+    "order": 647,
+    "event_id": "moi-lo-cua-u-chau-1-2",
+    "chapter_id": 650,
+    "volume": 7,
+    "time_label": "Q7 - Ch650"
+  },
+  {
+    "order": 648,
+    "event_id": "hop-chung-chong-tuy",
+    "chapter_id": 651,
+    "volume": 7,
+    "time_label": "Q7 - Ch651"
+  },
+  {
+    "order": 649,
+    "event_id": "loan-hang-son-1-2",
+    "chapter_id": 652,
+    "volume": 7,
+    "time_label": "Q7 - Ch652"
+  },
+  {
+    "order": 650,
+    "event_id": "bat-hung-buc-cung",
+    "chapter_id": 653,
+    "volume": 7,
+    "time_label": "Q7 - Ch653"
+  },
+  {
+    "order": 651,
+    "event_id": "hop-tung-bi-ap-che",
+    "chapter_id": 654,
+    "volume": 7,
+    "time_label": "Q7 - Ch654"
+  },
+  {
+    "order": 652,
+    "event_id": "kho-be-phan-biet-1-2",
+    "chapter_id": 655,
+    "volume": 7,
+    "time_label": "Q7 - Ch655"
+  },
+  {
+    "order": 653,
+    "event_id": "luc-luong-tang-hinh",
+    "chapter_id": 656,
+    "volume": 7,
+    "time_label": "Q7 - Ch656"
+  },
+  {
+    "order": 654,
+    "event_id": "them-loan",
+    "chapter_id": 657,
+    "volume": 7,
+    "time_label": "Q7 - Ch657"
+  },
+  {
+    "order": 655,
+    "event_id": "ke-sach-tan-vuong",
+    "chapter_id": 658,
+    "volume": 7,
+    "time_label": "Q7 - Ch658"
+  },
+  {
+    "order": 656,
+    "event_id": "chiem-oat-ha-bac",
+    "chapter_id": 670,
+    "volume": 7,
+    "time_label": "Q7 - Ch670"
+  },
+  {
+    "order": 657,
+    "event_id": "su-gia-tu-lac-duong",
+    "chapter_id": 671,
+    "volume": 7,
+    "time_label": "Q7 - Ch671"
+  },
+  {
+    "order": 658,
+    "event_id": "nhac-lai-ieu-kien",
+    "chapter_id": 672,
+    "volume": 7,
+    "time_label": "Q7 - Ch672"
+  },
+  {
+    "order": 659,
+    "event_id": "anh-ran-ba-tac",
+    "chapter_id": 673,
+    "volume": 7,
+    "time_label": "Q7 - Ch673"
+  },
+  {
+    "order": 660,
+    "event_id": "buc-bach-ngoai-y-muon",
+    "chapter_id": 674,
+    "volume": 7,
+    "time_label": "Q7 - Ch674"
+  },
+  {
+    "order": 661,
+    "event_id": "tu-tai-tao-phan",
+    "chapter_id": 675,
+    "volume": 7,
+    "time_label": "Q7 - Ch675"
+  },
+  {
+    "order": 662,
+    "event_id": "binh-bien-lac-duong",
+    "chapter_id": 676,
+    "volume": 7,
+    "time_label": "Q7 - Ch676"
+  },
+  {
+    "order": 663,
+    "event_id": "minh-minh-ta-ta",
+    "chapter_id": 677,
+    "volume": 7,
+    "time_label": "Q7 - Ch677"
+  },
+  {
+    "order": 664,
+    "event_id": "su-kien-vuot-qua-bien-gioi",
+    "chapter_id": 678,
+    "volume": 7,
+    "time_label": "Q7 - Ch678"
+  },
+  {
+    "order": 665,
+    "event_id": "suot-em-rut-quan-1-2",
+    "chapter_id": 679,
+    "volume": 7,
+    "time_label": "Q7 - Ch679"
+  },
+  {
+    "order": 666,
+    "event_id": "mui-ten-tri-mang",
+    "chapter_id": 680,
+    "volume": 7,
+    "time_label": "Q7 - Ch680"
+  },
+  {
+    "order": 667,
+    "event_id": "tieu-tac-quan-trong",
+    "chapter_id": 681,
+    "volume": 7,
+    "time_label": "Q7 - Ch681"
+  },
+  {
+    "order": 668,
+    "event_id": "tinh-bao-trong-yeu",
+    "chapter_id": 682,
+    "volume": 7,
+    "time_label": "Q7 - Ch682"
+  },
+  {
+    "order": 669,
+    "event_id": "la-cao-chia-re-1-2",
+    "chapter_id": 683,
+    "volume": 7,
+    "time_label": "Q7 - Ch683"
+  },
+  {
+    "order": 670,
+    "event_id": "tinh-huong-ngoai-y-muon",
+    "chapter_id": 684,
+    "volume": 7,
+    "time_label": "Q7 - Ch684"
+  },
+  {
+    "order": 671,
+    "event_id": "the-cuc-phuc-tap",
+    "chapter_id": 685,
+    "volume": 7,
+    "time_label": "Q7 - Ch685"
+  },
+  {
+    "order": 672,
+    "event_id": "ai-la-ich-ai-la-ban-1-2",
+    "chapter_id": 686,
+    "volume": 7,
+    "time_label": "Q7 - Ch686"
+  },
+  {
+    "order": 673,
+    "event_id": "keo-dai-ba-ngay",
+    "chapter_id": 687,
+    "volume": 7,
+    "time_label": "Q7 - Ch687"
+  },
+  {
+    "order": 674,
+    "event_id": "quyet-inh-sang-suot",
+    "chapter_id": 688,
+    "volume": 7,
+    "time_label": "Q7 - Ch688"
+  },
+  {
+    "order": 675,
+    "event_id": "buoc-dan-mieng-tui",
+    "chapter_id": 689,
+    "volume": 7,
+    "time_label": "Q7 - Ch689"
+  },
+  {
+    "order": 676,
+    "event_id": "khong-ngo-vo-doanh-1-2",
+    "chapter_id": 690,
+    "volume": 7,
+    "time_label": "Q7 - Ch690"
+  },
+  {
+    "order": 677,
+    "event_id": "cong-pha-ai-doanh",
+    "chapter_id": 691,
+    "volume": 7,
+    "time_label": "Q7 - Ch691"
+  },
+  {
+    "order": 678,
+    "event_id": "cach-pha-trong-giap",
+    "chapter_id": 692,
+    "volume": 7,
+    "time_label": "Q7 - Ch692"
+  },
+  {
+    "order": 679,
+    "event_id": "binh-inh-u-chau-1-2",
+    "chapter_id": 693,
+    "volume": 7,
+    "time_label": "Q7 - Ch693"
+  },
+  {
+    "order": 680,
+    "event_id": "pham-duong-lo-thi",
+    "chapter_id": 694,
+    "volume": 7,
+    "time_label": "Q7 - Ch694"
+  },
+  {
+    "order": 681,
+    "event_id": "noi-ong-thuyen-o-bac-binh",
+    "chapter_id": 695,
+    "volume": 7,
+    "time_label": "Q7 - Ch695"
+  },
+  {
+    "order": 682,
+    "event_id": "au-kien-uc-cau-hoa",
+    "chapter_id": 696,
+    "volume": 7,
+    "time_label": "Q7 - Ch696"
+  },
+  {
+    "order": 683,
+    "event_id": "binh-bien-banh-thanh",
+    "chapter_id": 697,
+    "volume": 7,
+    "time_label": "Q7 - Ch697"
+  },
+  {
+    "order": 684,
+    "event_id": "sap-at-ngau-nhien-1-2",
+    "chapter_id": 698,
+    "volume": 7,
+    "time_label": "Q7 - Ch698"
+  },
+  {
+    "order": 685,
+    "event_id": "ngu-ong-ly-mat",
+    "chapter_id": 699,
+    "volume": 7,
+    "time_label": "Q7 - Ch699"
+  },
+  {
+    "order": 686,
+    "event_id": "con-gai-duong-gia-1-2",
+    "chapter_id": 700,
+    "volume": 8,
+    "time_label": "Q8 - Ch700"
+  },
+  {
+    "order": 687,
+    "event_id": "on-inh-ly-uong",
+    "chapter_id": 701,
+    "volume": 8,
+    "time_label": "Q8 - Ch701"
+  },
+  {
+    "order": 688,
+    "event_id": "huynh-e-tro-mat-1-2",
+    "chapter_id": 702,
+    "volume": 8,
+    "time_label": "Q8 - Ch702"
+  },
+  {
+    "order": 689,
+    "event_id": "ai-chien-sap-en",
+    "chapter_id": 703,
+    "volume": 8,
+    "time_label": "Q8 - Ch703"
+  },
+  {
+    "order": 690,
+    "event_id": "su-kien-nam-duong",
+    "chapter_id": 704,
+    "volume": 8,
+    "time_label": "Q8 - Ch704"
+  },
+  {
+    "order": 691,
+    "event_id": "kich-chien-o-that-ly",
+    "chapter_id": 705,
+    "volume": 8,
+    "time_label": "Q8 - Ch705"
+  },
+  {
+    "order": 692,
+    "event_id": "mot-mui-ten-ban-len-1-2",
+    "chapter_id": 706,
+    "volume": 8,
+    "time_label": "Q8 - Ch706"
+  },
+  {
+    "order": 693,
+    "event_id": "nhan-luc-chay-nha-ma-i-hoi-cua",
+    "chapter_id": 707,
+    "volume": 8,
+    "time_label": "Q8 - Ch707"
+  },
+  {
+    "order": 694,
+    "event_id": "tinh-bao-khan-cap",
+    "chapter_id": 708,
+    "volume": 8,
+    "time_label": "Q8 - Ch708"
+  },
+  {
+    "order": 695,
+    "event_id": "tim-kiem-thoi-co-1-2",
+    "chapter_id": 709,
+    "volume": 8,
+    "time_label": "Q8 - Ch709"
+  },
+  {
+    "order": 696,
+    "event_id": "quyet-oan",
+    "chapter_id": 710,
+    "volume": 8,
+    "time_label": "Q8 - Ch710"
+  },
+  {
+    "order": 697,
+    "event_id": "tap-kich-bat-ngo-chuong-nam",
+    "chapter_id": 711,
+    "volume": 8,
+    "time_label": "Q8 - Ch711"
+  },
+  {
+    "order": 698,
+    "event_id": "het-suc-cang-thang",
+    "chapter_id": 712,
+    "volume": 8,
+    "time_label": "Q8 - Ch712"
+  },
+  {
+    "order": 699,
+    "event_id": "ot-pha-lo-hong",
+    "chapter_id": 713,
+    "volume": 8,
+    "time_label": "Q8 - Ch713"
+  },
+  {
+    "order": 700,
+    "event_id": "em-mau",
+    "chapter_id": 714,
+    "volume": 8,
+    "time_label": "Q8 - Ch714"
+  },
+  {
+    "order": 701,
+    "event_id": "thinh-cong-chiu-toi",
+    "chapter_id": 715,
+    "volume": 8,
+    "time_label": "Q8 - Ch715"
+  },
+  {
+    "order": 702,
+    "event_id": "kiem-ke-lua-ich-hang",
+    "chapter_id": 716,
+    "volume": 8,
+    "time_label": "Q8 - Ch716"
+  },
+  {
+    "order": 703,
+    "event_id": "phat-sinh-ngoai-y-muon",
+    "chapter_id": 717,
+    "volume": 8,
+    "time_label": "Q8 - Ch717"
+  },
+  {
+    "order": 704,
+    "event_id": "ke-sach-cua-muu-chu-p1-p2",
+    "chapter_id": 718,
+    "volume": 8,
+    "time_label": "Q8 - Ch718"
+  },
+  {
+    "order": 705,
+    "event_id": "nguy-trinh-am-phan-hoa-binh",
+    "chapter_id": 719,
+    "volume": 8,
+    "time_label": "Q8 - Ch719"
+  },
+  {
+    "order": 706,
+    "event_id": "mong-muon-cua-ho-duong",
+    "chapter_id": 720,
+    "volume": 8,
+    "time_label": "Q8 - Ch720"
+  },
+  {
+    "order": 707,
+    "event_id": "cong-ma-khong-diet",
+    "chapter_id": 721,
+    "volume": 8,
+    "time_label": "Q8 - Ch721"
+  },
+  {
+    "order": 708,
+    "event_id": "hai-su-tinh-o-quan-nam",
+    "chapter_id": 722,
+    "volume": 8,
+    "time_label": "Q8 - Ch722"
+  },
+  {
+    "order": 709,
+    "event_id": "i-chua-gap-nan",
+    "chapter_id": 723,
+    "volume": 8,
+    "time_label": "Q8 - Ch723"
+  },
+  {
+    "order": 710,
+    "event_id": "ai-la-hung-thu",
+    "chapter_id": 724,
+    "volume": 8,
+    "time_label": "Q8 - Ch724"
+  },
+  {
+    "order": 711,
+    "event_id": "the-nuoc-sau-dan-thuong",
+    "chapter_id": 725,
+    "volume": 8,
+    "time_label": "Q8 - Ch725"
+  },
+  {
+    "order": 712,
+    "event_id": "the-nuoc-sau-dan-ha",
+    "chapter_id": 726,
+    "volume": 8,
+    "time_label": "Q8 - Ch726"
+  },
+  {
+    "order": 713,
+    "event_id": "nguyen-khanh-tro-ve-kinh",
+    "chapter_id": 727,
+    "volume": 8,
+    "time_label": "Q8 - Ch727"
+  },
+  {
+    "order": 714,
+    "event_id": "phat-hien-manh-moi",
+    "chapter_id": 728,
+    "volume": 8,
+    "time_label": "Q8 - Ch728"
+  },
+  {
+    "order": 715,
+    "event_id": "chuyen-nuoc-chuyen-nha",
+    "chapter_id": 729,
+    "volume": 8,
+    "time_label": "Q8 - Ch729"
+  },
+  {
+    "order": 716,
+    "event_id": "mot-chut-manh-moi",
+    "chapter_id": 730,
+    "volume": 8,
+    "time_label": "Q8 - Ch730"
+  },
+  {
+    "order": 717,
+    "event_id": "khai-thac-manh-moi",
+    "chapter_id": 731,
+    "volume": 8,
+    "time_label": "Q8 - Ch731"
+  },
+  {
+    "order": 718,
+    "event_id": "bui-cu-tu-tuong",
+    "chapter_id": 732,
+    "volume": 8,
+    "time_label": "Q8 - Ch732"
+  },
+  {
+    "order": 719,
+    "event_id": "han-hai-ky-binh",
+    "chapter_id": 733,
+    "volume": 8,
+    "time_label": "Q8 - Ch733"
+  },
+  {
+    "order": 720,
+    "event_id": "nguy-hiem-dan-toi",
+    "chapter_id": 734,
+    "volume": 8,
+    "time_label": "Q8 - Ch734"
+  },
+  {
+    "order": 721,
+    "event_id": "quan-co-thu-quan",
+    "chapter_id": 735,
+    "volume": 8,
+    "time_label": "Q8 - Ch735"
+  },
+  {
+    "order": 722,
+    "event_id": "duong-buom-ra-khoi",
+    "chapter_id": 736,
+    "volume": 8,
+    "time_label": "Q8 - Ch736"
+  },
+  {
+    "order": 723,
+    "event_id": "duoi-lam-du-quan",
+    "chapter_id": 737,
+    "volume": 8,
+    "time_label": "Q8 - Ch737"
+  },
+  {
+    "order": 724,
+    "event_id": "tan-cong-du-quan",
+    "chapter_id": 738,
+    "volume": 8,
+    "time_label": "Q8 - Ch738"
+  },
+  {
+    "order": 725,
+    "event_id": "co-toi-gi",
+    "chapter_id": 739,
+    "volume": 8,
+    "time_label": "Q8 - Ch739"
+  },
+  {
+    "order": 726,
+    "event_id": "tinh-bao-khan-cap",
+    "chapter_id": 740,
+    "volume": 8,
+    "time_label": "Q8 - Ch740"
+  },
+  {
+    "order": 727,
+    "event_id": "ke-du-ich",
+    "chapter_id": 741,
+    "volume": 8,
+    "time_label": "Q8 - Ch741"
+  },
+  {
+    "order": 728,
+    "event_id": "vo-cung-nhuc-nha",
+    "chapter_id": 742,
+    "volume": 8,
+    "time_label": "Q8 - Ch742"
+  },
+  {
+    "order": 729,
+    "event_id": "noi-bo-phat-sinh-bien-co",
+    "chapter_id": 743,
+    "volume": 8,
+    "time_label": "Q8 - Ch743"
+  },
+  {
+    "order": 730,
+    "event_id": "chien-luoc-rut-lui",
+    "chapter_id": 744,
+    "volume": 8,
+    "time_label": "Q8 - Ch744"
+  },
+  {
+    "order": 731,
+    "event_id": "cat-ut-uong-lui",
+    "chapter_id": 745,
+    "volume": 8,
+    "time_label": "Q8 - Ch745"
+  },
+  {
+    "order": 732,
+    "event_id": "lieu-ong-phan-kich",
+    "chapter_id": 746,
+    "volume": 8,
+    "time_label": "Q8 - Ch746"
+  },
+  {
+    "order": 733,
+    "event_id": "ai-chien-yen-thanh",
+    "chapter_id": 747,
+    "volume": 8,
+    "time_label": "Q8 - Ch747"
+  },
+  {
+    "order": 734,
+    "event_id": "giao-kim-tranh-cong",
+    "chapter_id": 748,
+    "volume": 8,
+    "time_label": "Q8 - Ch748"
+  },
+  {
+    "order": 735,
+    "event_id": "tuyen-nuong-chay-tron-trong-em",
+    "chapter_id": 749,
+    "volume": 8,
+    "time_label": "Q8 - Ch749"
+  },
+  {
+    "order": 736,
+    "event_id": "trao-oi-tu-binh",
+    "chapter_id": 750,
+    "volume": 8,
+    "time_label": "Q8 - Ch750"
+  },
+  {
+    "order": 737,
+    "event_id": "nam-ha-thanh-ha",
+    "chapter_id": 751,
+    "volume": 8,
+    "time_label": "Q8 - Ch751"
+  },
+  {
+    "order": 738,
+    "event_id": "gap-nguoi-quen-cu-o-tuu-lau",
+    "chapter_id": 752,
+    "volume": 8,
+    "time_label": "Q8 - Ch752"
+  },
+  {
+    "order": 739,
+    "event_id": "thoi-thi-thanh-ha",
+    "chapter_id": 753,
+    "volume": 8,
+    "time_label": "Q8 - Ch753"
+  },
+  {
+    "order": 740,
+    "event_id": "ai-co-khi-phach",
+    "chapter_id": 754,
+    "volume": 8,
+    "time_label": "Q8 - Ch754"
+  },
+  {
+    "order": 741,
+    "event_id": "bai-di-lac-giao",
+    "chapter_id": 755,
+    "volume": 8,
+    "time_label": "Q8 - Ch755"
+  },
+  {
+    "order": 742,
+    "event_id": "canh-cua-ot-pha-p1",
+    "chapter_id": 756,
+    "volume": 8,
+    "time_label": "Q8 - Ch756"
+  },
+  {
+    "order": 743,
+    "event_id": "canh-cua-ot-pha-p2",
+    "chapter_id": 757,
+    "volume": 8,
+    "time_label": "Q8 - Ch757"
+  },
+  {
+    "order": 744,
+    "event_id": "vach-tran-chan-tuong",
+    "chapter_id": 758,
+    "volume": 8,
+    "time_label": "Q8 - Ch758"
+  },
+  {
+    "order": 745,
+    "event_id": "tan-cong-chop-nhoang",
+    "chapter_id": 759,
+    "volume": 8,
+    "time_label": "Q8 - Ch759"
+  },
+  {
+    "order": 746,
+    "event_id": "tinh-bao-cua-noi-ve",
+    "chapter_id": 760,
+    "volume": 8,
+    "time_label": "Q8 - Ch760"
+  },
+  {
+    "order": 747,
+    "event_id": "quan-ruou-bat-phuong",
+    "chapter_id": 761,
+    "volume": 8,
+    "time_label": "Q8 - Ch761"
+  },
+  {
+    "order": 748,
+    "event_id": "phat-hien-co-hoi",
+    "chapter_id": 762,
+    "volume": 8,
+    "time_label": "Q8 - Ch762"
+  },
+  {
+    "order": 749,
+    "event_id": "huynh-e-au-ngam",
+    "chapter_id": 763,
+    "volume": 8,
+    "time_label": "Q8 - Ch763"
+  },
+  {
+    "order": 750,
+    "event_id": "cao-hon-mot-bac-1-2",
+    "chapter_id": 764,
+    "volume": 8,
+    "time_label": "Q8 - Ch764"
+  },
+  {
+    "order": 751,
+    "event_id": "vi-pham-lenh-cam-buon-ban",
+    "chapter_id": 765,
+    "volume": 8,
+    "time_label": "Q8 - Ch765"
+  },
+  {
+    "order": 752,
+    "event_id": "tai-bay-va-gio",
+    "chapter_id": 766,
+    "volume": 8,
+    "time_label": "Q8 - Ch766"
+  },
+  {
+    "order": 753,
+    "event_id": "ta-lua-nguoi-gat",
+    "chapter_id": 767,
+    "volume": 8,
+    "time_label": "Q8 - Ch767"
+  },
+  {
+    "order": 754,
+    "event_id": "tuong-uong-gap-nguy",
+    "chapter_id": 768,
+    "volume": 8,
+    "time_label": "Q8 - Ch768"
+  },
+  {
+    "order": 755,
+    "event_id": "moi-thu-chat-tay",
+    "chapter_id": 769,
+    "volume": 8,
+    "time_label": "Q8 - Ch769"
+  },
+  {
+    "order": 756,
+    "event_id": "tuyen-nuong-vao-kinh",
+    "chapter_id": 770,
+    "volume": 8,
+    "time_label": "Q8 - Ch770"
+  },
+  {
+    "order": 757,
+    "event_id": "yeu-ma-khong-noi",
+    "chapter_id": 771,
+    "volume": 8,
+    "time_label": "Q8 - Ch771"
+  },
+  {
+    "order": 758,
+    "event_id": "con-gian-noi-len",
+    "chapter_id": 772,
+    "volume": 8,
+    "time_label": "Q8 - Ch772"
+  },
+  {
+    "order": 759,
+    "event_id": "noi-long-kho-hoa-giai",
+    "chapter_id": 773,
+    "volume": 8,
+    "time_label": "Q8 - Ch773"
+  },
+  {
+    "order": 760,
+    "event_id": "di-bien-o-thao-nguyen",
+    "chapter_id": 774,
+    "volume": 8,
+    "time_label": "Q8 - Ch774"
+  },
+  {
+    "order": 761,
+    "event_id": "doi-ve-inh-tuong",
+    "chapter_id": 775,
+    "volume": 8,
+    "time_label": "Q8 - Ch775"
+  },
+  {
+    "order": 762,
+    "event_id": "cung-chung-du-inh",
+    "chapter_id": 776,
+    "volume": 8,
+    "time_label": "Q8 - Ch776"
+  },
+  {
+    "order": 763,
+    "event_id": "the-sung-ang-co",
+    "chapter_id": 777,
+    "volume": 8,
+    "time_label": "Q8 - Ch777"
+  },
+  {
+    "order": 764,
+    "event_id": "uong-nguy-lien-minh",
+    "chapter_id": 778,
+    "volume": 8,
+    "time_label": "Q8 - Ch778"
+  },
+  {
+    "order": 765,
+    "event_id": "giang-hoai-phuc-uy",
+    "chapter_id": 779,
+    "volume": 8,
+    "time_label": "Q8 - Ch779"
+  },
+  {
+    "order": 766,
+    "event_id": "thay-oi-vi-tinh",
+    "chapter_id": 780,
+    "volume": 8,
+    "time_label": "Q8 - Ch780"
+  },
+  {
+    "order": 767,
+    "event_id": "hoi-nghi-truoc-cuoc-chien",
+    "chapter_id": 781,
+    "volume": 8,
+    "time_label": "Q8 - Ch781"
+  },
+  {
+    "order": 768,
+    "event_id": "khong-lam-viec-vi-tinh-rieng",
+    "chapter_id": 782,
+    "volume": 8,
+    "time_label": "Q8 - Ch782"
+  },
+  {
+    "order": 769,
+    "event_id": "muoi-ke-manh-trong-thien-ha",
+    "chapter_id": 783,
+    "volume": 8,
+    "time_label": "Q8 - Ch783"
+  },
+  {
+    "order": 770,
+    "event_id": "binh-en-lac-duong",
+    "chapter_id": 784,
+    "volume": 8,
+    "time_label": "Q8 - Ch784"
+  },
+  {
+    "order": 771,
+    "event_id": "lua-chon-cua-ly-mat",
+    "chapter_id": 785,
+    "volume": 8,
+    "time_label": "Q8 - Ch785"
+  },
+  {
+    "order": 772,
+    "event_id": "hiep-nghi-bi-mat",
+    "chapter_id": 786,
+    "volume": 8,
+    "time_label": "Q8 - Ch786"
+  },
+  {
+    "order": 773,
+    "event_id": "tien-phong-huyen-ba",
+    "chapter_id": 787,
+    "volume": 8,
+    "time_label": "Q8 - Ch787"
+  },
+  {
+    "order": 774,
+    "event_id": "the-sung-binh-xet",
+    "chapter_id": 788,
+    "volume": 8,
+    "time_label": "Q8 - Ch788"
+  },
+  {
+    "order": 775,
+    "event_id": "muu-o-anh-chiem",
+    "chapter_id": 789,
+    "volume": 8,
+    "time_label": "Q8 - Ch789"
+  },
+  {
+    "order": 776,
+    "event_id": "co-mat-co-uoc",
+    "chapter_id": 790,
+    "volume": 8,
+    "time_label": "Q8 - Ch790"
+  },
+  {
+    "order": 777,
+    "event_id": "bong-o-chot-hien",
+    "chapter_id": 791,
+    "volume": 8,
+    "time_label": "Q8 - Ch791"
+  },
+  {
+    "order": 778,
+    "event_id": "ong-tien-quy-mo-lon",
+    "chapter_id": 792,
+    "volume": 8,
+    "time_label": "Q8 - Ch792"
+  },
+  {
+    "order": 779,
+    "event_id": "ieu-binh-khien-tuong",
+    "chapter_id": 793,
+    "volume": 8,
+    "time_label": "Q8 - Ch793"
+  },
+  {
+    "order": 780,
+    "event_id": "ho-lao-gap-nguy",
+    "chapter_id": 794,
+    "volume": 8,
+    "time_label": "Q8 - Ch794"
+  },
+  {
+    "order": 781,
+    "event_id": "muu-ke-tham-oc",
+    "chapter_id": 795,
+    "volume": 8,
+    "time_label": "Q8 - Ch795"
+  },
+  {
+    "order": 782,
+    "event_id": "song-manh-ai-chien",
+    "chapter_id": 796,
+    "volume": 8,
+    "time_label": "Q8 - Ch796"
+  },
+  {
+    "order": 783,
+    "event_id": "tieu-hau-toi",
+    "chapter_id": 797,
+    "volume": 8,
+    "time_label": "Q8 - Ch797"
+  },
+  {
+    "order": 784,
+    "event_id": "vuong-the-sung-cau-cuu",
+    "chapter_id": 798,
+    "volume": 8,
+    "time_label": "Q8 - Ch798"
+  },
+  {
+    "order": 785,
+    "event_id": "thi-trien-tieu-ke",
+    "chapter_id": 799,
+    "volume": 8,
+    "time_label": "Q8 - Ch799"
+  },
+  {
+    "order": 786,
+    "event_id": "cuop-lai-ho-lao",
+    "chapter_id": 800,
+    "volume": 9,
+    "time_label": "Q9 - Ch800"
+  },
+  {
+    "order": 787,
+    "event_id": "ke-ly-gian",
+    "chapter_id": 801,
+    "volume": 9,
+    "time_label": "Q9 - Ch801"
+  },
+  {
+    "order": 788,
+    "event_id": "lua-chon-cua-ly-uyen",
+    "chapter_id": 802,
+    "volume": 9,
+    "time_label": "Q9 - Ch802"
+  },
+  {
+    "order": 789,
+    "event_id": "thoi-co-chin-muoi",
+    "chapter_id": 803,
+    "volume": 9,
+    "time_label": "Q9 - Ch803"
+  },
+  {
+    "order": 790,
+    "event_id": "bi-mat-cua-mach-ao",
+    "chapter_id": 804,
+    "volume": 9,
+    "time_label": "Q9 - Ch804"
+  },
+  {
+    "order": 791,
+    "event_id": "quan-tuy-tay-lo",
+    "chapter_id": 805,
+    "volume": 9,
+    "time_label": "Q9 - Ch805"
+  },
+  {
+    "order": 792,
+    "event_id": "mon-loi-nho",
+    "chapter_id": 806,
+    "volume": 9,
+    "time_label": "Q9 - Ch806"
+  },
+  {
+    "order": 793,
+    "event_id": "bi-ep-lui-ve-phia-tay",
+    "chapter_id": 807,
+    "volume": 9,
+    "time_label": "Q9 - Ch807"
+  },
+  {
+    "order": 794,
+    "event_id": "bac-mang-te-to",
+    "chapter_id": 808,
+    "volume": 9,
+    "time_label": "Q9 - Ch808"
+  },
+  {
+    "order": 795,
+    "event_id": "phat-hien-tung-tich-ich",
+    "chapter_id": 809,
+    "volume": 9,
+    "time_label": "Q9 - Ch809"
+  },
+  {
+    "order": 796,
+    "event_id": "uy-thi-kich-chien",
+    "chapter_id": 810,
+    "volume": 9,
+    "time_label": "Q9 - Ch810"
+  },
+  {
+    "order": 797,
+    "event_id": "ba-cach-chon-mot",
+    "chapter_id": 811,
+    "volume": 9,
+    "time_label": "Q9 - Ch811"
+  },
+  {
+    "order": 798,
+    "event_id": "tan-vuong-cau-vien",
+    "chapter_id": 812,
+    "volume": 9,
+    "time_label": "Q9 - Ch812"
+  },
+  {
+    "order": 799,
+    "event_id": "xam-pham-loi-ich",
+    "chapter_id": 813,
+    "volume": 9,
+    "time_label": "Q9 - Ch813"
+  },
+  {
+    "order": 800,
+    "event_id": "thoa-hiep-vien-binh",
+    "chapter_id": 814,
+    "volume": 9,
+    "time_label": "Q9 - Ch814"
+  },
+  {
+    "order": 801,
+    "event_id": "tam-quan-gia",
+    "chapter_id": 815,
+    "volume": 9,
+    "time_label": "Q9 - Ch815"
+  },
+  {
+    "order": 802,
+    "event_id": "khuat-ot-trung-ke",
+    "chapter_id": 816,
+    "volume": 9,
+    "time_label": "Q9 - Ch816"
+  },
+  {
+    "order": 803,
+    "event_id": "bat-ho-khong-de",
+    "chapter_id": 817,
+    "volume": 9,
+    "time_label": "Q9 - Ch817"
+  },
+  {
+    "order": 804,
+    "event_id": "tu-nhan-duoi-truong",
+    "chapter_id": 818,
+    "volume": 9,
+    "time_label": "Q9 - Ch818"
+  },
+  {
+    "order": 805,
+    "event_id": "ep-phai-lua-chon",
+    "chapter_id": 819,
+    "volume": 9,
+    "time_label": "Q9 - Ch819"
+  },
+  {
+    "order": 806,
+    "event_id": "khong-dung-cho-ta",
+    "chapter_id": 820,
+    "volume": 9,
+    "time_label": "Q9 - Ch820"
+  },
+  {
+    "order": 807,
+    "event_id": "thua-mot-nuoc-co",
+    "chapter_id": 821,
+    "volume": 9,
+    "time_label": "Q9 - Ch821"
+  },
+  {
+    "order": 808,
+    "event_id": "truy-kich-trong-em",
+    "chapter_id": 822,
+    "volume": 9,
+    "time_label": "Q9 - Ch822"
+  },
+  {
+    "order": 809,
+    "event_id": "ot-pha-ong-tuyen",
+    "chapter_id": 823,
+    "volume": 9,
+    "time_label": "Q9 - Ch823"
+  },
+  {
+    "order": 810,
+    "event_id": "quan-uong-lui-ve-phia-tay",
+    "chapter_id": 824,
+    "volume": 9,
+    "time_label": "Q9 - Ch824"
+  },
+  {
+    "order": 811,
+    "event_id": "noi-chien-ong-quan",
+    "chapter_id": 825,
+    "volume": 9,
+    "time_label": "Q9 - Ch825"
+  },
+  {
+    "order": 812,
+    "event_id": "tay-tru-suot-em-p1",
+    "chapter_id": 826,
+    "volume": 9,
+    "time_label": "Q9 - Ch826"
+  },
+  {
+    "order": 813,
+    "event_id": "chuy-cua-huyen-ba",
+    "chapter_id": 827,
+    "volume": 9,
+    "time_label": "Q9 - Ch827"
+  },
+  {
+    "order": 814,
+    "event_id": "bao-ao-that-tinh",
+    "chapter_id": 828,
+    "volume": 9,
+    "time_label": "Q9 - Ch828"
+  },
+  {
+    "order": 815,
+    "event_id": "te-vuong-lam-nguy-1-2",
+    "chapter_id": 829,
+    "volume": 9,
+    "time_label": "Q9 - Ch829"
+  },
+  {
+    "order": 816,
+    "event_id": "hai-muoi-nghin-moi-nhu",
+    "chapter_id": 830,
+    "volume": 9,
+    "time_label": "Q9 - Ch830"
+  },
+  {
+    "order": 817,
+    "event_id": "su-lua-chon-cua-si-tin-1-2",
+    "chapter_id": 831,
+    "volume": 9,
+    "time_label": "Q9 - Ch831"
+  },
+  {
+    "order": 818,
+    "event_id": "chan-ong-ong-cung",
+    "chapter_id": 832,
+    "volume": 9,
+    "time_label": "Q9 - Ch832"
+  },
+  {
+    "order": 819,
+    "event_id": "nguon-goc-cung-loan",
+    "chapter_id": 833,
+    "volume": 9,
+    "time_label": "Q9 - Ch833"
+  },
+  {
+    "order": 820,
+    "event_id": "noi-lo-cua-oc-co-1-2",
+    "chapter_id": 834,
+    "volume": 9,
+    "time_label": "Q9 - Ch834"
+  },
+  {
+    "order": 821,
+    "event_id": "em-moi-trung-nguyen",
+    "chapter_id": 835,
+    "volume": 9,
+    "time_label": "Q9 - Ch835"
+  },
+  {
+    "order": 822,
+    "event_id": "gia-phap-xu-phat",
+    "chapter_id": 836,
+    "volume": 9,
+    "time_label": "Q9 - Ch836"
+  },
+  {
+    "order": 823,
+    "event_id": "muu-o-cua-to-uy",
+    "chapter_id": 837,
+    "volume": 9,
+    "time_label": "Q9 - Ch837"
+  },
+  {
+    "order": 824,
+    "event_id": "noi-ung-ra-tay-1-2",
+    "chapter_id": 838,
+    "volume": 9,
+    "time_label": "Q9 - Ch838"
+  },
+  {
+    "order": 825,
+    "event_id": "vi-khach-bat-ngo",
+    "chapter_id": 839,
+    "volume": 9,
+    "time_label": "Q9 - Ch839"
+  },
+  {
+    "order": 826,
+    "event_id": "chuyen-bat-ngo",
+    "chapter_id": 840,
+    "volume": 9,
+    "time_label": "Q9 - Ch840"
+  },
+  {
+    "order": 827,
+    "event_id": "tinh-tinh-ngang-nganh",
+    "chapter_id": 841,
+    "volume": 9,
+    "time_label": "Q9 - Ch841"
+  },
+  {
+    "order": 828,
+    "event_id": "ban-ruou-pham-quy",
+    "chapter_id": 842,
+    "volume": 9,
+    "time_label": "Q9 - Ch842"
+  },
+  {
+    "order": 829,
+    "event_id": "ung-oi-nguy-co",
+    "chapter_id": 843,
+    "volume": 9,
+    "time_label": "Q9 - Ch843"
+  },
+  {
+    "order": 830,
+    "event_id": "su-kien-ruou-gao",
+    "chapter_id": 844,
+    "volume": 9,
+    "time_label": "Q9 - Ch844"
+  },
+  {
+    "order": 831,
+    "event_id": "xuat-kich-sam-set",
+    "chapter_id": 845,
+    "volume": 9,
+    "time_label": "Q9 - Ch845"
+  },
+  {
+    "order": 832,
+    "event_id": "chuyen-lon-hoa-nho",
+    "chapter_id": 846,
+    "volume": 9,
+    "time_label": "Q9 - Ch846"
+  },
+  {
+    "order": 833,
+    "event_id": "gay-anh-truong-ton",
+    "chapter_id": 847,
+    "volume": 9,
+    "time_label": "Q9 - Ch847"
+  },
+  {
+    "order": 834,
+    "event_id": "giuong-cung-ma-khong-ban",
+    "chapter_id": 848,
+    "volume": 9,
+    "time_label": "Q9 - Ch848"
+  },
+  {
+    "order": 835,
+    "event_id": "bi-mat-sau-xa-hon",
+    "chapter_id": 849,
+    "volume": 9,
+    "time_label": "Q9 - Ch849"
+  },
+  {
+    "order": 836,
+    "event_id": "noi-bo-ran-nut-1-2",
+    "chapter_id": 850,
+    "volume": 9,
+    "time_label": "Q9 - Ch850"
+  },
+  {
+    "order": 837,
+    "event_id": "en-luc-thu-luoi",
+    "chapter_id": 851,
+    "volume": 9,
+    "time_label": "Q9 - Ch851"
+  },
+  {
+    "order": 838,
+    "event_id": "cai-chet-cua-gian-than-1-2",
+    "chapter_id": 852,
+    "volume": 9,
+    "time_label": "Q9 - Ch852"
+  },
+  {
+    "order": 839,
+    "event_id": "ieu-kien-chuoc",
+    "chapter_id": 853,
+    "volume": 9,
+    "time_label": "Q9 - Ch853"
+  },
+  {
+    "order": 840,
+    "event_id": "nguyen-lieu-cua-tien",
+    "chapter_id": 854,
+    "volume": 9,
+    "time_label": "Q9 - Ch854"
+  },
+  {
+    "order": 841,
+    "event_id": "am-phan-lan-thu-nhat",
+    "chapter_id": 855,
+    "volume": 9,
+    "time_label": "Q9 - Ch855"
+  },
+  {
+    "order": 842,
+    "event_id": "khong-cam-chiu-mat-quang",
+    "chapter_id": 856,
+    "volume": 9,
+    "time_label": "Q9 - Ch856"
+  },
+  {
+    "order": 843,
+    "event_id": "sach-luoc-cua-trieu-uong-p1",
+    "chapter_id": 857,
+    "volume": 9,
+    "time_label": "Q9 - Ch857"
+  },
+  {
+    "order": 844,
+    "event_id": "cuoc-chien-hoi-ninh-bat-au",
+    "chapter_id": 858,
+    "volume": 9,
+    "time_label": "Q9 - Ch858"
+  },
+  {
+    "order": 845,
+    "event_id": "ke-cua-manh-tuong-thu-muoi-1-2",
+    "chapter_id": 859,
+    "volume": 9,
+    "time_label": "Q9 - Ch859"
+  },
+  {
+    "order": 846,
+    "event_id": "tam-co-cua-sai-thieu",
+    "chapter_id": 860,
+    "volume": 9,
+    "time_label": "Q9 - Ch860"
+  },
+  {
+    "order": 847,
+    "event_id": "hoi-ninh-oi-soai",
+    "chapter_id": 861,
+    "volume": 9,
+    "time_label": "Q9 - Ch861"
+  },
+  {
+    "order": 848,
+    "event_id": "lan-thu-hai-am-phan-p1",
+    "chapter_id": 862,
+    "volume": 9,
+    "time_label": "Q9 - Ch862"
+  },
+  {
+    "order": 849,
+    "event_id": "lan-thu-hai-am-phan-p2",
+    "chapter_id": 863,
+    "volume": 9,
+    "time_label": "Q9 - Ch863"
+  },
+  {
+    "order": 850,
+    "event_id": "sat-chieu-cua-thai-tu",
+    "chapter_id": 864,
+    "volume": 9,
+    "time_label": "Q9 - Ch864"
+  },
+  {
+    "order": 851,
+    "event_id": "lai-them-ieu-kien-1-2",
+    "chapter_id": 865,
+    "volume": 9,
+    "time_label": "Q9 - Ch865"
+  },
+  {
+    "order": 852,
+    "event_id": "vua-buon-vua-vui",
+    "chapter_id": 866,
+    "volume": 9,
+    "time_label": "Q9 - Ch866"
+  },
+  {
+    "order": 853,
+    "event_id": "ua-con-i-thi-sat",
+    "chapter_id": 867,
+    "volume": 9,
+    "time_label": "Q9 - Ch867"
+  },
+  {
+    "order": 854,
+    "event_id": "ke-sach-cua-bui-cu",
+    "chapter_id": 868,
+    "volume": 9,
+    "time_label": "Q9 - Ch868"
+  },
+  {
+    "order": 855,
+    "event_id": "quyen-tuong-bi-bat",
+    "chapter_id": 869,
+    "volume": 9,
+    "time_label": "Q9 - Ch869"
+  },
+  {
+    "order": 856,
+    "event_id": "buc-thu-khuyen-nhu-cua-so-vuong-1-2",
+    "chapter_id": 870,
+    "volume": 9,
+    "time_label": "Q9 - Ch870"
+  },
+  {
+    "order": 857,
+    "event_id": "ke-nghi-binh",
+    "chapter_id": 871,
+    "volume": 9,
+    "time_label": "Q9 - Ch871"
+  },
+  {
+    "order": 858,
+    "event_id": "binh-chia-lam-hai-uong",
+    "chapter_id": 872,
+    "volume": 9,
+    "time_label": "Q9 - Ch872"
+  },
+  {
+    "order": 859,
+    "event_id": "thuy-su-tan-soai",
+    "chapter_id": 873,
+    "volume": 9,
+    "time_label": "Q9 - Ch873"
+  },
+  {
+    "order": 860,
+    "event_id": "rut-cui-duoi-ay-noi-1-2",
+    "chapter_id": 874,
+    "volume": 9,
+    "time_label": "Q9 - Ch874"
+  },
+  {
+    "order": 861,
+    "event_id": "thuy-su-trieu-tien",
+    "chapter_id": 875,
+    "volume": 9,
+    "time_label": "Q9 - Ch875"
+  },
+  {
+    "order": 862,
+    "event_id": "the-cuoc-hon-loan",
+    "chapter_id": 876,
+    "volume": 9,
+    "time_label": "Q9 - Ch876"
+  },
+  {
+    "order": 863,
+    "event_id": "huyet-chien-binh-nhuong-thuong",
+    "chapter_id": 877,
+    "volume": 9,
+    "time_label": "Q9 - Ch877"
+  },
+  {
+    "order": 864,
+    "event_id": "huyet-chien-binh-nhuong-trung",
+    "chapter_id": 878,
+    "volume": 9,
+    "time_label": "Q9 - Ch878"
+  },
+  {
+    "order": 865,
+    "event_id": "huyet-chien-binh-nhuong-ha",
+    "chapter_id": 879,
+    "volume": 9,
+    "time_label": "Q9 - Ch879"
+  },
+  {
+    "order": 866,
+    "event_id": "cong-pha-binh-nhuong-p1",
+    "chapter_id": 880,
+    "volume": 9,
+    "time_label": "Q9 - Ch880"
+  },
+  {
+    "order": 867,
+    "event_id": "tinh-hinh-thien-tai-truoc-mat-1-2",
+    "chapter_id": 881,
+    "volume": 9,
+    "time_label": "Q9 - Ch881"
+  },
+  {
+    "order": 868,
+    "event_id": "tap-trung-suc-dan",
+    "chapter_id": 882,
+    "volume": 9,
+    "time_label": "Q9 - Ch882"
+  },
+  {
+    "order": 869,
+    "event_id": "thon-nho-trieu-quan",
+    "chapter_id": 883,
+    "volume": 9,
+    "time_label": "Q9 - Ch883"
+  },
+  {
+    "order": 870,
+    "event_id": "oi-chat-o-huyen-nha",
+    "chapter_id": 884,
+    "volume": 9,
+    "time_label": "Q9 - Ch884"
+  },
+  {
+    "order": 871,
+    "event_id": "nhat-diep-tri-thu-chi-mot-chiec-la-biet-ca-mua-thu",
+    "chapter_id": 885,
+    "volume": 9,
+    "time_label": "Q9 - Ch885"
+  },
+  {
+    "order": 872,
+    "event_id": "song-to-gio-lon-1-2",
+    "chapter_id": 886,
+    "volume": 9,
+    "time_label": "Q9 - Ch886"
+  },
+  {
+    "order": 873,
+    "event_id": "con-thu-tu-xao-lang",
+    "chapter_id": 887,
+    "volume": 9,
+    "time_label": "Q9 - Ch887"
+  },
+  {
+    "order": 874,
+    "event_id": "con-thu-tu-xao-lang-2",
+    "chapter_id": 888,
+    "volume": 9,
+    "time_label": "Q9 - Ch888"
+  },
+  {
+    "order": 875,
+    "event_id": "con-thu-tu-xao-lang-3",
+    "chapter_id": 889,
+    "volume": 9,
+    "time_label": "Q9 - Ch889"
+  },
+  {
+    "order": 876,
+    "event_id": "song-tuong-tu-chuc",
+    "chapter_id": 890,
+    "volume": 9,
+    "time_label": "Q9 - Ch890"
+  },
+  {
+    "order": 877,
+    "event_id": "thai-o-len-giong",
+    "chapter_id": 891,
+    "volume": 9,
+    "time_label": "Q9 - Ch891"
+  },
+  {
+    "order": 878,
+    "event_id": "tam-tu-cua-tieu-hau-1-2",
+    "chapter_id": 892,
+    "volume": 9,
+    "time_label": "Q9 - Ch892"
+  },
+  {
+    "order": 879,
+    "event_id": "bat-man-trong-long",
+    "chapter_id": 893,
+    "volume": 9,
+    "time_label": "Q9 - Ch893"
+  },
+  {
+    "order": 880,
+    "event_id": "thai-thu-quan-trieu",
+    "chapter_id": 894,
+    "volume": 9,
+    "time_label": "Q9 - Ch894"
+  },
+  {
+    "order": 881,
+    "event_id": "lien-minh-chia-re-1-2",
+    "chapter_id": 895,
+    "volume": 9,
+    "time_label": "Q9 - Ch895"
+  },
+  {
+    "order": 882,
+    "event_id": "ieu-kien-trao-oi",
+    "chapter_id": 896,
+    "volume": 9,
+    "time_label": "Q9 - Ch896"
+  },
+  {
+    "order": 883,
+    "event_id": "bay-ruou-moi-khach",
+    "chapter_id": 897,
+    "volume": 9,
+    "time_label": "Q9 - Ch897"
+  },
+  {
+    "order": 884,
+    "event_id": "am-thanh-tu-ngoai-cung",
+    "chapter_id": 898,
+    "volume": 9,
+    "time_label": "Q9 - Ch898"
+  },
+  {
+    "order": 885,
+    "event_id": "tam-co-cua-tieu-hau",
+    "chapter_id": 899,
+    "volume": 9,
+    "time_label": "Q9 - Ch899"
+  },
+  {
+    "order": 886,
+    "event_id": "la-gia-co-tin-vui",
+    "chapter_id": 900,
+    "volume": 10,
+    "time_label": "Q10 - Ch900"
+  },
+  {
+    "order": 887,
+    "event_id": "con-nguoi-hao-phong-1-2",
+    "chapter_id": 901,
+    "volume": 10,
+    "time_label": "Q10 - Ch901"
+  },
+  {
+    "order": 888,
+    "event_id": "khach-en-tu-tay-vuc",
+    "chapter_id": 902,
+    "volume": 10,
+    "time_label": "Q10 - Ch902"
+  },
+  {
+    "order": 889,
+    "event_id": "ao-cao-mot-truong",
+    "chapter_id": 903,
+    "volume": 10,
+    "time_label": "Q10 - Ch903"
+  },
+  {
+    "order": 890,
+    "event_id": "tin-tuc-phuong-bac",
+    "chapter_id": 904,
+    "volume": 10,
+    "time_label": "Q10 - Ch904"
+  },
+  {
+    "order": 891,
+    "event_id": "thu-tien-o-cho-bac-1-2",
+    "chapter_id": 905,
+    "volume": 10,
+    "time_label": "Q10 - Ch905"
+  },
+  {
+    "order": 892,
+    "event_id": "rong-rai-moi-khach",
+    "chapter_id": 906,
+    "volume": 10,
+    "time_label": "Q10 - Ch906"
+  },
+  {
+    "order": 893,
+    "event_id": "nguy-co-ngan-tien-1-2",
+    "chapter_id": 907,
+    "volume": 10,
+    "time_label": "Q10 - Ch907"
+  },
+  {
+    "order": 894,
+    "event_id": "kho-uoc-nhat-tri",
+    "chapter_id": 908,
+    "volume": 10,
+    "time_label": "Q10 - Ch908"
+  },
+  {
+    "order": 895,
+    "event_id": "ieu-kien-ha-khac",
+    "chapter_id": 909,
+    "volume": 10,
+    "time_label": "Q10 - Ch909"
+  },
+  {
+    "order": 896,
+    "event_id": "bui-cu-ra-ke",
+    "chapter_id": 910,
+    "volume": 10,
+    "time_label": "Q10 - Ch910"
+  },
+  {
+    "order": 897,
+    "event_id": "chan-giet-su-gia-ot-quyet-1-2",
+    "chapter_id": 911,
+    "volume": 10,
+    "time_label": "Q10 - Ch911"
+  },
+  {
+    "order": 898,
+    "event_id": "chien-luoc-thoai-binh",
+    "chapter_id": 912,
+    "volume": 10,
+    "time_label": "Q10 - Ch912"
+  },
+  {
+    "order": 899,
+    "event_id": "lui-lai-mot-buoc",
+    "chapter_id": 913,
+    "volume": 10,
+    "time_label": "Q10 - Ch913"
+  },
+  {
+    "order": 900,
+    "event_id": "ke-sach-cua-truong-ton-1",
+    "chapter_id": 914,
+    "volume": 10,
+    "time_label": "Q10 - Ch914"
+  },
+  {
+    "order": 901,
+    "event_id": "ke-sach-cua-truong-ton-2",
+    "chapter_id": 915,
+    "volume": 10,
+    "time_label": "Q10 - Ch915"
+  },
+  {
+    "order": 902,
+    "event_id": "thu-uoc-tien-gia",
+    "chapter_id": 916,
+    "volume": 10,
+    "time_label": "Q10 - Ch916"
+  },
+  {
+    "order": 903,
+    "event_id": "tinh-hinh-nghiem-trong-1-2",
+    "chapter_id": 917,
+    "volume": 10,
+    "time_label": "Q10 - Ch917"
+  },
+  {
+    "order": 904,
+    "event_id": "xuat-kich-suot-em",
+    "chapter_id": 918,
+    "volume": 10,
+    "time_label": "Q10 - Ch918"
+  },
+  {
+    "order": 905,
+    "event_id": "nhuong-bo-lon-nhat",
+    "chapter_id": 919,
+    "volume": 10,
+    "time_label": "Q10 - Ch919"
+  },
+  {
+    "order": 906,
+    "event_id": "toi-hau-thu",
+    "chapter_id": 920,
+    "volume": 10,
+    "time_label": "Q10 - Ch920"
+  },
+  {
+    "order": 907,
+    "event_id": "thai-o-cua-kien-thanh",
+    "chapter_id": 921,
+    "volume": 10,
+    "time_label": "Q10 - Ch921"
+  },
+  {
+    "order": 908,
+    "event_id": "tranh-chap-oi-lap-1-2",
+    "chapter_id": 922,
+    "volume": 10,
+    "time_label": "Q10 - Ch922"
+  },
+  {
+    "order": 909,
+    "event_id": "khoi-lua-ho-ma",
+    "chapter_id": 923,
+    "volume": 10,
+    "time_label": "Q10 - Ch923"
+  },
+  {
+    "order": 910,
+    "event_id": "ai-chien-lang-le-toi",
+    "chapter_id": 924,
+    "volume": 10,
+    "time_label": "Q10 - Ch924"
+  },
+  {
+    "order": 911,
+    "event_id": "ot-quyet-mung-cong",
+    "chapter_id": 925,
+    "volume": 10,
+    "time_label": "Q10 - Ch925"
+  },
+  {
+    "order": 912,
+    "event_id": "tran-mo-man-cua-ly-tinh",
+    "chapter_id": 926,
+    "volume": 10,
+    "time_label": "Q10 - Ch926"
+  },
+  {
+    "order": 913,
+    "event_id": "oi-quan-vao-hu",
+    "chapter_id": 927,
+    "volume": 10,
+    "time_label": "Q10 - Ch927"
+  },
+  {
+    "order": 914,
+    "event_id": "quy-coc-tu-ha",
+    "chapter_id": 928,
+    "volume": 10,
+    "time_label": "Q10 - Ch928"
+  },
+  {
+    "order": 915,
+    "event_id": "tai-hoa-ngam-boc-phat",
+    "chapter_id": 929,
+    "volume": 10,
+    "time_label": "Q10 - Ch929"
+  },
+  {
+    "order": 916,
+    "event_id": "cu-quoc-binh-sach",
+    "chapter_id": 930,
+    "volume": 10,
+    "time_label": "Q10 - Ch930"
+  },
+  {
+    "order": 917,
+    "event_id": "oc-ke-nguy-han",
+    "chapter_id": 931,
+    "volume": 10,
+    "time_label": "Q10 - Ch931"
+  },
+  {
+    "order": 918,
+    "event_id": "nguy-co-hai-tuyen",
+    "chapter_id": 932,
+    "volume": 10,
+    "time_label": "Q10 - Ch932"
+  },
+  {
+    "order": 919,
+    "event_id": "thu-hoach-ngoai-y-muon",
+    "chapter_id": 933,
+    "volume": 10,
+    "time_label": "Q10 - Ch933"
+  },
+  {
+    "order": 920,
+    "event_id": "em-truoc-tran-huyet-chien",
+    "chapter_id": 934,
+    "volume": 10,
+    "time_label": "Q10 - Ch934"
+  },
+  {
+    "order": 921,
+    "event_id": "ai-chien-tuy-ot",
+    "chapter_id": 935,
+    "volume": 10,
+    "time_label": "Q10 - Ch935"
+  },
+  {
+    "order": 922,
+    "event_id": "huyet-chien-sa-truong",
+    "chapter_id": 936,
+    "volume": 10,
+    "time_label": "Q10 - Ch936"
+  },
+  {
+    "order": 923,
+    "event_id": "sinh-tu-ton-vong",
+    "chapter_id": 937,
+    "volume": 10,
+    "time_label": "Q10 - Ch937"
+  },
+  {
+    "order": 924,
+    "event_id": "bao-tuyet-tien-toi",
+    "chapter_id": 938,
+    "volume": 10,
+    "time_label": "Q10 - Ch938"
+  },
+  {
+    "order": 925,
+    "event_id": "hang-ho-ky-ke",
+    "chapter_id": 939,
+    "volume": 10,
+    "time_label": "Q10 - Ch939"
+  },
+  {
+    "order": 926,
+    "event_id": "em-tuyet-qua-quan-ao",
+    "chapter_id": 940,
+    "volume": 10,
+    "time_label": "Q10 - Ch940"
+  },
+  {
+    "order": 927,
+    "event_id": "khan-cap-ung-oi",
+    "chapter_id": 941,
+    "volume": 10,
+    "time_label": "Q10 - Ch941"
+  },
+  {
+    "order": 928,
+    "event_id": "hai-tuyen-phan-kich",
+    "chapter_id": 942,
+    "volume": 10,
+    "time_label": "Q10 - Ch942"
+  },
+  {
+    "order": 929,
+    "event_id": "binh-lam-cung-ha",
+    "chapter_id": 943,
+    "volume": 10,
+    "time_label": "Q10 - Ch943"
+  },
+  {
+    "order": 930,
+    "event_id": "ung-vung-truoc-ap-luc",
+    "chapter_id": 944,
+    "volume": 10,
+    "time_label": "Q10 - Ch944"
+  },
+  {
+    "order": 931,
+    "event_id": "phat-hien-bat-ngo",
+    "chapter_id": 945,
+    "volume": 10,
+    "time_label": "Q10 - Ch945"
+  },
+  {
+    "order": 932,
+    "event_id": "cong-pha-thanh-ngoai",
+    "chapter_id": 946,
+    "volume": 10,
+    "time_label": "Q10 - Ch946"
+  },
+  {
+    "order": 933,
+    "event_id": "cong-pha-thanh-truong-an",
+    "chapter_id": 947,
+    "volume": 10,
+    "time_label": "Q10 - Ch947"
+  },
+  {
+    "order": 934,
+    "event_id": "quan-noi-hu-khong",
+    "chapter_id": 948,
+    "volume": 10,
+    "time_label": "Q10 - Ch948"
+  },
+  {
+    "order": 935,
+    "event_id": "co-hoi-cua-kien-thanh",
+    "chapter_id": 949,
+    "volume": 10,
+    "time_label": "Q10 - Ch949"
+  },
+  {
+    "order": 936,
+    "event_id": "lac-duong-that-thu",
+    "chapter_id": 950,
+    "volume": 10,
+    "time_label": "Q10 - Ch950"
+  },
+  {
+    "order": 937,
+    "event_id": "tinh-hinh-bien-oi-o-quan-noi",
+    "chapter_id": 951,
+    "volume": 10,
+    "time_label": "Q10 - Ch951"
+  },
+  {
+    "order": 938,
+    "event_id": "giao-kim-xin-i-giet-giac",
+    "chapter_id": 952,
+    "volume": 10,
+    "time_label": "Q10 - Ch952"
+  },
+  {
+    "order": 939,
+    "event_id": "dan-ran-vao-bay",
+    "chapter_id": 953,
+    "volume": 10,
+    "time_label": "Q10 - Ch953"
+  },
+  {
+    "order": 940,
+    "event_id": "ke-hay-tuyet-dieu",
+    "chapter_id": 954,
+    "volume": 10,
+    "time_label": "Q10 - Ch954"
+  },
+  {
+    "order": 941,
+    "event_id": "lap-lai-chieu-cu",
+    "chapter_id": 955,
+    "volume": 10,
+    "time_label": "Q10 - Ch955"
+  },
+  {
+    "order": 942,
+    "event_id": "bi-ep-cau-hoa",
+    "chapter_id": 956,
+    "volume": 10,
+    "time_label": "Q10 - Ch956"
+  },
+  {
+    "order": 943,
+    "event_id": "mot-cay-khong-the-chong-vung-nha",
+    "chapter_id": 957,
+    "volume": 10,
+    "time_label": "Q10 - Ch957"
+  },
+  {
+    "order": 944,
+    "event_id": "su-au-lo-cua-au-thi",
+    "chapter_id": 958,
+    "volume": 10,
+    "time_label": "Q10 - Ch958"
+  },
+  {
+    "order": 945,
+    "event_id": "huynh-e-nguy-tinh",
+    "chapter_id": 959,
+    "volume": 10,
+    "time_label": "Q10 - Ch959"
+  },
+  {
+    "order": 946,
+    "event_id": "su-gia-nha-uong-en",
+    "chapter_id": 960,
+    "volume": 10,
+    "time_label": "Q10 - Ch960"
+  },
+  {
+    "order": 947,
+    "event_id": "tay-chan-kho-noi",
+    "chapter_id": 961,
+    "volume": 10,
+    "time_label": "Q10 - Ch961"
+  },
+  {
+    "order": 948,
+    "event_id": "ep-en-uong-cung",
+    "chapter_id": 962,
+    "volume": 10,
+    "time_label": "Q10 - Ch962"
+  },
+  {
+    "order": 949,
+    "event_id": "ra-gia-tren-troi",
+    "chapter_id": 963,
+    "volume": 10,
+    "time_label": "Q10 - Ch963"
+  },
+  {
+    "order": 950,
+    "event_id": "nghi-ky-roi-hanh-ong",
+    "chapter_id": 964,
+    "volume": 10,
+    "time_label": "Q10 - Ch964"
+  },
+  {
+    "order": 951,
+    "event_id": "trinh-gia-tim-uong",
+    "chapter_id": 965,
+    "volume": 10,
+    "time_label": "Q10 - Ch965"
+  },
+  {
+    "order": 952,
+    "event_id": "su-lua-chon-cua-au-thi",
+    "chapter_id": 966,
+    "volume": 10,
+    "time_label": "Q10 - Ch966"
+  },
+  {
+    "order": 953,
+    "event_id": "vat-nguy-hiem",
+    "chapter_id": 967,
+    "volume": 10,
+    "time_label": "Q10 - Ch967"
+  },
+  {
+    "order": 954,
+    "event_id": "phat-hien-chan-tuong",
+    "chapter_id": 968,
+    "volume": 10,
+    "time_label": "Q10 - Ch968"
+  },
+  {
+    "order": 955,
+    "event_id": "tiet-lo-thien-co",
+    "chapter_id": 969,
+    "volume": 10,
+    "time_label": "Q10 - Ch969"
+  },
+  {
+    "order": 956,
+    "event_id": "lien-quan-en-loi-ich",
+    "chapter_id": 970,
+    "volume": 10,
+    "time_label": "Q10 - Ch970"
+  },
+  {
+    "order": 957,
+    "event_id": "nghiem-khac-canh-cao",
+    "chapter_id": 971,
+    "volume": 10,
+    "time_label": "Q10 - Ch971"
+  },
+  {
+    "order": 958,
+    "event_id": "diet-ich-o-tinh-hinh",
+    "chapter_id": 972,
+    "volume": 10,
+    "time_label": "Q10 - Ch972"
+  },
+  {
+    "order": 959,
+    "event_id": "chien-loi-pham",
+    "chapter_id": 973,
+    "volume": 10,
+    "time_label": "Q10 - Ch973"
+  },
+  {
+    "order": 960,
+    "event_id": "tieu-luong-liet-nu",
+    "chapter_id": 974,
+    "volume": 10,
+    "time_label": "Q10 - Ch974"
+  },
+  {
+    "order": 961,
+    "event_id": "ieu-kien-am-hoi",
+    "chapter_id": 975,
+    "volume": 10,
+    "time_label": "Q10 - Ch975"
+  },
+  {
+    "order": 962,
+    "event_id": "bo-tri-lai-mot-lan-nua",
+    "chapter_id": 976,
+    "volume": 10,
+    "time_label": "Q10 - Ch976"
+  },
+  {
+    "order": 963,
+    "event_id": "phu-tu-giao-luu",
+    "chapter_id": 977,
+    "volume": 10,
+    "time_label": "Q10 - Ch977"
+  },
+  {
+    "order": 964,
+    "event_id": "mot-su-canh-cao-1-2",
+    "chapter_id": 978,
+    "volume": 10,
+    "time_label": "Q10 - Ch978"
+  },
+  {
+    "order": 965,
+    "event_id": "a-kich-nang-ne",
+    "chapter_id": 979,
+    "volume": 10,
+    "time_label": "Q10 - Ch979"
+  },
+  {
+    "order": 966,
+    "event_id": "suot-em-hoi-huong",
+    "chapter_id": 980,
+    "volume": 10,
+    "time_label": "Q10 - Ch980"
+  },
+  {
+    "order": 967,
+    "event_id": "tin-tuc-ngoai-y-muon",
+    "chapter_id": 981,
+    "volume": 10,
+    "time_label": "Q10 - Ch981"
+  },
+  {
+    "order": 968,
+    "event_id": "nam-moi-kho-qua",
+    "chapter_id": 982,
+    "volume": 10,
+    "time_label": "Q10 - Ch982"
+  },
+  {
+    "order": 969,
+    "event_id": "tranh-oat-quan-co",
+    "chapter_id": 983,
+    "volume": 10,
+    "time_label": "Q10 - Ch983"
+  },
+  {
+    "order": 970,
+    "event_id": "suy-nghi-cua-oc-co-chan",
+    "chapter_id": 984,
+    "volume": 10,
+    "time_label": "Q10 - Ch984"
+  },
+  {
+    "order": 971,
+    "event_id": "loi-keo-long-quan",
+    "chapter_id": 985,
+    "volume": 10,
+    "time_label": "Q10 - Ch985"
+  },
+  {
+    "order": 972,
+    "event_id": "bi-mat-gap-oc-co",
+    "chapter_id": 986,
+    "volume": 10,
+    "time_label": "Q10 - Ch986"
+  },
+  {
+    "order": 973,
+    "event_id": "tai-vach-mach-rung",
+    "chapter_id": 987,
+    "volume": 10,
+    "time_label": "Q10 - Ch987"
+  },
+  {
+    "order": 974,
+    "event_id": "phu-nhan-trinh-thi-1-2",
+    "chapter_id": 988,
+    "volume": 10,
+    "time_label": "Q10 - Ch988"
+  },
+  {
+    "order": 975,
+    "event_id": "giang-nam-lo-lang-am-tham",
+    "chapter_id": 989,
+    "volume": 10,
+    "time_label": "Q10 - Ch989"
+  },
+  {
+    "order": 976,
+    "event_id": "tan-cong-noi-bo-truoc",
+    "chapter_id": 990,
+    "volume": 10,
+    "time_label": "Q10 - Ch990"
+  },
+  {
+    "order": 977,
+    "event_id": "chieu-hang-kien-uc",
+    "chapter_id": 991,
+    "volume": 10,
+    "time_label": "Q10 - Ch991"
+  },
+  {
+    "order": 978,
+    "event_id": "cho-tin",
+    "chapter_id": 992,
+    "volume": 10,
+    "time_label": "Q10 - Ch992"
+  },
+  {
+    "order": 979,
+    "event_id": "ra-bien-vien-chinh",
+    "chapter_id": 993,
+    "volume": 10,
+    "time_label": "Q10 - Ch993"
+  },
+  {
+    "order": 980,
+    "event_id": "kem-kep-kinh-tuong",
+    "chapter_id": 994,
+    "volume": 10,
+    "time_label": "Q10 - Ch994"
+  },
+  {
+    "order": 981,
+    "event_id": "binh-ap-quan-noi",
+    "chapter_id": 995,
+    "volume": 10,
+    "time_label": "Q10 - Ch995"
+  },
+  {
+    "order": 982,
+    "event_id": "ngam-au-khong-ngung",
+    "chapter_id": 996,
+    "volume": 10,
+    "time_label": "Q10 - Ch996"
+  },
+  {
+    "order": 983,
+    "event_id": "chien-tuyen-hau-ich",
+    "chapter_id": 997,
+    "volume": 10,
+    "time_label": "Q10 - Ch997"
+  },
+  {
+    "order": 984,
+    "event_id": "thuyen-luong-thuc-khong-en",
+    "chapter_id": 998,
+    "volume": 10,
+    "time_label": "Q10 - Ch998"
+  },
+  {
+    "order": 985,
+    "event_id": "ban-em-tap-kich-kho-thanh",
+    "chapter_id": 999,
+    "volume": 10,
+    "time_label": "Q10 - Ch999"
+  },
+  {
+    "order": 986,
+    "event_id": "noi-loan-o-ong-o",
+    "chapter_id": 1000,
+    "volume": 11,
+    "time_label": "Q11 - Ch1000"
+  },
+  {
+    "order": 987,
+    "event_id": "mach-nuoc-ngam-trong-thanh",
+    "chapter_id": 1001,
+    "volume": 11,
+    "time_label": "Q11 - Ch1001"
+  },
+  {
+    "order": 988,
+    "event_id": "gian-te-noi-bo",
+    "chapter_id": 1002,
+    "volume": 11,
+    "time_label": "Q11 - Ch1002"
+  },
+  {
+    "order": 989,
+    "event_id": "tran-an-giang-o",
+    "chapter_id": 1003,
+    "volume": 11,
+    "time_label": "Q11 - Ch1003"
+  },
+  {
+    "order": 990,
+    "event_id": "long-quan-bat-an",
+    "chapter_id": 1004,
+    "volume": 11,
+    "time_label": "Q11 - Ch1004"
+  },
+  {
+    "order": 991,
+    "event_id": "tai-uong-cua-hung-tin",
+    "chapter_id": 1005,
+    "volume": 11,
+    "time_label": "Q11 - Ch1005"
+  },
+  {
+    "order": 992,
+    "event_id": "vung-vay-giay-chet",
+    "chapter_id": 1006,
+    "volume": 11,
+    "time_label": "Q11 - Ch1006"
+  },
+  {
+    "order": 993,
+    "event_id": "luong-lu",
+    "chapter_id": 1007,
+    "volume": 11,
+    "time_label": "Q11 - Ch1007"
+  },
+  {
+    "order": 994,
+    "event_id": "cuoc-chien-em-trang",
+    "chapter_id": 1008,
+    "volume": 11,
+    "time_label": "Q11 - Ch1008"
+  },
+  {
+    "order": 995,
+    "event_id": "bat-song-hung-tin",
+    "chapter_id": 1009,
+    "volume": 11,
+    "time_label": "Q11 - Ch1009"
+  },
+  {
+    "order": 996,
+    "event_id": "mot-song-mot-chet",
+    "chapter_id": 1010,
+    "volume": 11,
+    "time_label": "Q11 - Ch1010"
+  },
+  {
+    "order": 997,
+    "event_id": "oan-tuyet-loi-i",
+    "chapter_id": 1011,
+    "volume": 11,
+    "time_label": "Q11 - Ch1011"
+  },
+  {
+    "order": 998,
+    "event_id": "tran-an-giang-nam",
+    "chapter_id": 1012,
+    "volume": 11,
+    "time_label": "Q11 - Ch1012"
+  },
+  {
+    "order": 999,
+    "event_id": "thu-hoach-bat-ngo",
+    "chapter_id": 1013,
+    "volume": 11,
+    "time_label": "Q11 - Ch1013"
+  },
+  {
+    "order": 1000,
+    "event_id": "cha-con-ho-bui",
+    "chapter_id": 1014,
+    "volume": 11,
+    "time_label": "Q11 - Ch1014"
+  },
+  {
+    "order": 1001,
+    "event_id": "tham-hoi-tham-gia",
+    "chapter_id": 1015,
+    "volume": 11,
+    "time_label": "Q11 - Ch1015"
+  },
+  {
+    "order": 1002,
+    "event_id": "tham-do-doi-o",
+    "chapter_id": 1016,
+    "volume": 11,
+    "time_label": "Q11 - Ch1016"
+  },
+  {
+    "order": 1003,
+    "event_id": "lien-ket-lai-e-tao-ap-luc",
+    "chapter_id": 1017,
+    "volume": 11,
+    "time_label": "Q11 - Ch1017"
+  },
+  {
+    "order": 1004,
+    "event_id": "huynh-e-hoa-giai",
+    "chapter_id": 1018,
+    "volume": 11,
+    "time_label": "Q11 - Ch1018"
+  },
+  {
+    "order": 1005,
+    "event_id": "quyet-sach-quan-co",
+    "chapter_id": 1019,
+    "volume": 11,
+    "time_label": "Q11 - Ch1019"
+  },
+  {
+    "order": 1006,
+    "event_id": "lang-thuy-phuc-kich",
+    "chapter_id": 1020,
+    "volume": 11,
+    "time_label": "Q11 - Ch1020"
+  },
+  {
+    "order": 1007,
+    "event_id": "dung-tri-oat-nghi-xuong",
+    "chapter_id": 1021,
+    "volume": 11,
+    "time_label": "Q11 - Ch1021"
+  },
+  {
+    "order": 1008,
+    "event_id": "thuyen-cap-ben-cuu-giang",
+    "chapter_id": 1022,
+    "volume": 11,
+    "time_label": "Q11 - Ch1022"
+  },
+  {
+    "order": 1009,
+    "event_id": "giai-nhan-cung-thuyen",
+    "chapter_id": 1023,
+    "volume": 11,
+    "time_label": "Q11 - Ch1023"
+  },
+  {
+    "order": 1010,
+    "event_id": "gia-lam-giang-ha",
+    "chapter_id": 1024,
+    "volume": 11,
+    "time_label": "Q11 - Ch1024"
+  },
+  {
+    "order": 1011,
+    "event_id": "quan-nam-gap-chuyen",
+    "chapter_id": 1025,
+    "volume": 11,
+    "time_label": "Q11 - Ch1025"
+  },
+  {
+    "order": 1012,
+    "event_id": "gio-noi-quan-nam",
+    "chapter_id": 1026,
+    "volume": 11,
+    "time_label": "Q11 - Ch1026"
+  },
+  {
+    "order": 1013,
+    "event_id": "tap-kich-giang-thanh-ban-em",
+    "chapter_id": 1027,
+    "volume": 11,
+    "time_label": "Q11 - Ch1027"
+  },
+  {
+    "order": 1014,
+    "event_id": "nguoi-anh-hung-qua-cam",
+    "chapter_id": 1028,
+    "volume": 11,
+    "time_label": "Q11 - Ch1028"
+  },
+  {
+    "order": 1015,
+    "event_id": "cuc-dien-bi-ong",
+    "chapter_id": 1029,
+    "volume": 11,
+    "time_label": "Q11 - Ch1029"
+  },
+  {
+    "order": 1016,
+    "event_id": "cong-la-cong-toi-la-toi",
+    "chapter_id": 1030,
+    "volume": 11,
+    "time_label": "Q11 - Ch1030"
+  },
+  {
+    "order": 1017,
+    "event_id": "thuyen-chien-lap-uy",
+    "chapter_id": 1031,
+    "volume": 11,
+    "time_label": "Q11 - Ch1031"
+  },
+  {
+    "order": 1018,
+    "event_id": "ho-tieu-o-giang-lang",
+    "chapter_id": 1032,
+    "volume": 11,
+    "time_label": "Q11 - Ch1032"
+  },
+  {
+    "order": 1019,
+    "event_id": "nguon-bi-mat",
+    "chapter_id": 1033,
+    "volume": 11,
+    "time_label": "Q11 - Ch1033"
+  },
+  {
+    "order": 1020,
+    "event_id": "chien-au-kich-liet-o-ben-tau",
+    "chapter_id": 1034,
+    "volume": 11,
+    "time_label": "Q11 - Ch1034"
+  },
+  {
+    "order": 1021,
+    "event_id": "phi-loan-tai-khoi",
+    "chapter_id": 1035,
+    "volume": 11,
+    "time_label": "Q11 - Ch1035"
+  },
+  {
+    "order": 1022,
+    "event_id": "vay-thanh-anh-vien-binh",
+    "chapter_id": 1036,
+    "volume": 11,
+    "time_label": "Q11 - Ch1036"
+  },
+  {
+    "order": 1023,
+    "event_id": "tieu-gia-thu",
+    "chapter_id": 1037,
+    "volume": 11,
+    "time_label": "Q11 - Ch1037"
+  },
+  {
+    "order": 1024,
+    "event_id": "ban-em-tap-kich-doanh-trai",
+    "chapter_id": 1038,
+    "volume": 11,
+    "time_label": "Q11 - Ch1038"
+  },
+  {
+    "order": 1025,
+    "event_id": "tuong-tinh-nga-xuong",
+    "chapter_id": 1039,
+    "volume": 11,
+    "time_label": "Q11 - Ch1039"
+  },
+  {
+    "order": 1026,
+    "event_id": "long-nguoi-kho-oan",
+    "chapter_id": 1040,
+    "volume": 11,
+    "time_label": "Q11 - Ch1040"
+  },
+  {
+    "order": 1027,
+    "event_id": "ngam-bao-tin-tuc",
+    "chapter_id": 1041,
+    "volume": 11,
+    "time_label": "Q11 - Ch1041"
+  },
+  {
+    "order": 1028,
+    "event_id": "hien-thanh-em-mua",
+    "chapter_id": 1042,
+    "volume": 11,
+    "time_label": "Q11 - Ch1042"
+  },
+  {
+    "order": 1029,
+    "event_id": "bien-thien-giang-lang",
+    "chapter_id": 1043,
+    "volume": 11,
+    "time_label": "Q11 - Ch1043"
+  },
+  {
+    "order": 1030,
+    "event_id": "phien-nao-cua-vuong-phi",
+    "chapter_id": 1044,
+    "volume": 11,
+    "time_label": "Q11 - Ch1044"
+  },
+  {
+    "order": 1031,
+    "event_id": "thuoc-en-benh-tru",
+    "chapter_id": 1045,
+    "volume": 11,
+    "time_label": "Q11 - Ch1045"
+  },
+  {
+    "order": 1032,
+    "event_id": "ly-uyen-gap-chuyen-khong-may",
+    "chapter_id": 1046,
+    "volume": 11,
+    "time_label": "Q11 - Ch1046"
+  },
+  {
+    "order": 1033,
+    "event_id": "huynh-e-phan-quyen",
+    "chapter_id": 1047,
+    "volume": 11,
+    "time_label": "Q11 - Ch1047"
+  },
+  {
+    "order": 1034,
+    "event_id": "nhan-vat-mau-chot",
+    "chapter_id": 1048,
+    "volume": 11,
+    "time_label": "Q11 - Ch1048"
+  },
+  {
+    "order": 1035,
+    "event_id": "vi-tinh-lay-ong",
+    "chapter_id": 1049,
+    "volume": 11,
+    "time_label": "Q11 - Ch1049"
+  },
+  {
+    "order": 1036,
+    "event_id": "suy-nghi-cua-duong-cung-nhan",
+    "chapter_id": 1050,
+    "volume": 11,
+    "time_label": "Q11 - Ch1050"
+  },
+  {
+    "order": 1037,
+    "event_id": "thu-phuc-at-bac",
+    "chapter_id": 1051,
+    "volume": 11,
+    "time_label": "Q11 - Ch1051"
+  },
+  {
+    "order": 1038,
+    "event_id": "hau-le-cua-duong-nguyen-khanh",
+    "chapter_id": 1052,
+    "volume": 11,
+    "time_label": "Q11 - Ch1052"
+  },
+  {
+    "order": 1039,
+    "event_id": "cho-bac-mua-chau",
+    "chapter_id": 1053,
+    "volume": 11,
+    "time_label": "Q11 - Ch1053"
+  },
+  {
+    "order": 1040,
+    "event_id": "toai-diep-cau-cuu",
+    "chapter_id": 1054,
+    "volume": 11,
+    "time_label": "Q11 - Ch1054"
+  },
+  {
+    "order": 1041,
+    "event_id": "binh-ap-han-trung",
+    "chapter_id": 1055,
+    "volume": 11,
+    "time_label": "Q11 - Ch1055"
+  },
+  {
+    "order": 1042,
+    "event_id": "lo-lang-cua-la-nghe",
+    "chapter_id": 1056,
+    "volume": 11,
+    "time_label": "Q11 - Ch1056"
+  },
+  {
+    "order": 1043,
+    "event_id": "sat-co-khap-noi",
+    "chapter_id": 1057,
+    "volume": 11,
+    "time_label": "Q11 - Ch1057"
+  },
+  {
+    "order": 1044,
+    "event_id": "han-trung-noi-chien",
+    "chapter_id": 1058,
+    "volume": 11,
+    "time_label": "Q11 - Ch1058"
+  },
+  {
+    "order": 1045,
+    "event_id": "ai-chien-tuy-uong",
+    "chapter_id": 1059,
+    "volume": 11,
+    "time_label": "Q11 - Ch1059"
+  },
+  {
+    "order": 1046,
+    "event_id": "ai-chien-tuy-uong-2",
+    "chapter_id": 1060,
+    "volume": 11,
+    "time_label": "Q11 - Ch1060"
+  },
+  {
+    "order": 1047,
+    "event_id": "ai-chien-tuy-uong-3",
+    "chapter_id": 1061,
+    "volume": 11,
+    "time_label": "Q11 - Ch1061"
+  },
+  {
+    "order": 1048,
+    "event_id": "ai-chien-tuy-uong-4",
+    "chapter_id": 1062,
+    "volume": 11,
+    "time_label": "Q11 - Ch1062"
+  },
+  {
+    "order": 1049,
+    "event_id": "ai-chien-tuy-uong-5",
+    "chapter_id": 1063,
+    "volume": 11,
+    "time_label": "Q11 - Ch1063"
+  },
+  {
+    "order": 1050,
+    "event_id": "ai-chien-tuy-uong-6",
+    "chapter_id": 1064,
+    "volume": 11,
+    "time_label": "Q11 - Ch1064"
+  },
+  {
+    "order": 1051,
+    "event_id": "tuy-uong-ai-chien-7",
+    "chapter_id": 1065,
+    "volume": 11,
+    "time_label": "Q11 - Ch1065"
+  },
+  {
+    "order": 1052,
+    "event_id": "ai-chien-tuy-uong-8",
+    "chapter_id": 1066,
+    "volume": 11,
+    "time_label": "Q11 - Ch1066"
+  },
+  {
+    "order": 1053,
+    "event_id": "ai-chien-tuy-uong-9",
+    "chapter_id": 1067,
+    "volume": 11,
+    "time_label": "Q11 - Ch1067"
+  },
+  {
+    "order": 1054,
+    "event_id": "ai-chien-tuy-uong-10",
+    "chapter_id": 1068,
+    "volume": 11,
+    "time_label": "Q11 - Ch1068"
+  },
+  {
+    "order": 1055,
+    "event_id": "ai-chien-tuy-uong-11",
+    "chapter_id": 1069,
+    "volume": 11,
+    "time_label": "Q11 - Ch1069"
+  },
+  {
+    "order": 1056,
+    "event_id": "ai-chien-tuy-uong-12",
+    "chapter_id": 1070,
+    "volume": 11,
+    "time_label": "Q11 - Ch1070"
+  },
+  {
+    "order": 1057,
+    "event_id": "ai-chien-tuy-uong-13",
+    "chapter_id": 1071,
+    "volume": 11,
+    "time_label": "Q11 - Ch1071"
+  },
+  {
+    "order": 1058,
+    "event_id": "ai-chien-tuy-uong-14",
+    "chapter_id": 1072,
+    "volume": 11,
+    "time_label": "Q11 - Ch1072"
+  },
+  {
+    "order": 1059,
+    "event_id": "ai-chien-tuy-uong-15",
+    "chapter_id": 1073,
+    "volume": 11,
+    "time_label": "Q11 - Ch1073"
+  },
+  {
+    "order": 1060,
+    "event_id": "ai-chien-tuy-uong-16",
+    "chapter_id": 1074,
+    "volume": 11,
+    "time_label": "Q11 - Ch1074"
+  },
+  {
+    "order": 1061,
+    "event_id": "ai-chien-tuy-uong-17",
+    "chapter_id": 1075,
+    "volume": 11,
+    "time_label": "Q11 - Ch1075"
+  },
+  {
+    "order": 1062,
+    "event_id": "ai-chien-tuy-uong-18",
+    "chapter_id": 1076,
+    "volume": 11,
+    "time_label": "Q11 - Ch1076"
+  },
+  {
+    "order": 1063,
+    "event_id": "ai-chien-tuy-uong-19",
+    "chapter_id": 1077,
+    "volume": 11,
+    "time_label": "Q11 - Ch1077"
+  },
+  {
+    "order": 1064,
+    "event_id": "ai-chien-tuy-uong-20",
+    "chapter_id": 1078,
+    "volume": 11,
+    "time_label": "Q11 - Ch1078"
+  },
+  {
+    "order": 1065,
+    "event_id": "ai-chien-tuy-uong-21",
+    "chapter_id": 1079,
+    "volume": 11,
+    "time_label": "Q11 - Ch1079"
+  },
+  {
+    "order": 1066,
+    "event_id": "ai-chien-tuy-uong-22",
+    "chapter_id": 1080,
+    "volume": 11,
+    "time_label": "Q11 - Ch1080"
+  },
+  {
+    "order": 1067,
+    "event_id": "ai-chien-tuy-uong-23",
+    "chapter_id": 1081,
+    "volume": 11,
+    "time_label": "Q11 - Ch1081"
+  },
+  {
+    "order": 1068,
+    "event_id": "ai-chien-tuy-uong-24",
+    "chapter_id": 1082,
+    "volume": 11,
+    "time_label": "Q11 - Ch1082"
+  },
+  {
+    "order": 1069,
+    "event_id": "ai-chien-tuy-uong-25",
+    "chapter_id": 1083,
+    "volume": 11,
+    "time_label": "Q11 - Ch1083"
+  },
+  {
+    "order": 1070,
+    "event_id": "ai-chien-tuy-uong-26",
+    "chapter_id": 1084,
+    "volume": 11,
+    "time_label": "Q11 - Ch1084"
+  },
+  {
+    "order": 1071,
+    "event_id": "ai-chien-tuy-uong-27",
+    "chapter_id": 1085,
+    "volume": 11,
+    "time_label": "Q11 - Ch1085"
+  },
+  {
+    "order": 1072,
+    "event_id": "ai-chien-tuy-uong-28",
+    "chapter_id": 1086,
+    "volume": 11,
+    "time_label": "Q11 - Ch1086"
+  },
+  {
+    "order": 1073,
+    "event_id": "ai-chien-tuy-uong-29",
+    "chapter_id": 1087,
+    "volume": 11,
+    "time_label": "Q11 - Ch1087"
+  },
+  {
+    "order": 1074,
+    "event_id": "tan-trieu-mo-ra",
+    "chapter_id": 1088,
+    "volume": 11,
+    "time_label": "Q11 - Ch1088"
+  },
+  {
+    "order": 1075,
+    "event_id": "oan-ket",
+    "chapter_id": 1089,
+    "volume": 11,
+    "time_label": "Q11 - Ch1089"
+  }
+]

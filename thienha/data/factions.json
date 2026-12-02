@@ -1,0 +1,981 @@
+[
+  {
+    "id": "duong-gia",
+    "name": "Dương gia",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      }
+    ],
+    "chapters": [
+      430,
+      989
+    ],
+    "volumes": [
+      5,
+      10
+    ],
+    "confidence": "low",
+    "status": "confirmed",
+    "leader_id": "Dương Tố",
+    "region_id": "Kinh Thành",
+    "description": "Thế lực Dương gia trong tiểu thuyết."
+  },
+  {
+    "id": "han",
+    "name": "Hàn",
+    "aliases": [
+      "Hán"
+    ],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 87,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (4)",
+        "paragraph_index": 0,
+        "quote": "Tôn nhi bái kiến Hoàng tổ phụ!"
+      },
+      {
+        "volume": 1,
+        "chapter_id": 87,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (4)",
+        "paragraph_index": 0,
+        "quote": "Tôn nhi bái kiến Hoàng tổ phụ!"
+      },
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 2,
+        "chapter_id": 105,
+        "chapter_title": "Kiêu Tướng Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Tô Liệt rất không thích tên Hầu Mạc Trần Nghệ này, trong thị trấn người này đã nói định cướp quân quyền của Dương Nguyên\nKhánh."
+      },
+      {
+        "volume": 2,
+        "chapter_id": 105,
+        "chapter_title": "Kiêu Tướng Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Tô Liệt rất không thích tên Hầu Mạc Trần Nghệ này, trong thị trấn người này đã nói định cướp quân quyền của Dương Nguyên\nKhánh."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      },
+      {
+        "volume": 6,
+        "chapter_id": 519,
+        "chapter_title": "Tái Chiến Đại Lợi",
+        "paragraph_index": 0,
+        "quote": "Loại máy bắn đá cỡ lớn cao tới hai trượng thế này ít nhất cũng phải cần một trăm năm mươi người kéo mới được."
+      },
+      {
+        "volume": 6,
+        "chapter_id": 519,
+        "chapter_title": "Tái Chiến Đại Lợi",
+        "paragraph_index": 0,
+        "quote": "Loại máy bắn đá cỡ lớn cao tới hai trượng thế này ít nhất cũng phải cần một trăm năm mươi người kéo mới được."
+      },
+      {
+        "volume": 6,
+        "chapter_id": 525,
+        "chapter_title": "Anh Em Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Ta sẽ băm Dương Nguyên Khánh thành ngàn mảnh!"
+      },
+      {
+        "volume": 6,
+        "chapter_id": 525,
+        "chapter_title": "Anh Em Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Ta sẽ băm Dương Nguyên Khánh thành ngàn mảnh!"
+      },
+      {
+        "volume": 9,
+        "chapter_id": 808,
+        "chapter_title": "Bắc Mang Tế Tổ",
+        "paragraph_index": 0,
+        "quote": "Vương Thế Sung không chỉ thiêu hủy tất cả vật phạm lệnh cấm, còn phong bế cửa cung, dọn về phủ Trịnh Vương, thậm chí mấy\ncung nữ mà y sủng ái nhất cũng không dẫn về."
+      },
+      {
+        "volume": 9,
+        "chapter_id": 808,
+        "chapter_title": "Bắc Mang Tế Tổ",
+        "paragraph_index": 0,
+        "quote": "Vương Thế Sung không chỉ thiêu hủy tất cả vật phạm lệnh cấm, còn phong bế cửa cung, dọn về phủ Trịnh Vương, thậm chí mấy\ncung nữ mà y sủng ái nhất cũng không dẫn về."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 935,
+        "chapter_title": "Đại Chiến Tùy Đột",
+        "paragraph_index": 0,
+        "quote": "Trong đội hình trung quân của quân Tùy, ở bên cạnh soái kỳ có một toàn mộc tháp cao đến hai trượng, đây chính là đài chỉ huy của\nquân Tùy."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 935,
+        "chapter_title": "Đại Chiến Tùy Đột",
+        "paragraph_index": 0,
+        "quote": "Trong đội hình trung quân của quân Tùy, ở bên cạnh soái kỳ có một toàn mộc tháp cao đến hai trượng, đây chính là đài chỉ huy của\nquân Tùy."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      },
+      {
+        "volume": 11,
+        "chapter_id": 1089,
+        "chapter_title": "Đoạn Kết",
+        "paragraph_index": 0,
+        "quote": "Năm thử ba mươi Chiêu Võ Đế quốc Đại Tùy, cách Dương Nguyên Khánh đăng cơ đã qua ba mươi năm rồi, quốc thái dân an, thịnh\nthế phồn vinh."
+      },
+      {
+        "volume": 11,
+        "chapter_id": 1089,
+        "chapter_title": "Đoạn Kết",
+        "paragraph_index": 0,
+        "quote": "Năm thử ba mươi Chiêu Võ Đế quốc Đại Tùy, cách Dương Nguyên Khánh đăng cơ đã qua ba mươi năm rồi, quốc thái dân an, thịnh\nthế phồn vinh."
+      }
+    ],
+    "chapters": [
+      87,
+      89,
+      105,
+      430,
+      469,
+      519,
+      525,
+      808,
+      935,
+      975,
+      989,
+      1089
+    ],
+    "volumes": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": null,
+    "region_id": null,
+    "description": "Thế lực Hàn trong tiểu thuyết."
+  },
+  {
+    "id": "ly-mat",
+    "name": "Lý Mật",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 9,
+        "chapter_id": 808,
+        "chapter_title": "Bắc Mang Tế Tổ",
+        "paragraph_index": 0,
+        "quote": "Vương Thế Sung không chỉ thiêu hủy tất cả vật phạm lệnh cấm, còn phong bế cửa cung, dọn về phủ Trịnh Vương, thậm chí mấy\ncung nữ mà y sủng ái nhất cũng không dẫn về."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      }
+    ],
+    "chapters": [
+      808,
+      975,
+      989
+    ],
+    "volumes": [
+      9,
+      10
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": "Lý Mật",
+    "region_id": null,
+    "description": "Thế lực Lý Mật trong tiểu thuyết."
+  },
+  {
+    "id": "luong",
+    "name": "Lương",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 2,
+        "chapter_id": 105,
+        "chapter_title": "Kiêu Tướng Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Tô Liệt rất không thích tên Hầu Mạc Trần Nghệ này, trong thị trấn người này đã nói định cướp quân quyền của Dương Nguyên\nKhánh."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      }
+    ],
+    "chapters": [
+      89,
+      105,
+      430,
+      469,
+      975,
+      989
+    ],
+    "volumes": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": "Tiêu Tiển",
+    "region_id": "Giang Lăng",
+    "description": "Thế lực Lương trong tiểu thuyết."
+  },
+  {
+    "id": "ngo",
+    "name": "Ngô",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 87,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (4)",
+        "paragraph_index": 0,
+        "quote": "Tôn nhi bái kiến Hoàng tổ phụ!"
+      },
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 10,
+        "chapter_id": 935,
+        "chapter_title": "Đại Chiến Tùy Đột",
+        "paragraph_index": 0,
+        "quote": "Trong đội hình trung quân của quân Tùy, ở bên cạnh soái kỳ có một toàn mộc tháp cao đến hai trượng, đây chính là đài chỉ huy của\nquân Tùy."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 11,
+        "chapter_id": 1089,
+        "chapter_title": "Đoạn Kết",
+        "paragraph_index": 0,
+        "quote": "Năm thử ba mươi Chiêu Võ Đế quốc Đại Tùy, cách Dương Nguyên Khánh đăng cơ đã qua ba mươi năm rồi, quốc thái dân an, thịnh\nthế phồn vinh."
+      }
+    ],
+    "chapters": [
+      87,
+      89,
+      430,
+      935,
+      975,
+      1089
+    ],
+    "volumes": [
+      1,
+      5,
+      10,
+      11
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": null,
+    "region_id": null,
+    "description": "Thế lực Ngô trong tiểu thuyết."
+  },
+  {
+    "id": "nguy",
+    "name": "Ngụy",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      }
+    ],
+    "chapters": [
+      975,
+      989
+    ],
+    "volumes": [
+      10
+    ],
+    "confidence": "low",
+    "status": "confirmed",
+    "leader_id": "Lý Mật",
+    "region_id": "Lạc Dương",
+    "description": "Thế lực Ngụy trong tiểu thuyết."
+  },
+  {
+    "id": "thuc",
+    "name": "Thục",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 10,
+        "chapter_id": 935,
+        "chapter_title": "Đại Chiến Tùy Đột",
+        "paragraph_index": 0,
+        "quote": "Trong đội hình trung quân của quân Tùy, ở bên cạnh soái kỳ có một toàn mộc tháp cao đến hai trượng, đây chính là đài chỉ huy của\nquân Tùy."
+      }
+    ],
+    "chapters": [
+      935
+    ],
+    "volumes": [
+      10
+    ],
+    "confidence": "low",
+    "status": "confirmed",
+    "leader_id": null,
+    "region_id": null,
+    "description": "Thế lực Thục trong tiểu thuyết."
+  },
+  {
+    "id": "trieu",
+    "name": "Triệu",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 87,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (4)",
+        "paragraph_index": 0,
+        "quote": "Tôn nhi bái kiến Hoàng tổ phụ!"
+      },
+      {
+        "volume": 2,
+        "chapter_id": 105,
+        "chapter_title": "Kiêu Tướng Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Tô Liệt rất không thích tên Hầu Mạc Trần Nghệ này, trong thị trấn người này đã nói định cướp quân quyền của Dương Nguyên\nKhánh."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      },
+      {
+        "volume": 6,
+        "chapter_id": 525,
+        "chapter_title": "Anh Em Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Ta sẽ băm Dương Nguyên Khánh thành ngàn mảnh!"
+      },
+      {
+        "volume": 11,
+        "chapter_id": 1089,
+        "chapter_title": "Đoạn Kết",
+        "paragraph_index": 0,
+        "quote": "Năm thử ba mươi Chiêu Võ Đế quốc Đại Tùy, cách Dương Nguyên Khánh đăng cơ đã qua ba mươi năm rồi, quốc thái dân an, thịnh\nthế phồn vinh."
+      }
+    ],
+    "chapters": [
+      87,
+      105,
+      469,
+      525,
+      1089
+    ],
+    "volumes": [
+      1,
+      2,
+      5,
+      6,
+      11
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": null,
+    "region_id": null,
+    "description": "Thế lực Triệu trong tiểu thuyết."
+  },
+  {
+    "id": "tuy",
+    "name": "Tùy",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 87,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (4)",
+        "paragraph_index": 0,
+        "quote": "Tôn nhi bái kiến Hoàng tổ phụ!"
+      },
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      },
+      {
+        "volume": 6,
+        "chapter_id": 519,
+        "chapter_title": "Tái Chiến Đại Lợi",
+        "paragraph_index": 0,
+        "quote": "Loại máy bắn đá cỡ lớn cao tới hai trượng thế này ít nhất cũng phải cần một trăm năm mươi người kéo mới được."
+      },
+      {
+        "volume": 6,
+        "chapter_id": 525,
+        "chapter_title": "Anh Em Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Ta sẽ băm Dương Nguyên Khánh thành ngàn mảnh!"
+      },
+      {
+        "volume": 9,
+        "chapter_id": 808,
+        "chapter_title": "Bắc Mang Tế Tổ",
+        "paragraph_index": 0,
+        "quote": "Vương Thế Sung không chỉ thiêu hủy tất cả vật phạm lệnh cấm, còn phong bế cửa cung, dọn về phủ Trịnh Vương, thậm chí mấy\ncung nữ mà y sủng ái nhất cũng không dẫn về."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 935,
+        "chapter_title": "Đại Chiến Tùy Đột",
+        "paragraph_index": 0,
+        "quote": "Trong đội hình trung quân của quân Tùy, ở bên cạnh soái kỳ có một toàn mộc tháp cao đến hai trượng, đây chính là đài chỉ huy của\nquân Tùy."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      },
+      {
+        "volume": 11,
+        "chapter_id": 1089,
+        "chapter_title": "Đoạn Kết",
+        "paragraph_index": 0,
+        "quote": "Năm thử ba mươi Chiêu Võ Đế quốc Đại Tùy, cách Dương Nguyên Khánh đăng cơ đã qua ba mươi năm rồi, quốc thái dân an, thịnh\nthế phồn vinh."
+      }
+    ],
+    "chapters": [
+      87,
+      89,
+      430,
+      469,
+      519,
+      525,
+      808,
+      935,
+      975,
+      989,
+      1089
+    ],
+    "volumes": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": "Dương Quảng",
+    "region_id": "Kinh Thành",
+    "description": "Thế lực Tùy trong tiểu thuyết."
+  },
+  {
+    "id": "tan",
+    "name": "Tần",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      },
+      {
+        "volume": 11,
+        "chapter_id": 1089,
+        "chapter_title": "Đoạn Kết",
+        "paragraph_index": 0,
+        "quote": "Năm thử ba mươi Chiêu Võ Đế quốc Đại Tùy, cách Dương Nguyên Khánh đăng cơ đã qua ba mươi năm rồi, quốc thái dân an, thịnh\nthế phồn vinh."
+      }
+    ],
+    "chapters": [
+      89,
+      989,
+      1089
+    ],
+    "volumes": [
+      1,
+      10,
+      11
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": "Dương Tố",
+    "region_id": null,
+    "description": "Thế lực Tần trong tiểu thuyết."
+  },
+  {
+    "id": "vuong-the-sung",
+    "name": "Vương Thế Sung",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 9,
+        "chapter_id": 808,
+        "chapter_title": "Bắc Mang Tế Tổ",
+        "paragraph_index": 0,
+        "quote": "Vương Thế Sung không chỉ thiêu hủy tất cả vật phạm lệnh cấm, còn phong bế cửa cung, dọn về phủ Trịnh Vương, thậm chí mấy\ncung nữ mà y sủng ái nhất cũng không dẫn về."
+      }
+    ],
+    "chapters": [
+      808
+    ],
+    "volumes": [
+      9
+    ],
+    "confidence": "low",
+    "status": "confirmed",
+    "leader_id": "Vương Thế Sung",
+    "region_id": "Lạc Dương",
+    "description": "Thế lực Vương Thế Sung trong tiểu thuyết."
+  },
+  {
+    "id": "uong",
+    "name": "Đường",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 2,
+        "chapter_id": 105,
+        "chapter_title": "Kiêu Tướng Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Tô Liệt rất không thích tên Hầu Mạc Trần Nghệ này, trong thị trấn người này đã nói định cướp quân quyền của Dương Nguyên\nKhánh."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      },
+      {
+        "volume": 6,
+        "chapter_id": 519,
+        "chapter_title": "Tái Chiến Đại Lợi",
+        "paragraph_index": 0,
+        "quote": "Loại máy bắn đá cỡ lớn cao tới hai trượng thế này ít nhất cũng phải cần một trăm năm mươi người kéo mới được."
+      },
+      {
+        "volume": 6,
+        "chapter_id": 525,
+        "chapter_title": "Anh Em Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Ta sẽ băm Dương Nguyên Khánh thành ngàn mảnh!"
+      },
+      {
+        "volume": 9,
+        "chapter_id": 808,
+        "chapter_title": "Bắc Mang Tế Tổ",
+        "paragraph_index": 0,
+        "quote": "Vương Thế Sung không chỉ thiêu hủy tất cả vật phạm lệnh cấm, còn phong bế cửa cung, dọn về phủ Trịnh Vương, thậm chí mấy\ncung nữ mà y sủng ái nhất cũng không dẫn về."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 989,
+        "chapter_title": "Giang Nam Lo Lắng Âm Thầm",
+        "paragraph_index": 0,
+        "quote": "Lính gác tránh đường, Dương Nguyên Khánh hạ lệnh mọi người tăng tốc tiến nhanh tới hải cảng."
+      },
+      {
+        "volume": 11,
+        "chapter_id": 1089,
+        "chapter_title": "Đoạn Kết",
+        "paragraph_index": 0,
+        "quote": "Năm thử ba mươi Chiêu Võ Đế quốc Đại Tùy, cách Dương Nguyên Khánh đăng cơ đã qua ba mươi năm rồi, quốc thái dân an, thịnh\nthế phồn vinh."
+      }
+    ],
+    "chapters": [
+      89,
+      105,
+      430,
+      469,
+      519,
+      525,
+      808,
+      975,
+      989,
+      1089
+    ],
+    "volumes": [
+      1,
+      2,
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": "Lý Uyên",
+    "region_id": "Thái Nguyên",
+    "description": "Thế lực Đường trong tiểu thuyết."
+  },
+  {
+    "id": "oc-co",
+    "name": "Độc Cô",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 430,
+        "chapter_title": "Cha Con Ngả Bài",
+        "paragraph_index": 0,
+        "quote": "Bùi Mẫn Thu trong lòng rất căng thẳng, nàng ôm lấy cổ phu quân, -Phu quân, chàng phải đi rồi sao?"
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      }
+    ],
+    "chapters": [
+      89,
+      430,
+      469
+    ],
+    "volumes": [
+      1,
+      5
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": "Độc Cô Chấn",
+    "region_id": "Kinh Thành",
+    "description": "Thế lực Độc Cô trong tiểu thuyết."
+  },
+  {
+    "id": "ot-quyet",
+    "name": "Đột Quyết",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": 1,
+        "chapter_id": 87,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (4)",
+        "paragraph_index": 0,
+        "quote": "Tôn nhi bái kiến Hoàng tổ phụ!"
+      },
+      {
+        "volume": 1,
+        "chapter_id": 89,
+        "chapter_title": "Biến Cố Ở Cung Nhân Thọ (6)",
+        "paragraph_index": 0,
+        "quote": "Tiền Thái Tử Dương Dũng sắc lập từ năm Khai Hoàng thứ nhất đến năm Khai Hoàng thứ hai mươi thì bị phế."
+      },
+      {
+        "volume": 2,
+        "chapter_id": 105,
+        "chapter_title": "Kiêu Tướng Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Tô Liệt rất không thích tên Hầu Mạc Trần Nghệ này, trong thị trấn người này đã nói định cướp quân quyền của Dương Nguyên\nKhánh."
+      },
+      {
+        "volume": 5,
+        "chapter_id": 469,
+        "chapter_title": "Cơn Giận Của Dương Quảng",
+        "paragraph_index": 0,
+        "quote": "Lưu Vũ Chu lập tức quỳ một gối xuống, nói:\n-Nguyện dốc sức vì sứ quân!"
+      },
+      {
+        "volume": 6,
+        "chapter_id": 519,
+        "chapter_title": "Tái Chiến Đại Lợi",
+        "paragraph_index": 0,
+        "quote": "Loại máy bắn đá cỡ lớn cao tới hai trượng thế này ít nhất cũng phải cần một trăm năm mươi người kéo mới được."
+      },
+      {
+        "volume": 6,
+        "chapter_id": 525,
+        "chapter_title": "Anh Em Tranh Công",
+        "paragraph_index": 0,
+        "quote": "Ta sẽ băm Dương Nguyên Khánh thành ngàn mảnh!"
+      },
+      {
+        "volume": 10,
+        "chapter_id": 935,
+        "chapter_title": "Đại Chiến Tùy Đột",
+        "paragraph_index": 0,
+        "quote": "Trong đội hình trung quân của quân Tùy, ở bên cạnh soái kỳ có một toàn mộc tháp cao đến hai trượng, đây chính là đài chỉ huy của\nquân Tùy."
+      },
+      {
+        "volume": 10,
+        "chapter_id": 975,
+        "chapter_title": "Điều Kiện Đám Hỏi",
+        "paragraph_index": 0,
+        "quote": "Thái độ của nàng kiên quyết khác thường:\n- Phụ thân, không phải chỉ đơn giản làm tỳ thiếp cho Dương Nguyên Khánh đâu."
+      }
+    ],
+    "chapters": [
+      87,
+      89,
+      105,
+      469,
+      519,
+      525,
+      935,
+      975
+    ],
+    "volumes": [
+      1,
+      2,
+      5,
+      6,
+      10
+    ],
+    "confidence": "high",
+    "status": "confirmed",
+    "leader_id": "Đột Lợi Khả Hãn",
+    "region_id": "Thảo Nguyên",
+    "description": "Thế lực Đột Quyết trong tiểu thuyết."
+  },
+  {
+    "id": "au-kien-uc",
+    "name": "Đậu Kiến Đức",
+    "aliases": [],
+    "type": "faction",
+    "provenance": [
+      {
+        "volume": null,
+        "chapter_id": null,
+        "chapter_title": "",
+        "paragraph_index": 0,
+        "quote": "curated"
+      }
+    ],
+    "chapters": [],
+    "volumes": [],
+    "leader_id": "Đậu Kiến Đức",
+    "region_id": "Hà Bắc",
+    "description": "Thế lực Đậu Kiến Đức.",
+    "status": "inferred"
+  }
+]

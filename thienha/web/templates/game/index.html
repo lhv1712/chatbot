@@ -1,0 +1,65 @@
+{% load static %}
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thiên Hạ Kiêu Hùng</title>
+  <link rel="stylesheet" href="{% static 'game/style.css' %}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Thiên Hạ Kiêu Hùng</div>
+    <div class="controls">
+      <select id="char-select" class="select"></select>
+      <button id="new-char" class="btn">Tạo nhân vật</button>
+      <span id="conn" class="badge">Đang kết nối…</span>
+      <button id="ai-toggle" class="btn">AI: ?</button>
+      <button id="narrative" class="btn">Mô tả</button>
+    </div>
+  </header>
+
+  <div id="char-modal" class="modal hidden">
+    <div class="modal-box">
+      <h3>Tạo nhân vật</h3>
+      <label>Tên <input id="c-name" maxlength="20"></label>
+      <label>Origin <select id="c-origin"></select></label>
+      <div class="attrs">
+        <label>ATK <input id="c-atk" type="number" min="0" value="0"></label>
+        <label>DEF <input id="c-def" type="number" min="0" value="0"></label>
+        <label>SPD <input id="c-spd" type="number" min="0" value="0"></label>
+        <label>INT <input id="c-int" type="number" min="0" value="0"></label>
+        <label>LDR <input id="c-ldr" type="number" min="0" value="0"></label>
+      </div>
+      <p>Điểm còn lại: <span id="c-points">5</span></p>
+      <div class="modal-actions">
+        <button id="c-cancel" class="btn">Hủy</button>
+        <button id="c-submit" class="btn primary">Tạo</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="layout">
+    <section class="story panel">
+      <div id="story-log" class="log"></div>
+      <form id="input-form" class="input">
+        <input id="command" autocomplete="off" placeholder="Nhập lệnh (look, go north, talk …)">
+        <button class="btn primary">Gửi</button>
+      </form>
+    </section>
+
+    <aside class="side">
+      <section class="panel" id="status"></section>
+      <section class="panel" id="map"></section>
+      <section class="panel" id="inventory"></section>
+      <section class="panel" id="quests"></section>
+    </aside>
+  </main>
+
+  <script>
+    window.wsurl = "{{ websocket_url|default:'' }}";
+    window.csessid = "{{ browser_sessid|default:'' }}";
+  </script>
+  <script src="{% static 'game/app.js' %}"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "turn_order": "speed",
+  "formula": {
+    "damage": "max(1, atk - def/2) * skill.power",
+    "hit": "clamp(0.5, 0.95, 0.7 + (speed - target.speed)/100)",
+    "crit": "0.05 + speed/1000"
+  },
+  "skills": [
+    {
+      "id": "chiem-co-ban",
+      "name": "Chém cơ bản",
+      "type": "melee",
+      "power": 1.0,
+      "cost": 0
+    },
+    {
+      "id": "ban-cung",
+      "name": "Bắn cung",
+      "type": "ranged",
+      "power": 0.8,
+      "cost": 0
+    },
+    {
+      "id": "ho-chi",
+      "name": "Hô chi",
+      "type": "support",
+      "power": 0.0,
+      "cost": 10
+    }
+  ]
+}

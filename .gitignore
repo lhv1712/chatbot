@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Django/Evennia
+db.sqlite3
+db.sqlite3-journal
+*.log
+local_settings.py
+
+# Models / runtime (large)
+models/
+*.gguf
+*.bin
+
+# Saves
+saves/
+Saves/
+Config/
+*.sqlite3
+
+# Runtime / models
+runtime/
+models/
+
+# Env
+.env
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

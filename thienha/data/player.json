@@ -1,0 +1,35 @@
+{
+  "origins": [
+    {
+      "id": "con-quyen-quy",
+      "name": "Con nhà quyền quý",
+      "description": "Sinh trong gia tộc quyền thế, hiểu chốn quan trường.",
+      "bonus": {
+        "intelligence": 2,
+        "leadership": 2
+      }
+    },
+    {
+      "id": "dan-thuong",
+      "name": "Dân thường",
+      "description": "Lớn lên nơi dân dã, bền bỉ và gan dạ.",
+      "bonus": {
+        "hp": 20,
+        "speed": 1
+      }
+    },
+    {
+      "id": "lu-khach",
+      "name": "Lữ khách",
+      "description": "Đi nhiều, hiểu địa hình và giỏi ứng biến.",
+      "bonus": {
+        "speed": 2,
+        "atk": 1
+      }
+    }
+  ],
+  "attribute_points": 5,
+  "start_realm": "realm-1",
+  "start_items": [],
+  "start_location": "duong-phu"
+}

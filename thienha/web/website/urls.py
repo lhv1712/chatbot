@@ -1,0 +1,27 @@
+"""Website urls: add P07 game SPA + API."""
+
+from django.urls import path
+
+from evennia.web.website.urls import urlpatterns as evennia_website_urlpatterns
+
+from .views import (
+    game,
+    game_activate,
+    game_characters,
+    game_create,
+    game_state,
+    guest_login,
+    guest_play,
+)
+
+urlpatterns = [
+    path("auth/login/", guest_login, name="login"),
+    path("game/", game, name="game"),
+    path("game/play", guest_play, name="game-play"),
+    path("game/api/state", game_state, name="game-state"),
+    path("game/api/characters", game_characters, name="game-characters"),
+    path("game/api/create", game_create, name="game-create"),
+    path("game/api/activate", game_activate, name="game-activate"),
+]
+
+urlpatterns = urlpatterns + evennia_website_urlpatterns

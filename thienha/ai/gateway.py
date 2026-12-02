@@ -1,0 +1,134 @@
+"""P06 AI gateway: orchestrate RAG + memory + model + validation."""
+
+import time
+
+from evennia import settings
+from evennia.utils.create import create_object
+
+import game_data
+from typeclasses.quests import Quest
+from typeclasses.worldstate import get_world_state
+
+from . import fallback, memory, prompts, rag, validate
+from .client import AIClient
+
+_client = None
+
+
+def get_client():
+    global _client
+    if _client is None:
+        _client = AIClient(
+            getattr(settings, "AI_BASE_URL", "http://127.0.0.1:8080"),
+            getattr(settings, "AI_MODEL", "local"),
+            getattr(settings, "AI_TIMEOUT", 60),
+            getattr(settings, "AI_MAX_TOKENS", 512),
+            getattr(settings, "AI_TEMPERATURE", 0.3),
+        )
+    return _client
+
+
+def is_enabled():
+    return bool(getattr(settings, "AI_ENABLED", False)) and get_client().available()
+
+
+def _context(query, k=4):
+    return "\n".join(
+        f"- {d['text'][:300]}" for d in rag.search(query, k)
+    ) or "(không có context)"
+
+
+def ask(prompt):
+    if not is_enabled():
+        return "(AI tắt)"
+    try:
+        return get_client().complete("Bạn là trợ lý game.", prompt)
+    except Exception:
+        return "(AI lỗi)"
+
+
+def generate_dialogue(char, npc, text):
+    if not is_enabled():
+        return fallback.dialogue(npc, text)
+    context = _context(text)
+    mem = memory.context_block(npc) + "\n" + memory.context_block(char)
+    try:
+        raw = get_client().complete(
+            prompts.DIALOGUE_SYS, prompts.dialogue_prompt(char, npc, text, context, mem)
+        )
+        data = validate.extract_json(raw) or {}
+        reply = data.get("reply") or fallback.dialogue(npc, text)
+    except Exception:
+        reply = fallback.dialogue(npc, text)
+    memory.add_turn(npc, "player", text)
+    memory.add_turn(npc, "npc", reply)
+    memory.add_turn(char, "npc", npc.name)
+    memory.add_turn(char, "npc", reply)
+    return reply
+
+
+def generate_narrative(char):
+    if not is_enabled():
+        return fallback.narrative(char)
+    context = _context(char.location.key if char.location else "")
+    try:
+        raw = get_client().complete(
+            prompts.NARRATIVE_SYS, prompts.narrative_prompt(char, context)
+        )
+        data = validate.extract_json(raw) or {}
+        return data.get("description") or fallback.narrative(char)
+    except Exception:
+        return fallback.narrative(char)
+
+
+def propose_quest(char):
+    if not is_enabled():
+        return None
+    context = _context(char.location.key if char.location else "")
+    try:
+        raw = get_client().complete(
+            prompts.QUEST_SYS, prompts.quest_prompt(char, context), max_tokens=800
+        )
+        data = validate.extract_json(raw)
+    except Exception:
+        return None
+    ok, _ = validate.validate_quest(data)
+    if not ok or not data:
+        return None
+
+    quest_id = f"quest-ai-{int(time.time())}"
+    q = create_object(Quest, key=quest_id, nohome=True)
+    q.db.quest_type = data.get("type", "side")
+    q.db.level = int(data.get("level", 1))
+    stages = []
+    for i, stage in enumerate(data.get("stages", []), 1):
+        obj = stage.get("objective") or {}
+        target = validate.resolve_target(obj.get("kind"), obj.get("target"))
+        stages.append(
+            {
+                "order": i,
+                "description": stage.get("description", ""),
+                "objective": {
+                    "kind": obj.get("kind"),
+                    "target": target.id if target else obj.get("target"),
+                    "count": int(obj.get("count", 1)),
+                },
+            }
+        )
+    q.db.stages = stages
+    q.db.rewards = data.get("rewards", [])
+    q.db.source = "ai"
+
+    state = get_world_state()
+    if state:
+        events = list(state.db.world_events or [])
+        events.append(
+            {
+                "day": state.db.day,
+                "type": "quest_propose",
+                "message": f"AI đề xuất quest {quest_id}",
+                "quest_id": quest_id,
+            }
+        )
+        state.db.world_events = events
+    return quest_id
