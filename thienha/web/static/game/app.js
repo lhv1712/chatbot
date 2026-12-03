@@ -10,6 +10,11 @@
     return Math.random().toString(36).substring(2) + Math.random().toString(36).substring(2);
   }
 
+  function csrfToken() {
+    const m = document.cookie.match(/(?:^|;\s*)csrftoken=([^;]+)/);
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+
   function append(text) {
     const div = document.createElement('div');
     div.className = 'line';
@@ -124,7 +129,7 @@
         leadership: parseInt(document.getElementById('c-ldr').value)||0
       }
     };
-    const r = await fetch('/game/api/create', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body) });
+    const r = await fetch('/game/api/create', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify(body) });
     const data = await r.json();
     if (!r.ok) { append('Lỗi: ' + (data.error||'không tạo được')); return; }
     document.getElementById('char-modal').classList.add('hidden');
@@ -137,7 +142,7 @@
   document.getElementById('c-submit').addEventListener('click', submitChar);
   ['atk','def','spd','int','ldr'].forEach(id => document.getElementById('c-'+id).addEventListener('input', updatePoints));
   document.getElementById('char-select').addEventListener('change', async (e) => {
-    await fetch('/game/api/activate', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json'}, body: JSON.stringify({char_id: parseInt(e.target.value)}) });
+    await fetch('/game/api/activate', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({char_id: parseInt(e.target.value)}) });
     refresh();
   });
 
