@@ -1,59 +1,59 @@
-{% load static %}
+﻿{% load static %}
 <!doctype html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thiên Hạ Kiêu Hùng</title>
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=3">
+  <title>ThiÃªn Háº¡ KiÃªu HÃ¹ng</title>
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=4">
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <span class="seal" aria-hidden="true">天</span>
-      <span class="brand-text">Thiên Hạ Kiêu Hùng</span>
+      <span class="seal" aria-hidden="true">å¤©</span>
+      <span class="brand-text">ThiÃªn Háº¡ KiÃªu HÃ¹ng</span>
     </div>
-    <div class="controls" role="toolbar" aria-label="Điều khiển">
-      <select id="char-select" class="select" aria-label="Chọn nhân vật"></select>
-      <button id="new-char" class="btn">Tạo nhân vật</button>
+    <div class="controls" role="toolbar" aria-label="Äiá»u khiá»ƒn">
+      <select id="char-select" class="select" aria-label="Chá»n nhÃ¢n váº­t"></select>
+      <button id="new-char" class="btn">Táº¡o nhÃ¢n váº­t</button>
       <span class="divider" aria-hidden="true"></span>
-      <span id="conn" class="badge">Đang kết nối…</span>
+      <span id="conn" class="badge">Äang káº¿t ná»‘iâ€¦</span>
       <button id="ai-toggle" class="btn">AI: ?</button>
-      <button id="narrative" class="btn">Mô tả</button>
+      <button id="narrative" class="btn">MÃ´ táº£</button>
     </div>
   </header>
 
   <div id="char-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="char-modal-title">
     <div class="modal-box">
       <div class="modal-head">
-        <span class="seal small" aria-hidden="true">創</span>
-        <h3 id="char-modal-title">Tạo nhân vật</h3>
+        <span class="seal small" aria-hidden="true">å‰µ</span>
+        <h3 id="char-modal-title">Táº¡o nhÃ¢n váº­t</h3>
       </div>
-      <label class="field">Tên <input id="c-name" maxlength="20" placeholder="2–20 ký tự"></label>
-      <label class="field">Xuất thân <select id="c-origin"></select></label>
+      <label class="field">TÃªn <input id="c-name" maxlength="20" placeholder="2â€“20 kÃ½ tá»±"></label>
+      <label class="field">Xuáº¥t thÃ¢n <select id="c-origin"></select></label>
       <div class="attrs">
-        <div class="attr"><span>ATK</span><div class="stepper"><button type="button" data-step="-1" data-target="c-atk" aria-label="Giảm ATK">−</button><input id="c-atk" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-atk" aria-label="Tăng ATK">+</button></div></div>
-        <div class="attr"><span>DEF</span><div class="stepper"><button type="button" data-step="-1" data-target="c-def" aria-label="Giảm DEF">−</button><input id="c-def" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-def" aria-label="Tăng DEF">+</button></div></div>
-        <div class="attr"><span>SPD</span><div class="stepper"><button type="button" data-step="-1" data-target="c-spd" aria-label="Giảm SPD">−</button><input id="c-spd" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-spd" aria-label="Tăng SPD">+</button></div></div>
-        <div class="attr"><span>INT</span><div class="stepper"><button type="button" data-step="-1" data-target="c-int" aria-label="Giảm INT">−</button><input id="c-int" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-int" aria-label="Tăng INT">+</button></div></div>
-        <div class="attr"><span>LDR</span><div class="stepper"><button type="button" data-step="-1" data-target="c-ldr" aria-label="Giảm LDR">−</button><input id="c-ldr" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-ldr" aria-label="Tăng LDR">+</button></div></div>
+        <div class="attr"><span>ATK</span><div class="stepper"><button type="button" data-step="-1" data-target="c-atk" aria-label="Giáº£m ATK">âˆ’</button><input id="c-atk" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-atk" aria-label="TÄƒng ATK">+</button></div></div>
+        <div class="attr"><span>DEF</span><div class="stepper"><button type="button" data-step="-1" data-target="c-def" aria-label="Giáº£m DEF">âˆ’</button><input id="c-def" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-def" aria-label="TÄƒng DEF">+</button></div></div>
+        <div class="attr"><span>SPD</span><div class="stepper"><button type="button" data-step="-1" data-target="c-spd" aria-label="Giáº£m SPD">âˆ’</button><input id="c-spd" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-spd" aria-label="TÄƒng SPD">+</button></div></div>
+        <div class="attr"><span>INT</span><div class="stepper"><button type="button" data-step="-1" data-target="c-int" aria-label="Giáº£m INT">âˆ’</button><input id="c-int" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-int" aria-label="TÄƒng INT">+</button></div></div>
+        <div class="attr"><span>LDR</span><div class="stepper"><button type="button" data-step="-1" data-target="c-ldr" aria-label="Giáº£m LDR">âˆ’</button><input id="c-ldr" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-ldr" aria-label="TÄƒng LDR">+</button></div></div>
       </div>
-      <p class="points">Điểm còn lại: <span id="c-points">5</span></p>
+      <p class="points">Äiá»ƒm cÃ²n láº¡i: <span id="c-points">5</span></p>
       <p id="c-error" class="modal-error hidden" role="alert"></p>
       <div class="modal-actions">
-        <button id="c-cancel" class="btn" type="button">Hủy</button>
-        <button id="c-submit" class="btn primary" type="button">Tạo</button>
+        <button id="c-cancel" class="btn" type="button">Há»§y</button>
+        <button id="c-submit" class="btn primary" type="button">Táº¡o</button>
       </div>
     </div>
   </div>
 
   <main class="layout">
     <section class="story panel">
-      <div class="panel-title">Ký sự</div>
+      <div class="panel-title">KÃ½ sá»±</div>
       <div id="story-log" class="log" aria-live="polite"></div>
       <form id="input-form" class="input">
-        <input id="command" autocomplete="off" placeholder="Nhập lệnh (look, go north, talk …)">
-        <button class="btn primary">Gửi</button>
+        <input id="command" autocomplete="off" placeholder="Nháº­p lá»‡nh (look, go north, talk â€¦)">
+        <button class="btn primary">Gá»­i</button>
       </form>
     </section>
 
@@ -69,6 +69,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=3"></script>
+  <script src="{% static 'game/app.js' %}?v=4"></script>
 </body>
 </html>

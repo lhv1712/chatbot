@@ -165,6 +165,9 @@
       document.getElementById('char-modal').classList.add('hidden');
       await loadChars();
       refresh();
+      // Reconnect so the WS session puppets the new active character.
+      if (ws) { try { ws.close(); } catch (e) {} }
+      connect();
     } catch (e) {
       showErr('Lỗi kết nối: ' + e);
     }
@@ -187,6 +190,8 @@
   document.getElementById('char-select').addEventListener('change', async (e) => {
     await fetch('/game/api/activate', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({char_id: parseInt(e.target.value)}) });
     refresh();
+    if (ws) { try { ws.close(); } catch (err) {} }
+    connect();
   });
 
   connect();
