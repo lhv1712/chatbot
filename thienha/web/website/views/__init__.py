@@ -101,6 +101,9 @@ def game_state(request):
     world_map = {loc["id"]: loc.get("name") for loc in game_data.world().get("locations", [])}
     item_map = {it["id"]: it.get("name") for it in game_data.items()}
     quest_map = {q["id"]: q.get("title") for q in game_data.quests()}
+    from ai.client import AIClient
+
+    local_ready = AIClient(getattr(settings, "AI_BASE_URL", "http://127.0.0.1:8080")).available()
 
     exits = []
     if char.location:
@@ -145,6 +148,7 @@ def game_state(request):
             "inventory": [item_map.get(i, i) for i in char.inventory],
             "quests": quests,
             "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
+            "ai_local_ready": bool(local_ready),
         }
     )
 

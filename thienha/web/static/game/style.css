@@ -108,6 +108,8 @@ body {
   font-weight: 600;
 }
 .btn.primary:hover { filter: brightness(1.05); }
+.btn.ready { border-color: var(--ok); color: #bfe6c0; }
+.btn.bad { border-color: var(--bad); color: #e6b0b0; }
 
 .select, .input input, .field input, .field select, .stepper input {
   background: var(--ink-900);

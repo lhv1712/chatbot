@@ -129,7 +129,9 @@
             return `<div class="quest-row"><span>${q.title || q.id}</span><span class="pill ${cls}">${q.status || ''} · ${q.stage}</span></div>`;
           }).join('')
         : '<p class="realm">(không)</p>');
-    aiBtn.textContent = 'AI: ' + (s.ai_enabled ? 'bật' : 'tắt');
+    aiBtn.textContent = 'AI local: ' + (s.ai_local_ready ? 'sẵn sàng' : 'không sẵn sàng');
+    aiBtn.classList.toggle('ready', !!s.ai_local_ready);
+    aiBtn.classList.toggle('bad', !s.ai_local_ready);
   }
 
   document.getElementById('input-form').addEventListener('submit', (e) => {
@@ -137,7 +139,7 @@
     send(cmdEl.value);
     cmdEl.value = '';
   });
-  aiBtn.addEventListener('click', () => send('ai ' + (aiBtn.textContent.includes('bật') ? 'off' : 'on')));
+  aiBtn.addEventListener('click', () => send('ai status'));
   document.getElementById('narrative').addEventListener('click', () => send('narrative'));
 
   let attrPoints = 5;
