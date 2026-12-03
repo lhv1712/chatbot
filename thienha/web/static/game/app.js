@@ -67,16 +67,36 @@
   }
 
   function render(s) {
+    const pct = s.char.exp_to_next ? Math.min(100, (s.char.exp / s.char.exp_to_next) * 100) : 0;
     document.getElementById('status').innerHTML =
-      `<h3>${s.char.name}</h3><p>${s.char.realm}<br>Exp ${s.char.exp}/${s.char.exp_to_next} · Vàng ${s.char.gold}</p>` +
-      `<p>HP ${s.char.stats.hp} · ATK ${s.char.stats.atk} · DEF ${s.char.stats.def} · SPD ${s.char.stats.speed}</p>`;
+      `<div class="card-head"><span class="char-name">${s.char.name}</span><span class="realm">${s.char.realm}</span></div>` +
+      `<div class="expbar"><i style="width:${pct}%"></i></div>` +
+      `<div class="stat-grid">` +
+        `<div class="stat"><span>HP</span><b>${s.char.stats.hp}</b></div>` +
+        `<div class="stat"><span>ATK</span><b>${s.char.stats.atk}</b></div>` +
+        `<div class="stat"><span>DEF</span><b>${s.char.stats.def}</b></div>` +
+        `<div class="stat"><span>SPD</span><b>${s.char.stats.speed}</b></div>` +
+        `<div class="stat"><span>INT</span><b>${s.char.stats.intelligence}</b></div>` +
+        `<div class="stat"><span>LDR</span><b>${s.char.stats.leadership}</b></div>` +
+      `</div>` +
+      `<div class="stat" style="margin-top:6px"><span>Exp</span><b>${s.char.exp}/${s.char.exp_to_next}</b></div>` +
+      `<div class="stat"><span>Vàng</span><b class="gold-line">${s.char.gold}</b></div>`;
     document.getElementById('map').innerHTML =
       `<h3>${s.room.key || '?'}</h3><p>${s.room.description || ''}</p>` +
-      `<p>Lối ra: ${s.exits.map(e => e.direction + '->' + e.to).join(', ') || '(không)'}</p>`;
+      `<div class="chips">` + (s.exits.length
+        ? s.exits.map(e => `<span class="chip">${e.direction} → ${e.to || '?'}</span>`).join('')
+        : '<span class="chip">(không)</span>') + `</div>`;
     document.getElementById('inventory').innerHTML =
-      `<h3>Túi đồ</h3><p>${s.inventory.join(', ') || '(trống)'}</p>`;
+      `<h3>Túi đồ</h3><div class="chips">` + (s.inventory.length
+        ? s.inventory.map(i => `<span class="chip">${i}</span>`).join('')
+        : '<span class="chip">(trống)</span>') + `</div>`;
     document.getElementById('quests').innerHTML =
-      `<h3>Quest</h3>` + (s.quests.length ? s.quests.map(q => `<p>${q.id}: ${q.status} (stage ${q.stage})</p>`).join('') : '<p>(không)</p>');
+      `<h3>Quest</h3>` + (s.quests.length
+        ? s.quests.map(q => {
+            const cls = q.status === 'done' ? 'ok' : (q.status === 'failed' ? 'bad' : 'gold');
+            return `<div class="quest-row"><span>${q.id}</span><span class="pill ${cls}">${q.status || ''} · ${q.stage}</span></div>`;
+          }).join('')
+        : '<p class="realm">(không)</p>');
     aiBtn.textContent = 'AI: ' + (s.ai_enabled ? 'bật' : 'tắt');
   }
 
@@ -141,6 +161,16 @@
   document.getElementById('c-cancel').addEventListener('click', () => document.getElementById('char-modal').classList.add('hidden'));
   document.getElementById('c-submit').addEventListener('click', submitChar);
   ['atk','def','spd','int','ldr'].forEach(id => document.getElementById('c-'+id).addEventListener('input', updatePoints));
+  document.querySelectorAll('.stepper button[data-step]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const input = document.getElementById(btn.dataset.target);
+      const step = parseInt(btn.dataset.step, 10) || 0;
+      let v = (parseInt(input.value, 10) || 0) + step;
+      if (v < 0) v = 0;
+      input.value = v;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+  });
   document.getElementById('char-select').addEventListener('change', async (e) => {
     await fetch('/game/api/activate', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({char_id: parseInt(e.target.value)}) });
     refresh();

@@ -9,29 +9,36 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">Thiên Hạ Kiêu Hùng</div>
-    <div class="controls">
-      <select id="char-select" class="select"></select>
+    <div class="brand">
+      <span class="seal" aria-hidden="true">天</span>
+      <span class="brand-text">Thiên Hạ Kiêu Hùng</span>
+    </div>
+    <div class="controls" role="toolbar" aria-label="Điều khiển">
+      <select id="char-select" class="select" aria-label="Chọn nhân vật"></select>
       <button id="new-char" class="btn">Tạo nhân vật</button>
+      <span class="divider" aria-hidden="true"></span>
       <span id="conn" class="badge">Đang kết nối…</span>
       <button id="ai-toggle" class="btn">AI: ?</button>
       <button id="narrative" class="btn">Mô tả</button>
     </div>
   </header>
 
-  <div id="char-modal" class="modal hidden">
+  <div id="char-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="char-modal-title">
     <div class="modal-box">
-      <h3>Tạo nhân vật</h3>
-      <label>Tên <input id="c-name" maxlength="20"></label>
-      <label>Origin <select id="c-origin"></select></label>
-      <div class="attrs">
-        <label>ATK <input id="c-atk" type="number" min="0" value="0"></label>
-        <label>DEF <input id="c-def" type="number" min="0" value="0"></label>
-        <label>SPD <input id="c-spd" type="number" min="0" value="0"></label>
-        <label>INT <input id="c-int" type="number" min="0" value="0"></label>
-        <label>LDR <input id="c-ldr" type="number" min="0" value="0"></label>
+      <div class="modal-head">
+        <span class="seal small" aria-hidden="true">創</span>
+        <h3 id="char-modal-title">Tạo nhân vật</h3>
       </div>
-      <p>Điểm còn lại: <span id="c-points">5</span></p>
+      <label class="field">Tên <input id="c-name" maxlength="20" placeholder="2–20 ký tự"></label>
+      <label class="field">Xuất thân <select id="c-origin"></select></label>
+      <div class="attrs">
+        <div class="attr"><span>ATK</span><div class="stepper"><button type="button" data-step="-1" data-target="c-atk" aria-label="Giảm ATK">−</button><input id="c-atk" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-atk" aria-label="Tăng ATK">+</button></div></div>
+        <div class="attr"><span>DEF</span><div class="stepper"><button type="button" data-step="-1" data-target="c-def" aria-label="Giảm DEF">−</button><input id="c-def" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-def" aria-label="Tăng DEF">+</button></div></div>
+        <div class="attr"><span>SPD</span><div class="stepper"><button type="button" data-step="-1" data-target="c-spd" aria-label="Giảm SPD">−</button><input id="c-spd" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-spd" aria-label="Tăng SPD">+</button></div></div>
+        <div class="attr"><span>INT</span><div class="stepper"><button type="button" data-step="-1" data-target="c-int" aria-label="Giảm INT">−</button><input id="c-int" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-int" aria-label="Tăng INT">+</button></div></div>
+        <div class="attr"><span>LDR</span><div class="stepper"><button type="button" data-step="-1" data-target="c-ldr" aria-label="Giảm LDR">−</button><input id="c-ldr" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-ldr" aria-label="Tăng LDR">+</button></div></div>
+      </div>
+      <p class="points">Điểm còn lại: <span id="c-points">5</span></p>
       <div class="modal-actions">
         <button id="c-cancel" class="btn">Hủy</button>
         <button id="c-submit" class="btn primary">Tạo</button>
@@ -41,7 +48,8 @@
 
   <main class="layout">
     <section class="story panel">
-      <div id="story-log" class="log"></div>
+      <div class="panel-title">Ký sự</div>
+      <div id="story-log" class="log" aria-live="polite"></div>
       <form id="input-form" class="input">
         <input id="command" autocomplete="off" placeholder="Nhập lệnh (look, go north, talk …)">
         <button class="btn primary">Gửi</button>
