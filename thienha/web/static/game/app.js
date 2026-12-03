@@ -15,10 +15,42 @@
     return m ? decodeURIComponent(m[1]) : '';
   }
 
-  function append(text) {
+  function convertNode(node) {
+    if (node.nodeType === Node.TEXT_NODE) {
+      return document.createTextNode(node.nodeValue);
+    }
+    if (node.nodeType === Node.ELEMENT_NODE) {
+      const tag = node.tagName.toLowerCase();
+      if (tag === 'br') return document.createElement('br');
+      if (tag === 'span') {
+        const m = (node.className || '').match(/color-(\d+)/);
+        if (m) {
+          const s = document.createElement('span');
+          s.className = 'c-' + parseInt(m[1], 10);
+          s.textContent = node.textContent;
+          return s;
+        }
+        return document.createTextNode(node.textContent);
+      }
+      const frag = document.createDocumentFragment();
+      node.childNodes.forEach(ch => frag.appendChild(convertNode(ch)));
+      return frag;
+    }
+    return document.createTextNode('');
+  }
+
+  function renderNodes(raw) {
+    const tpl = document.createElement('template');
+    tpl.innerHTML = String(raw == null ? '' : raw);
+    const frag = document.createDocumentFragment();
+    tpl.content.childNodes.forEach(node => frag.appendChild(convertNode(node)));
+    return frag;
+  }
+
+  function append(raw) {
     const div = document.createElement('div');
     div.className = 'line';
-    div.textContent = text;
+    div.appendChild(renderNodes(raw));
     logEl.appendChild(div);
     logEl.scrollTop = logEl.scrollHeight;
   }
@@ -173,7 +205,45 @@
     }
   }
 
+  async function exportChar() {
+    try {
+      const r = await fetch('/game/api/export', { credentials: 'include' });
+      if (!r.ok) { append('Lỗi: không xuất được nhân vật'); return; }
+      const blob = await r.blob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'thienha-character.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      append('Đã xuất nhân vật.');
+    } catch (e) { append('Lỗi: ' + e); }
+  }
+
+  async function importChar(e) {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const r = await fetch('/game/api/import', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: text });
+      let data = {};
+      try { data = await r.json(); } catch (err) { data = {}; }
+      if (!r.ok) { append('Lỗi: ' + (data.error || ('Lỗi ' + r.status))); return; }
+      append('Đã nhập nhân vật: ' + (data.name || ''));
+      await loadChars();
+      refresh();
+      if (ws) { try { ws.close(); } catch (err) {} }
+      connect();
+    } catch (err) { append('Lỗi: ' + err); }
+  }
+
   document.getElementById('new-char').addEventListener('click', openCharModal);
+  document.getElementById('export-char').addEventListener('click', exportChar);
+  document.getElementById('import-char').addEventListener('click', () => document.getElementById('import-file').click());
+  document.getElementById('import-file').addEventListener('change', importChar);
   document.getElementById('c-cancel').addEventListener('click', () => document.getElementById('char-modal').classList.add('hidden'));
   document.getElementById('c-submit').addEventListener('click', submitChar);
   ['atk','def','spd','int','ldr'].forEach(id => document.getElementById('c-'+id).addEventListener('input', updatePoints));

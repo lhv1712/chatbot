@@ -9,6 +9,8 @@ from .views import (
     game_activate,
     game_characters,
     game_create,
+    game_export,
+    game_import,
     game_state,
     guest_login,
     guest_play,
@@ -22,6 +24,8 @@ urlpatterns = [
     path("game/api/characters", game_characters, name="game-characters"),
     path("game/api/create", game_create, name="game-create"),
     path("game/api/activate", game_activate, name="game-activate"),
+    path("game/api/export", game_export, name="game-export"),
+    path("game/api/import", game_import, name="game-import"),
 ]
 
 urlpatterns = urlpatterns + evennia_website_urlpatterns

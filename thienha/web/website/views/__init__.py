@@ -268,3 +268,152 @@ def game_activate(request):
     account.db._last_puppet = char
     account.save()
     return JsonResponse({"ok": True, "active_id": char.id})
+
+
+# ----------------------------------------------------------------------
+# P10 import / export
+# ----------------------------------------------------------------------
+
+_EXPORT_FORMAT = "thienha-character"
+_EXPORT_VERSION = 1
+_STAT_KEYS = ["hp", "max_hp", "atk", "def", "speed", "intelligence", "leadership"]
+
+
+def _clamp_int(value, low=0, high=99999):
+    try:
+        v = int(value)
+    except (TypeError, ValueError):
+        return low
+    return max(low, min(high, v))
+
+
+def _char_to_dict(char):
+    return {
+        "name": char.name,
+        "realm": char.realm,
+        "exp": char.exp,
+        "gold": char.gold,
+        "stats": dict(char.stats),
+        "inventory": list(char.inventory),
+        "equipment": dict(char.equipment),
+        "traits": list(char.db.traits or []),
+        "quests": dict(char.db.quests or {}),
+        "flags": dict(char.db.flags or {}),
+        "location": char.location.key if char.location else None,
+    }
+
+
+@login_required
+def game_export(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    from datetime import datetime, timezone
+
+    return JsonResponse(
+        {
+            "format": _EXPORT_FORMAT,
+            "version": _EXPORT_VERSION,
+            "exported_at": datetime.now(timezone.utc).isoformat(),
+            "character": _char_to_dict(char),
+        }
+    )
+
+
+@login_required
+def game_import(request):
+    account = request.user
+    if len(request.body or b"") > 1_000_000:
+        return JsonResponse({"error": "File quá lớn (tối đa 1 MB)."}, status=413)
+    try:
+        payload = json.loads(request.body or "{}")
+    except Exception:
+        return JsonResponse({"error": "JSON không hợp lệ."}, status=400)
+    if not isinstance(payload, dict) or payload.get("format") != _EXPORT_FORMAT:
+        return JsonResponse({"error": "Định dạng không hợp lệ."}, status=400)
+    if int(payload.get("version", 0)) != _EXPORT_VERSION:
+        return JsonResponse({"error": "Phiên bản không hỗ trợ."}, status=400)
+    data = payload.get("character")
+    if not isinstance(data, dict):
+        return JsonResponse({"error": "Thiếu dữ liệu nhân vật."}, status=400)
+
+    name = str(data.get("name") or "").strip()
+    if not (2 <= len(name) <= 20):
+        return JsonResponse({"error": "Tên phải 2–20 ký tự."}, status=400)
+    base = name
+    if Character.objects.filter(db_account=account, db_key__iexact=name).exists():
+        name = f"{base} (import)"
+        n = 2
+        while Character.objects.filter(db_account=account, db_key__iexact=name).exists():
+            name = f"{base} ({n})"
+            n += 1
+
+    realm_ids = {r["id"] for r in game_data.realms()}
+    realm = data.get("realm")
+    if realm not in realm_ids:
+        realm = game_data.player().get("start_realm", "realm-1")
+
+    raw_stats = data.get("stats") if isinstance(data.get("stats"), dict) else {}
+    stats = {k: _clamp_int(raw_stats.get(k, 0)) for k in _STAT_KEYS}
+    if not stats.get("max_hp"):
+        stats["max_hp"] = stats.get("hp", 100)
+
+    inventory = []
+    for item_id in data.get("inventory") or []:
+        if isinstance(item_id, str) and Item.objects.filter(db_key=item_id).exists():
+            inventory.append(item_id)
+
+    raw_eq = data.get("equipment") if isinstance(data.get("equipment"), dict) else {}
+    equipment = {"weapon": None, "armor": None}
+    for slot in ("weapon", "armor"):
+        item_id = raw_eq.get(slot)
+        if isinstance(item_id, str) and Item.objects.filter(db_key=item_id).exists():
+            equipment[slot] = item_id
+
+    traits = [t for t in (data.get("traits") or []) if isinstance(t, str)]
+    quests = data.get("quests") if isinstance(data.get("quests"), dict) else {}
+    flags = data.get("flags") if isinstance(data.get("flags"), dict) else {}
+
+    start = Room.objects.filter(db_key="duong-phu").first()
+    loc = Room.objects.filter(db_key=data.get("location")).first() if data.get("location") else None
+    start = loc or start
+
+    char = Character.objects.create(
+        db_key=name,
+        db_typeclass_path="typeclasses.characters.Character",
+        db_location=start,
+        db_home=start,
+    )
+    char.account = account
+    _ensure_puppet_lock(char, account)
+    char.db.stats = stats
+    char.db.realm = realm
+    char.db.exp = _clamp_int(data.get("exp", 0))
+    char.db.gold = _clamp_int(data.get("gold", 0))
+    char.db.inventory = inventory
+    char.db.equipment = equipment
+    char.db.traits = traits
+    char.db.quests = quests
+    char.db.flags = flags
+    char.db.combat = None
+    char.save()
+
+    account.db.active_char_id = char.id
+    account.db._last_puppet = char
+    account.save()
+
+    state = get_world_state()
+    if state:
+        events = list(state.db.world_events or [])
+        events.append(
+            {
+                "day": state.db.day,
+                "type": "char_import",
+                "message": f"nhập nhân vật {name}",
+                "quest_id": None,
+            }
+        )
+        state.db.world_events = events
+
+    return JsonResponse({"ok": True, "char_id": char.id, "name": name})
