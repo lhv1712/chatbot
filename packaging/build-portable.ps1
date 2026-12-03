@@ -59,6 +59,14 @@ if (-not (Test-Path $getPip)) {
 # 4. Install runtime deps (no PyInstaller: Evennia needs a real interpreter)
 & "$dest\python\python.exe" -m pip install --no-warn-script-location evennia==6.1.0 PySide6==6.12.1 httpx==0.29.0
 
+# 4b. Relocatability: Evennia spawns Scripts\twistd.exe, whose embedded shebang is
+#     the build machine's absolute python path. Patch the launcher to run twistd as
+#     a module via the current interpreter so the package runs from any folder/PC.
+$lp = "$dest\python\Lib\site-packages\evennia\server\evennia_launcher.py"
+if (Test-Path $lp) {
+    (Get-Content $lp) -replace 'TWISTED_BINARY,', 'sys.executable, "-c", "from twisted.scripts.twistd import run; run()",' | Set-Content $lp -Encoding UTF8
+}
+
 # 5. Copy game + launcher + data
 Copy-Item "thienha" "$dest\thienha" -Recurse -Force
 Copy-Item "launcher" "$dest\launcher" -Recurse -Force
