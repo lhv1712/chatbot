@@ -134,10 +134,18 @@
 
   function openCharModal() {
     document.getElementById('char-modal').classList.remove('hidden');
+    const err = document.getElementById('c-error');
+    if (err) err.classList.add('hidden');
     updatePoints();
   }
 
   async function submitChar() {
+    const errEl = document.getElementById('c-error');
+    const showErr = (msg) => {
+      if (errEl) { errEl.textContent = msg; errEl.classList.remove('hidden'); }
+      append('Lỗi: ' + msg);
+    };
+    if (errEl) errEl.classList.add('hidden');
     const body = {
       name: document.getElementById('c-name').value,
       origin: document.getElementById('c-origin').value,
@@ -149,12 +157,17 @@
         leadership: parseInt(document.getElementById('c-ldr').value)||0
       }
     };
-    const r = await fetch('/game/api/create', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify(body) });
-    const data = await r.json();
-    if (!r.ok) { append('Lỗi: ' + (data.error||'không tạo được')); return; }
-    document.getElementById('char-modal').classList.add('hidden');
-    await loadChars();
-    refresh();
+    try {
+      const r = await fetch('/game/api/create', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify(body) });
+      let data = {};
+      try { data = await r.json(); } catch (e) { data = {}; }
+      if (!r.ok) { showErr(data.error || ('Lỗi ' + r.status)); return; }
+      document.getElementById('char-modal').classList.add('hidden');
+      await loadChars();
+      refresh();
+    } catch (e) {
+      showErr('Lỗi kết nối: ' + e);
+    }
   }
 
   document.getElementById('new-char').addEventListener('click', openCharModal);

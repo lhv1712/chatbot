@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thiên Hạ Kiêu Hùng</title>
-  <link rel="stylesheet" href="{% static 'game/style.css' %}">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=3">
 </head>
 <body>
   <header class="topbar">
@@ -39,9 +39,10 @@
         <div class="attr"><span>LDR</span><div class="stepper"><button type="button" data-step="-1" data-target="c-ldr" aria-label="Giảm LDR">−</button><input id="c-ldr" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-ldr" aria-label="Tăng LDR">+</button></div></div>
       </div>
       <p class="points">Điểm còn lại: <span id="c-points">5</span></p>
+      <p id="c-error" class="modal-error hidden" role="alert"></p>
       <div class="modal-actions">
-        <button id="c-cancel" class="btn">Hủy</button>
-        <button id="c-submit" class="btn primary">Tạo</button>
+        <button id="c-cancel" class="btn" type="button">Hủy</button>
+        <button id="c-submit" class="btn primary" type="button">Tạo</button>
       </div>
     </div>
   </div>
@@ -68,6 +69,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}"></script>
+  <script src="{% static 'game/app.js' %}?v=3"></script>
 </body>
 </html>
