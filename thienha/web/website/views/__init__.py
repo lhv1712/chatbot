@@ -22,12 +22,44 @@ from typeclasses.worldstate import get_world_state
 GUEST_BACKEND = "evennia.web.utils.backends.CaseInsensitiveModelBackend"
 
 
+def _ensure_puppet_lock(char, account):
+    """Grant the account permission to puppet its character."""
+    try:
+        cur = char.locks.get("puppet") or ""
+    except Exception:
+        cur = ""
+    if f"pid({account.id})" not in cur:
+        char.locks.add(f"puppet:pid({account.id})")
+
+
+def _link_webclient(request, account):
+    """Link the Django session to the Evennia webclient (auto-login on WS).
+
+    The webclient WS reads webclient_authenticated_uid from the Django session.
+    The shared-login middleware runs before the view, so when we log the guest
+    in inside the view we must set these keys ourselves (mirror the middleware).
+    """
+    s = request.session
+    if not s.session_key:
+        s.save()
+    s["webclient_authenticated_uid"] = account.id
+    s["webclient_authenticated_nonce"] = (s.get("webclient_authenticated_nonce", 0) + 1) % 33
+    # Ensure the WS session auto-puppets the active character on login.
+    char = _active_char(account)
+    if char:
+        account.db._last_puppet = char
+        _ensure_puppet_lock(char, account)
+
+
 def _auto_guest(request):
     if not request.user.is_authenticated:
         guest = AccountDB.objects.filter(username="guest").first()
         if guest:
             login(request, guest, backend=GUEST_BACKEND)
+            _link_webclient(request, guest)
             return True
+    else:
+        _link_webclient(request, request.user)
     return request.user.is_authenticated
 
 
@@ -45,6 +77,7 @@ def guest_login(request):
     guest = AccountDB.objects.filter(username="guest").first()
     if guest:
         login(request, guest, backend=GUEST_BACKEND)
+        _link_webclient(request, guest)
         return redirect(request.GET.get("next") or "game")
     return LoginView.as_view()(request)
 
@@ -183,6 +216,7 @@ def game_create(request):
         db_home=start,
     )
     char.account = account
+    _ensure_puppet_lock(char, account)
     char.db.stats = stats
     char.db.realm = game_data.player().get("start_realm", "realm-1")
     char.db.exp = 0
@@ -200,6 +234,7 @@ def game_create(request):
     char.save()
 
     account.db.active_char_id = char.id
+    account.db._last_puppet = char
     account.save()
 
     state = get_world_state()
@@ -230,5 +265,6 @@ def game_activate(request):
     if not char:
         return JsonResponse({"error": "Không có nhân vật."}, status=404)
     account.db.active_char_id = char.id
+    account.db._last_puppet = char
     account.save()
     return JsonResponse({"ok": True, "active_id": char.id})
