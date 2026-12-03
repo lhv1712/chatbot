@@ -104,7 +104,7 @@ def game_state(request):
                 "region_id": (char.location.db.region_id if char.location else None),
             },
             "exits": exits,
-            "inventory": char.inventory,
+            "inventory": list(char.inventory),
             "quests": quests,
             "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
         }
