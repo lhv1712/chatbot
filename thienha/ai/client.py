@@ -55,3 +55,36 @@ class AIClient:
         with urllib.request.urlopen(req, timeout=self.timeout) as resp:
             obj = json.loads(resp.read().decode("utf-8"))
         return [item["embedding"] for item in obj.get("data", [])]
+
+
+class APIClient:
+    """LLM client backed by a hosted provider (Gemini / Groq / custom)."""
+
+    def __init__(self, provider, api_key, model, base_url="", timeout=60, max_tokens=512, temperature=0.3):
+        self.provider = provider
+        self.api_key = api_key
+        self.model = model
+        self.base_url = base_url
+        self.timeout = timeout
+        self.max_tokens = max_tokens
+        self.temperature = temperature
+
+    def available(self):
+        return bool(self.api_key and self.model)
+
+    def complete(self, system, user, max_tokens=None, temperature=None):
+        from . import providers
+
+        return providers.complete(
+            self.provider,
+            self.api_key,
+            self.model,
+            self.base_url,
+            system,
+            user,
+            self.max_tokens if max_tokens is None else max_tokens,
+            self.temperature if temperature is None else temperature,
+        )
+
+    def embeddings(self, texts):
+        raise RuntimeError("API embeddings không hỗ trợ")

@@ -5,6 +5,8 @@ from django.urls import path
 from evennia.web.website.urls import urlpatterns as evennia_website_urlpatterns
 
 from .views import (
+    ai_config,
+    ai_models,
     game,
     game_activate,
     game_characters,
@@ -26,6 +28,8 @@ urlpatterns = [
     path("game/api/activate", game_activate, name="game-activate"),
     path("game/api/export", game_export, name="game-export"),
     path("game/api/import", game_import, name="game-import"),
+    path("game/api/ai/config", ai_config, name="game-ai-config"),
+    path("game/api/ai/models", ai_models, name="game-ai-models"),
 ]
 
 urlpatterns = urlpatterns + evennia_website_urlpatterns

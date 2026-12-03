@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thiên Hạ Kiêu Hùng</title>
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=5">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=6">
 </head>
 <body>
   <header class="topbar">
@@ -22,6 +22,7 @@
       <span class="divider" aria-hidden="true"></span>
       <span id="conn" class="badge">Đang kết nối…</span>
       <button id="ai-toggle" class="btn">AI: ?</button>
+      <button id="ai-config" class="btn">Cấu hình AI</button>
       <button id="narrative" class="btn">Mô tả</button>
     </div>
   </header>
@@ -50,6 +51,24 @@
     </div>
   </div>
 
+  <div id="ai-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="ai-modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="ai-modal-title">Cấu hình AI</h3>
+      </div>
+      <label class="field">Chế độ <select id="ai-mode"><option value="local">Local (llama.cpp)</option><option value="api">API</option></select></label>
+      <label class="field">Nhà cung cấp <select id="ai-provider"></select></label>
+      <label class="field" id="ai-base-url-row">Base URL <input id="ai-base-url" placeholder="https://.../v1"></label>
+      <label class="field">API Key <input id="ai-key" type="password" placeholder="Bỏ trống để giữ key cũ"></label>
+      <label class="field">Model <select id="ai-model"></select></label>
+      <p id="ai-error" class="modal-error hidden" role="alert"></p>
+      <div class="modal-actions">
+        <button id="ai-cancel" class="btn" type="button">Hủy</button>
+        <button id="ai-save" class="btn primary" type="button">Lưu</button>
+      </div>
+    </div>
+  </div>
+
   <main class="layout">
     <section class="story panel">
       <div class="panel-title">Ký sự</div>
@@ -72,6 +91,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=5"></script>
+  <script src="{% static 'game/app.js' %}?v=6"></script>
 </body>
 </html>

@@ -240,10 +240,78 @@
     } catch (err) { append('Lỗi: ' + err); }
   }
 
+  function fillSelect(sel, items, selected) {
+    sel.innerHTML = items.map(it => {
+      const val = typeof it === 'string' ? it : it.id;
+      const label = typeof it === 'string' ? it : it.name;
+      return `<option value="${val}" ${val === selected ? 'selected' : ''}>${label}</option>`;
+    }).join('');
+  }
+
+  async function fetchAiModels(provider) {
+    const sel = document.getElementById('ai-model');
+    const keep = sel.value;
+    try {
+      const r = await fetch('/game/api/ai/models?provider=' + encodeURIComponent(provider), { credentials: 'include' });
+      const data = await r.json();
+      fillSelect(sel, data.models || [], keep);
+    } catch (e) { fillSelect(sel, [], keep); }
+  }
+
+  function onAiProviderChange() {
+    const provider = document.getElementById('ai-provider').value;
+    document.getElementById('ai-base-url-row').classList.toggle('hidden', provider !== 'custom');
+    fetchAiModels(provider);
+  }
+
+  async function openAiConfig() {
+    const err = document.getElementById('ai-error');
+    if (err) err.classList.add('hidden');
+    try {
+      const r = await fetch('/game/api/ai/config', { credentials: 'include' });
+      const cfg = await r.json();
+      fillSelect(document.getElementById('ai-provider'), cfg.providers || [], cfg.provider);
+      document.getElementById('ai-mode').value = cfg.mode || 'local';
+      document.getElementById('ai-base-url').value = cfg.base_url || '';
+      const keyEl = document.getElementById('ai-key');
+      keyEl.value = '';
+      keyEl.placeholder = cfg.has_key ? 'Đã có key (bỏ trống để giữ)' : 'Nhập API key';
+      onAiProviderChange();
+      await fetchAiModels(cfg.provider);
+      if (cfg.model) document.getElementById('ai-model').value = cfg.model;
+      document.getElementById('ai-modal').classList.remove('hidden');
+    } catch (e) { append('Lỗi: ' + e); }
+  }
+
+  async function saveAiConfig() {
+    const err = document.getElementById('ai-error');
+    if (err) err.classList.add('hidden');
+    const body = {
+      mode: document.getElementById('ai-mode').value,
+      provider: document.getElementById('ai-provider').value,
+      base_url: document.getElementById('ai-base-url').value,
+      api_key: document.getElementById('ai-key').value,
+      model: document.getElementById('ai-model').value
+    };
+    try {
+      const r = await fetch('/game/api/ai/config', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify(body) });
+      let data = {}; try { data = await r.json(); } catch (e) {}
+      if (!r.ok) { if (err) { err.textContent = data.error || ('Lỗi ' + r.status); err.classList.remove('hidden'); } return; }
+      document.getElementById('ai-modal').classList.add('hidden');
+      append('Đã lưu cấu hình AI.');
+      refresh();
+    } catch (e) { if (err) { err.textContent = 'Lỗi: ' + e; err.classList.remove('hidden'); } }
+  }
+
   document.getElementById('new-char').addEventListener('click', openCharModal);
   document.getElementById('export-char').addEventListener('click', exportChar);
   document.getElementById('import-char').addEventListener('click', () => document.getElementById('import-file').click());
   document.getElementById('import-file').addEventListener('change', importChar);
+  document.getElementById('ai-config').addEventListener('click', openAiConfig);
+  document.getElementById('ai-cancel').addEventListener('click', () => document.getElementById('ai-modal').classList.add('hidden'));
+  document.getElementById('ai-save').addEventListener('click', saveAiConfig);
+  document.getElementById('ai-provider').addEventListener('change', onAiProviderChange);
+  document.getElementById('ai-mode').addEventListener('change', onAiProviderChange);
   document.getElementById('c-cancel').addEventListener('click', () => document.getElementById('char-modal').classList.add('hidden'));
   document.getElementById('c-submit').addEventListener('click', submitChar);
   ['atk','def','spd','int','ldr'].forEach(id => document.getElementById('c-'+id).addEventListener('input', updatePoints));

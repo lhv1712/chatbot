@@ -9,8 +9,9 @@ import game_data
 from typeclasses.quests import Quest
 from typeclasses.worldstate import get_world_state
 
+from . import config as ai_config
 from . import fallback, memory, prompts, rag, validate
-from .client import AIClient
+from .client import APIClient, AIClient
 
 _client = None
 
@@ -18,17 +19,37 @@ _client = None
 def get_client():
     global _client
     if _client is None:
-        _client = AIClient(
-            getattr(settings, "AI_BASE_URL", "http://127.0.0.1:8080"),
-            getattr(settings, "AI_MODEL", "local"),
-            getattr(settings, "AI_TIMEOUT", 60),
-            getattr(settings, "AI_MAX_TOKENS", 512),
-            getattr(settings, "AI_TEMPERATURE", 0.3),
-        )
+        cfg = ai_config.load()
+        if cfg.get("mode") == "api" and cfg.get("api_key") and cfg.get("model"):
+            _client = APIClient(
+                cfg.get("provider", "groq"),
+                cfg.get("api_key", ""),
+                cfg.get("model", ""),
+                cfg.get("base_url", ""),
+                getattr(settings, "AI_TIMEOUT", 60),
+                getattr(settings, "AI_MAX_TOKENS", 512),
+                getattr(settings, "AI_TEMPERATURE", 0.3),
+            )
+        else:
+            _client = AIClient(
+                getattr(settings, "AI_BASE_URL", "http://127.0.0.1:8080"),
+                getattr(settings, "AI_MODEL", "local"),
+                getattr(settings, "AI_TIMEOUT", 60),
+                getattr(settings, "AI_MAX_TOKENS", 512),
+                getattr(settings, "AI_TEMPERATURE", 0.3),
+            )
     return _client
 
 
+def reset_client():
+    global _client
+    _client = None
+
+
 def is_enabled():
+    cfg = ai_config.load()
+    if cfg.get("mode") == "api":
+        return bool(cfg.get("api_key") and cfg.get("model"))
     return bool(getattr(settings, "AI_ENABLED", False)) and get_client().available()
 
 

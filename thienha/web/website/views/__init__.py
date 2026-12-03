@@ -417,3 +417,65 @@ def game_import(request):
         state.db.world_events = events
 
     return JsonResponse({"ok": True, "char_id": char.id, "name": name})
+
+
+# ----------------------------------------------------------------------
+# AI API configuration
+# ----------------------------------------------------------------------
+
+
+@login_required
+def ai_config(request):
+    from ai import config as ai_cfg
+    from ai import providers
+
+    if request.method == "POST":
+        try:
+            data = json.loads(request.body or "{}")
+        except Exception:
+            return JsonResponse({"error": "JSON không hợp lệ."}, status=400)
+        mode = data.get("mode", "local")
+        provider = data.get("provider", "groq")
+        if mode not in ("local", "api"):
+            return JsonResponse({"error": "Mode không hợp lệ."}, status=400)
+        if providers.get_provider(provider) is None:
+            return JsonResponse({"error": "Nhà cung cấp không hợp lệ."}, status=400)
+        base_url = (data.get("base_url") or "").strip()
+        if provider == "custom" and mode == "api" and not base_url:
+            return JsonResponse({"error": "Custom cần base URL."}, status=400)
+        cfg = ai_cfg.load()
+        key = data.get("api_key") or ""
+        if key:
+            cfg["api_key"] = key
+        cfg["mode"] = mode
+        cfg["provider"] = provider
+        cfg["model"] = (data.get("model") or "").strip()
+        cfg["base_url"] = base_url
+        ai_cfg.save(cfg)
+        from ai import gateway
+
+        gateway.reset_client()
+        return JsonResponse({"ok": True})
+
+    cfg = ai_cfg.load()
+    return JsonResponse(
+        {
+            "mode": cfg.get("mode"),
+            "provider": cfg.get("provider"),
+            "model": cfg.get("model"),
+            "base_url": cfg.get("base_url"),
+            "has_key": bool(cfg.get("api_key")),
+            "providers": providers.provider_list(),
+        }
+    )
+
+
+@login_required
+def ai_models(request):
+    from ai import config as ai_cfg
+    from ai import providers
+
+    pid = request.GET.get("provider") or "groq"
+    cfg = ai_cfg.load()
+    models = providers.list_models(pid, cfg.get("api_key", ""), cfg.get("base_url", ""))
+    return JsonResponse({"models": models})
