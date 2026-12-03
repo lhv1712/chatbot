@@ -43,11 +43,11 @@ def stop_llama(proc):
 
 
 def start_evennia():
-    return subprocess.run([str(paths.EVENNIA), "start"], cwd=str(paths.GAME), check=False)
+    return subprocess.run(paths.evennia_cmd() + ["start"], cwd=str(paths.GAME), check=False)
 
 
 def stop_evennia():
-    return subprocess.run([str(paths.EVENNIA), "stop"], cwd=str(paths.GAME), check=False)
+    return subprocess.run(paths.evennia_cmd() + ["stop"], cwd=str(paths.GAME), check=False)
 
 
 def open_game(url):

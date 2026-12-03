@@ -13,5 +13,9 @@ New-Item -ItemType Directory -Path "$dest\runtime\llama" -Force | Out-Null
 Copy-Item "..\chatbot-text\models\llama.bin\*" "$dest\runtime\llama" -Recurse -Force
 Copy-Item "thienha\data\*.json" "$dest\thienha\data" -Force
 
-& "iscc.exe" "installer\thienha.iss"
-Write-Host "Build done: installer\Output\ThienHaKieuHung-Setup.exe"
+if (Get-Command iscc.exe -ErrorAction SilentlyContinue) {
+    & "iscc.exe" "installer\thienha.iss"
+    Write-Host "Build done: installer\Output\ThienHaKieuHung-Setup.exe"
+} else {
+    Write-Host "iscc.exe not found; skipping installer. Portable folder: $dest"
+}

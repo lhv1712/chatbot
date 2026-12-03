@@ -26,6 +26,11 @@ Config/
 runtime/
 models/
 
+# Build artifacts (portable zip ~1.8 GB, PyInstaller)
+dist/
+release/
+build/
+
 # Env
 .env
 
