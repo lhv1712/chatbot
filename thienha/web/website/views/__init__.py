@@ -482,5 +482,7 @@ def ai_models(request):
 
     pid = request.GET.get("provider") or "groq"
     cfg = ai_cfg.load()
-    models = providers.list_models(pid, cfg.get("api_key", ""), cfg.get("base_url", ""))
+    key = request.GET.get("key") or cfg.get("api_key", "")
+    base_url = request.GET.get("base_url") or cfg.get("base_url", "")
+    models = providers.list_models(pid, key, base_url)
     return JsonResponse({"models": models})

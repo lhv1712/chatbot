@@ -251,11 +251,19 @@
   async function fetchAiModels(provider) {
     const sel = document.getElementById('ai-model');
     const keep = sel.value;
+    const key = document.getElementById('ai-key').value;
+    const base = document.getElementById('ai-base-url').value;
     try {
-      const r = await fetch('/game/api/ai/models?provider=' + encodeURIComponent(provider), { credentials: 'include' });
+      const r = await fetch('/game/api/ai/models?provider=' + encodeURIComponent(provider) + '&key=' + encodeURIComponent(key) + '&base_url=' + encodeURIComponent(base), { credentials: 'include' });
       const data = await r.json();
       fillSelect(sel, data.models || [], keep);
     } catch (e) { fillSelect(sel, [], keep); }
+  }
+
+  let aiModelsTimer = null;
+  function scheduleAiModels() {
+    clearTimeout(aiModelsTimer);
+    aiModelsTimer = setTimeout(() => fetchAiModels(document.getElementById('ai-provider').value), 500);
   }
 
   function onAiProviderChange() {
@@ -312,6 +320,8 @@
   document.getElementById('ai-save').addEventListener('click', saveAiConfig);
   document.getElementById('ai-provider').addEventListener('change', onAiProviderChange);
   document.getElementById('ai-mode').addEventListener('change', onAiProviderChange);
+  document.getElementById('ai-key').addEventListener('input', scheduleAiModels);
+  document.getElementById('ai-base-url').addEventListener('input', scheduleAiModels);
   document.getElementById('c-cancel').addEventListener('click', () => document.getElementById('char-modal').classList.add('hidden'));
   document.getElementById('c-submit').addEventListener('click', submitChar);
   ['atk','def','spd','int','ldr'].forEach(id => document.getElementById('c-'+id).addEventListener('input', updatePoints));
