@@ -32,6 +32,7 @@ class Launcher(QtWidgets.QWidget):
             ("Open Game", self.open_game),
             ("Backup", self.do_backup),
             ("Setup", self.open_setup),
+            ("Tải Model", self.download_model),
             ("Check Update", self.check_update),
         ]:
             b = QtWidgets.QPushButton(name)
@@ -108,6 +109,25 @@ class Launcher(QtWidgets.QWidget):
             self.log_line(f"manifest: {m}")
         except Exception as e:
             self.log_line(f"update error: {e}")
+
+    def download_model(self):
+        import threading
+
+        self.log_line("Đang tải model Qwen2.5-1.5B…")
+
+        def work():
+            try:
+                p = setup.download_model(
+                    progress=lambda d, t: self.log_line(
+                        f"  {d // (1 << 20)} MB / {t // (1 << 20)} MB"
+                    )
+                )
+                self.log_line(f"model: {p}")
+                self.status.setText("Đã tải model")
+            except Exception as e:
+                self.log_line(f"download error: {e}")
+
+        threading.Thread(target=work, daemon=True).start()
 
 
 def update_manifest(url):

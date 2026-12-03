@@ -1,5 +1,6 @@
 """Model / llama.cpp setup helpers."""
 import subprocess
+import urllib.request
 from pathlib import Path
 
 from . import hardware, paths
@@ -56,3 +57,26 @@ def ensure_dirs():
     paths.LLAMA_DIR.mkdir(parents=True, exist_ok=True)
     paths.SAVES.mkdir(parents=True, exist_ok=True)
     paths.CONFIG.parent.mkdir(parents=True, exist_ok=True)
+
+
+def download_model(url=None, dest=None, progress=None):
+    """Download a GGUF model (default Qwen2.5-1.5B) into models/.
+
+    progress(done_bytes, total_bytes) is called after each chunk if given.
+    """
+    url = url or MODEL_1_5B
+    dest = Path(dest) if dest else paths.MODELS / url.rsplit("/", 1)[-1]
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    req = urllib.request.Request(url, headers={"User-Agent": "ThienHaKieuHung"})
+    with urllib.request.urlopen(req) as resp, open(dest, "wb") as f:
+        total = int(resp.headers.get("Content-Length", 0))
+        done = 0
+        while True:
+            chunk = resp.read(1 << 20)
+            if not chunk:
+                break
+            f.write(chunk)
+            done += len(chunk)
+            if progress:
+                progress(done, total)
+    return dest

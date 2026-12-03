@@ -47,7 +47,7 @@ ALLOWED_HOSTS = ["127.0.0.1", "localhost"]
 ######################################################################
 # AI Game Master (P06)
 ######################################################################
-AI_ENABLED = False
+AI_ENABLED = True
 AI_BASE_URL = "http://127.0.0.1:8080"
 AI_MODEL = "local"
 AI_MAX_TOKENS = 512
