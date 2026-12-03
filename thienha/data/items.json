@@ -1,7 +1,7 @@
 [
   {
     "id": "minh-quang-giap",
-    "name": "Minh Quang giáp",
+    "name": "Minh Quang Giáp",
     "type": "armor",
     "rarity": "rare",
     "description": "Vật phẩm Minh Quang giáp.",
@@ -16,10 +16,10 @@
   },
   {
     "id": "hoa-truong",
-    "name": "Hỏa trưởng",
+    "name": "Hỏa Trưởng",
     "type": "misc",
     "rarity": "rare",
-    "description": "Vật phẩm Hỏa trưởng.",
+    "description": "Vật phẩm Hỏa Trưởng.",
     "stats": {
       "hp": 10
     },
@@ -30,7 +30,7 @@
   },
   {
     "id": "oi-thuong-han-hai",
-    "name": "Đội thương Hãn Hải",
+    "name": "Đội Thương Hãn Hải",
     "type": "weapon",
     "rarity": "common",
     "description": "Vật phẩm Đội thương Hãn Hải.",
@@ -44,10 +44,10 @@
   },
   {
     "id": "kho-vu-khi",
-    "name": "kho vũ khí",
+    "name": "Kho Vũ Khí",
     "type": "misc",
     "rarity": "common",
-    "description": "Vật phẩm kho vũ khí.",
+    "description": "Kho vũ khí của quân đội.",
     "stats": {
       "hp": 10
     },
@@ -58,10 +58,10 @@
   },
   {
     "id": "kho-luong-thuc",
-    "name": "kho lương thực",
+    "name": "Kho Lương Thực",
     "type": "misc",
     "rarity": "common",
-    "description": "Vật phẩm kho lương thực.",
+    "description": "Kho lương thực của quân đội.",
     "stats": {
       "hp": 10
     },
@@ -72,10 +72,10 @@
   },
   {
     "id": "ong-cung-ta-huu-ve-thi-suat-tuong-quan",
-    "name": "Đông Cung tả hữu vệ thị suất tướng quân",
+    "name": "Tín Vật Đông Cung Thị Suất Tướng Quân",
     "type": "weapon",
     "rarity": "common",
-    "description": "Vật phẩm Đông Cung tả hữu vệ thị suất tướng quân.",
+    "description": "Tín vật Đông Cung tả hữu vệ thị suất tướng quân.",
     "stats": {
       "atk": 8
     },
@@ -86,10 +86,10 @@
   },
   {
     "id": "con-chau-ly-hieu-cung",
-    "name": "con cháu Lý Hiếu Cung",
+    "name": "Thân Tộc Lý Hiếu Cung",
     "type": "weapon",
     "rarity": "common",
-    "description": "Vật phẩm con cháu Lý Hiếu Cung.",
+    "description": "Tín vật thân tộc Lý Hiếu Cung.",
     "stats": {
       "atk": 8
     },
@@ -100,10 +100,10 @@
   },
   {
     "id": "no-ban-lien-thanh",
-    "name": "nỏ bắn liên thanh",
+    "name": "Nỏ Bắn Liên Thanh",
     "type": "misc",
     "rarity": "common",
-    "description": "Vật phẩm nỏ bắn liên thanh.",
+    "description": "Nỏ bắn liên thanh.",
     "stats": {
       "hp": 10
     },
@@ -114,10 +114,10 @@
   },
   {
     "id": "luong-trung",
-    "name": "Lương Trung",
+    "name": "Tín Vật Lương Trung",
     "type": "misc",
     "rarity": "common",
-    "description": "Vật phẩm Lương Trung.",
+    "description": "Tín vật Lương Trung.",
     "stats": {
       "hp": 10
     },
@@ -128,10 +128,10 @@
   },
   {
     "id": "thuong-tao",
-    "name": "Thương Tào",
+    "name": "Tín Vật Thương Tào",
     "type": "weapon",
     "rarity": "common",
-    "description": "Vật phẩm Thương Tào.",
+    "description": "Tín vật Thương Tào.",
     "stats": {
       "atk": 8
     },
@@ -142,10 +142,10 @@
   },
   {
     "id": "no-ten",
-    "name": "nỏ tên",
+    "name": "Nỏ Tên",
     "type": "misc",
     "rarity": "common",
-    "description": "Vật phẩm nỏ tên.",
+    "description": "Nỏ tên.",
     "stats": {
       "hp": 10
     },

@@ -114,7 +114,7 @@
       `<div class="stat" style="margin-top:6px"><span>Exp</span><b>${s.char.exp}/${s.char.exp_to_next}</b></div>` +
       `<div class="stat"><span>Vàng</span><b class="gold-line">${s.char.gold}</b></div>`;
     document.getElementById('map').innerHTML =
-      `<h3>${s.room.key || '?'}</h3><p>${s.room.description || ''}</p>` +
+      `<h3>${s.room.name || s.room.key || '?'}</h3><p>${s.room.description || ''}</p>` +
       `<div class="chips">` + (s.exits.length
         ? s.exits.map(e => `<span class="chip">${e.direction} → ${e.to || '?'}</span>`).join('')
         : '<span class="chip">(không)</span>') + `</div>`;
@@ -126,7 +126,7 @@
       `<h3>Quest</h3>` + (s.quests.length
         ? s.quests.map(q => {
             const cls = q.status === 'done' ? 'ok' : (q.status === 'failed' ? 'bad' : 'gold');
-            return `<div class="quest-row"><span>${q.id}</span><span class="pill ${cls}">${q.status || ''} · ${q.stage}</span></div>`;
+            return `<div class="quest-row"><span>${q.title || q.id}</span><span class="pill ${cls}">${q.status || ''} · ${q.stage}</span></div>`;
           }).join('')
         : '<p class="realm">(không)</p>');
     aiBtn.textContent = 'AI: ' + (s.ai_enabled ? 'bật' : 'tắt');

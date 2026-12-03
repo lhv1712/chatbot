@@ -98,6 +98,10 @@ def game_state(request):
     if not char:
         return JsonResponse({"error": "no character"}, status=400)
 
+    world_map = {loc["id"]: loc.get("name") for loc in game_data.world().get("locations", [])}
+    item_map = {it["id"]: it.get("name") for it in game_data.items()}
+    quest_map = {q["id"]: q.get("title") for q in game_data.quests()}
+
     exits = []
     if char.location:
         for e in Exit.objects.filter(db_location=char.location):
@@ -106,14 +110,14 @@ def game_state(request):
                 from evennia.objects.models import ObjectDB
 
                 dest = ObjectDB.objects.filter(id=e.db_destination_id).first()
-            exits.append({"direction": e.key, "to": dest.key if dest else None})
+            exits.append({"direction": e.key, "to": (world_map.get(dest.key) or dest.key) if dest else None})
 
     quests = []
     for qid, state in (char.db.quests or {}).items():
         quests.append(
             {
                 "id": qid,
-                "title": qid,
+                "title": quest_map.get(qid, qid),
                 "status": state.get("status"),
                 "stage": state.get("stage", 1),
             }
@@ -133,11 +137,12 @@ def game_state(request):
             },
             "room": {
                 "key": char.location.key if char.location else None,
+                "name": (world_map.get(char.location.key) or char.location.name) if char.location else None,
                 "description": (char.location.db.description if char.location else "") or "",
                 "region_id": (char.location.db.region_id if char.location else None),
             },
             "exits": exits,
-            "inventory": list(char.inventory),
+            "inventory": [item_map.get(i, i) for i in char.inventory],
             "quests": quests,
             "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
         }
