@@ -15,6 +15,15 @@
     return m ? decodeURIComponent(m[1]) : '';
   }
 
+  const ATTR_LABELS = {
+    hp: ['Sinh Lực', 'Máu tối đa; về 0 thì gục ngã.'],
+    atk: ['Tấn Công', 'Sức mạnh đòn đánh, tăng sát thương.'],
+    def: ['Phòng Thủ', 'Giảm sát thương khi bị đánh.'],
+    speed: ['Tốc Độ', 'Độ nhanh nhẹn, né tránh và ra đòn trước.'],
+    intelligence: ['Trí Tuệ', 'Ảnh hưởng kỹ năng và tương tác AI.'],
+    leadership: ['Uy Nghi', 'Khả năng lãnh đạo, ảnh hưởng đồng đội và quest.']
+  };
+
   function convertNode(node) {
     if (node.nodeType === Node.TEXT_NODE) {
       return document.createTextNode(node.nodeValue);
@@ -104,12 +113,7 @@
       `<div class="card-head"><span class="char-name">${s.char.name}</span><span class="realm">${s.char.realm}</span></div>` +
       `<div class="expbar"><i style="width:${pct}%"></i></div>` +
       `<div class="stat-grid">` +
-        `<div class="stat"><span>HP</span><b>${s.char.stats.hp}</b></div>` +
-        `<div class="stat"><span>ATK</span><b>${s.char.stats.atk}</b></div>` +
-        `<div class="stat"><span>DEF</span><b>${s.char.stats.def}</b></div>` +
-        `<div class="stat"><span>SPD</span><b>${s.char.stats.speed}</b></div>` +
-        `<div class="stat"><span>INT</span><b>${s.char.stats.intelligence}</b></div>` +
-        `<div class="stat"><span>LDR</span><b>${s.char.stats.leadership}</b></div>` +
+        Object.keys(ATTR_LABELS).map(k => `<div class="stat" title="${ATTR_LABELS[k][1]}"><span>${ATTR_LABELS[k][0]}</span><b>${s.char.stats[k]}</b></div>`).join('') +
       `</div>` +
       `<div class="stat" style="margin-top:6px"><span>Exp</span><b>${s.char.exp}/${s.char.exp_to_next}</b></div>` +
       `<div class="stat"><span>Vàng</span><b class="gold-line">${s.char.gold}</b></div>`;

@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thiên Hạ Kiêu Hùng</title>
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=10">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=11">
 </head>
 <body>
   <header class="topbar">
@@ -36,11 +36,11 @@
       <label class="field">Tên <input id="c-name" maxlength="20" placeholder="2–20 ký tự"></label>
       <label class="field">Xuất thân <select id="c-origin"></select></label>
       <div class="attrs">
-        <div class="attr"><span>ATK</span><div class="stepper"><button type="button" data-step="-1" data-target="c-atk" aria-label="Giảm ATK">−</button><input id="c-atk" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-atk" aria-label="Tăng ATK">+</button></div></div>
-        <div class="attr"><span>DEF</span><div class="stepper"><button type="button" data-step="-1" data-target="c-def" aria-label="Giảm DEF">−</button><input id="c-def" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-def" aria-label="Tăng DEF">+</button></div></div>
-        <div class="attr"><span>SPD</span><div class="stepper"><button type="button" data-step="-1" data-target="c-spd" aria-label="Giảm SPD">−</button><input id="c-spd" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-spd" aria-label="Tăng SPD">+</button></div></div>
-        <div class="attr"><span>INT</span><div class="stepper"><button type="button" data-step="-1" data-target="c-int" aria-label="Giảm INT">−</button><input id="c-int" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-int" aria-label="Tăng INT">+</button></div></div>
-        <div class="attr"><span>LDR</span><div class="stepper"><button type="button" data-step="-1" data-target="c-ldr" aria-label="Giảm LDR">−</button><input id="c-ldr" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-ldr" aria-label="Tăng LDR">+</button></div></div>
+        <div class="attr"><span title="Sức mạnh đòn đánh, tăng sát thương khi tấn công.">Tấn Công (ATK)</span><div class="stepper"><button type="button" data-step="-1" data-target="c-atk" aria-label="Giảm ATK">−</button><input id="c-atk" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-atk" aria-label="Tăng ATK">+</button></div></div>
+        <div class="attr"><span title="Khả năng giảm sát thương khi bị đánh.">Phòng Thủ (DEF)</span><div class="stepper"><button type="button" data-step="-1" data-target="c-def" aria-label="Giảm DEF">−</button><input id="c-def" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-def" aria-label="Tăng DEF">+</button></div></div>
+        <div class="attr"><span title="Độ nhanh nhẹn, ảnh hưởng né tránh và ra đòn trước.">Tốc Độ (SPD)</span><div class="stepper"><button type="button" data-step="-1" data-target="c-spd" aria-label="Giảm SPD">−</button><input id="c-spd" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-spd" aria-label="Tăng SPD">+</button></div></div>
+        <div class="attr"><span title="Trí tuệ, ảnh hưởng kỹ năng và tương tác AI.">Trí Tuệ (INT)</span><div class="stepper"><button type="button" data-step="-1" data-target="c-int" aria-label="Giảm INT">−</button><input id="c-int" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-int" aria-label="Tăng INT">+</button></div></div>
+        <div class="attr"><span title="Khả năng lãnh đạo, ảnh hưởng đồng đội và quest.">Uy Nghi (LDR)</span><div class="stepper"><button type="button" data-step="-1" data-target="c-ldr" aria-label="Giảm LDR">−</button><input id="c-ldr" type="number" min="0" value="0"><button type="button" data-step="1" data-target="c-ldr" aria-label="Tăng LDR">+</button></div></div>
       </div>
       <p class="points">Điểm còn lại: <span id="c-points">5</span></p>
       <p id="c-error" class="modal-error hidden" role="alert"></p>
@@ -91,6 +91,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=10"></script>
+  <script src="{% static 'game/app.js' %}?v=11"></script>
 </body>
 </html>

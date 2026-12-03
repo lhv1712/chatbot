@@ -200,9 +200,10 @@ class CmdStatus(Command):
         s = c.effective_stats()
         realm = c.realm_data().get("name", c.realm)
         c.msg(
-            f"Realm: {realm}\nExp: {c.exp}/{c.exp_to_next()}\nGold: {c.gold}\n"
-            f"HP: {s.get('hp')}/{s.get('max_hp')} ATK: {s.get('atk')} "
-            f"DEF: {s.get('def')} SPD: {s.get('speed')}"
+            f"Realm: {realm}\nExp: {c.exp}/{c.exp_to_next()}\nVàng: {c.gold}\n"
+            f"Sinh Lực: {s.get('hp')}/{s.get('max_hp')}  Tấn Công: {s.get('atk')}  "
+            f"Phòng Thủ: {s.get('def')}  Tốc Độ: {s.get('speed')}  "
+            f"Trí Tuệ: {s.get('intelligence')}  Uy Nghi: {s.get('leadership')}"
         )
 
 

@@ -276,7 +276,8 @@ body {
 
 .attrs { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 12px 0; }
 .attr { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.attr > span { color: var(--muted); font-size: 13px; width: 44px; }
+.attr > span { color: var(--muted); font-size: 12px; min-width: 96px; }
+.attr > span[title], .stat[title] { cursor: help; }
 .stepper { display: flex; align-items: center; gap: 6px; }
 .stepper button {
   width: 30px; height: 30px;
