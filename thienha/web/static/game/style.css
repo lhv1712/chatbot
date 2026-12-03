@@ -14,8 +14,8 @@
   --radius: 10px;
   --radius-sm: 8px;
   --shadow: 0 2px 10px rgba(0, 0, 0, .5);
-  --font-serif: Georgia, Cambria, "Times New Roman", serif;
-  --font-sans: "Segoe UI", "Noto Sans", system-ui, sans-serif;
+  --font-serif: Arial, "Segoe UI", sans-serif;
+  --font-sans: Arial, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
