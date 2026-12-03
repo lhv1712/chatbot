@@ -5,6 +5,7 @@
   const cmdEl = document.getElementById('command');
   let ws = null;
   let retries = 0;
+  let aiLocalReady = false;
 
   function cuid() {
     return Math.random().toString(36).substring(2) + Math.random().toString(36).substring(2);
@@ -136,6 +137,7 @@
     aiBtn.textContent = 'AI local: ' + (s.ai_local_ready ? 'sẵn sàng' : 'không sẵn sàng');
     aiBtn.classList.toggle('ready', !!s.ai_local_ready);
     aiBtn.classList.toggle('bad', !s.ai_local_ready);
+    aiLocalReady = !!s.ai_local_ready;
   }
 
   document.getElementById('input-form').addEventListener('submit', (e) => {
@@ -143,7 +145,11 @@
     send(cmdEl.value);
     cmdEl.value = '';
   });
-  aiBtn.addEventListener('click', () => send('ai status'));
+  aiBtn.addEventListener('click', () => {
+    if (!aiLocalReady) { document.getElementById('local-model-file').click(); }
+    else { send('ai status'); }
+  });
+  document.getElementById('local-model-file').addEventListener('change', uploadLocalModel);
   document.getElementById('narrative').addEventListener('click', () => send('narrative'));
 
   let attrPoints = 5;
@@ -315,6 +321,22 @@
       append('Đã lưu cấu hình AI.');
       refresh();
     } catch (e) { if (err) { err.textContent = 'Lỗi: ' + e; err.classList.remove('hidden'); } }
+  }
+
+  async function uploadLocalModel(e) {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    append('Đang tải model ' + file.name + '…');
+    const fd = new FormData();
+    fd.append('file', file);
+    try {
+      const r = await fetch('/game/api/ai/local_model', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: fd });
+      let data = {}; try { data = await r.json(); } catch (err) {}
+      if (!r.ok) { append('Lỗi: ' + (data.error || r.status)); return; }
+      append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : 'sẽ chạy khi mở launcher.'));
+      setTimeout(refresh, 1500);
+    } catch (err) { append('Lỗi: ' + err); }
   }
 
   document.getElementById('new-char').addEventListener('click', openCharModal);

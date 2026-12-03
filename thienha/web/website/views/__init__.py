@@ -490,3 +490,42 @@ def ai_models(request):
     base_url = request.GET.get("base_url") or cfg.get("base_url", "")
     models = providers.list_models(pid, key, base_url)
     return JsonResponse({"models": models})
+
+
+@login_required
+def ai_local_model(request):
+    """Upload a .gguf model, save it, and start llama.cpp (best-effort)."""
+    import sys
+    from pathlib import Path
+
+    root = str(Path(__file__).resolve().parents[4])
+    if root not in sys.path:
+        sys.path.insert(0, root)
+    from launcher import config as lcfg
+    from launcher import paths, process as lproc
+
+    f = request.FILES.get("file")
+    if not f:
+        return JsonResponse({"error": "Không có file."}, status=400)
+    name = (f.name or "model.gguf").replace("/", "_").replace("\\", "_")
+    if not name.lower().endswith(".gguf"):
+        return JsonResponse({"error": "Chỉ chấp nhận file .gguf."}, status=400)
+
+    paths.MODELS.mkdir(parents=True, exist_ok=True)
+    dest = paths.MODELS / name
+    with open(dest, "wb") as out:
+        for chunk in f.chunks():
+            out.write(chunk)
+
+    cfg = lcfg.load()
+    cfg["model_path"] = str(dest)
+    lcfg.save(cfg)
+
+    started = False
+    try:
+        lproc.start_llama(cfg)
+        started = True
+    except Exception:
+        started = False
+
+    return JsonResponse({"ok": True, "path": str(dest), "started": started})

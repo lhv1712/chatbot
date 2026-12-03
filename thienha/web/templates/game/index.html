@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thiên Hạ Kiêu Hùng</title>
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=11">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=12">
 </head>
 <body>
   <header class="topbar">
@@ -19,6 +19,7 @@
       <button id="import-char" class="btn">Import</button>
       <button id="export-char" class="btn">Export</button>
       <input id="import-file" type="file" accept="application/json" hidden>
+      <input id="local-model-file" type="file" accept=".gguf" hidden>
       <span class="divider" aria-hidden="true"></span>
       <span id="conn" class="badge">Đang kết nối…</span>
       <button id="ai-toggle" class="btn">AI: ?</button>
@@ -91,6 +92,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=11"></script>
+  <script src="{% static 'game/app.js' %}?v=12"></script>
 </body>
 </html>
