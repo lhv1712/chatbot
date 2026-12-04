@@ -69,10 +69,64 @@
     return frag;
   }
 
+  const PHRASES = [
+    [/This is a room\.?/gi, 'Đây là một căn phòng.'],
+    [/You see nothing special\.?/gi, 'Bạn không thấy gì đặc biệt.'],
+    [/Command not found\.?/gi, 'Không tìm thấy lệnh.'],
+    [/The Character does not exist\.?/gi, 'Nhân vật không tồn tại.'],
+    [/You don't have permission to puppet[^<]*/gi, 'Bạn không có quyền điều khiển nhân vật này.'],
+    [/Realm:/gi, 'Cảnh giới:'],
+    [/Exp:/gi, 'Kinh nghiệm:'],
+    [/Gold:/gi, 'Vàng:'],
+    [/HP:/gi, 'Sinh Lực:'],
+    [/ATK:/gi, 'Tấn Công:'],
+    [/DEF:/gi, 'Phòng Thủ:'],
+    [/SPD:/gi, 'Tốc Độ:'],
+    [/INT:/gi, 'Trí Tuệ:'],
+    [/LDR:/gi, 'Uy Nghi:'],
+    [/'s residence/gi, ' - nơi ở'],
+    [/residence/gi, 'nơi ở'],
+    [/Exits:/gi, 'Lối ra:'],
+    [/Characters:/gi, 'Nhân vật:'],
+    [/You are in/gi, 'Bạn đang ở'],
+    [/\bnortheast\b/gi, 'đông bắc'],
+    [/\bnorthwest\b/gi, 'tây bắc'],
+    [/\bsoutheast\b/gi, 'đông nam'],
+    [/\bsouthwest\b/gi, 'tây nam'],
+    [/\bnorth\b/gi, 'bắc'],
+    [/\bsouth\b/gi, 'nam'],
+    [/\beast\b/gi, 'đông'],
+    [/\bwest\b/gi, 'tây'],
+    [/\band\b/gi, 'và']
+  ];
+
+  function isJunk(s) {
+    if (/\uFFFD/.test(s)) return true;
+    if (/^[a-z0-9]+(?:-[a-z0-9]+)+$/.test(s)) return true;
+    if (!/[A-Za-z\u00C0-\u1EF9]/.test(s)) return true;
+    if (s.length < 2) return true;
+    return false;
+  }
+
+  function normalizeText(raw) {
+    let s = String(raw == null ? '' : raw);
+    s = s.replace(/\x1b\[[0-9;]*m/g, '');
+    s = s.replace(/\|[a-zA-Z0-9\/\[\]{}<>]/g, '');
+    s = s.replace(/<br\s*\/?>/gi, '\n');
+    s = s.replace(/<[^>]+>/g, '');
+    s = s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+    for (const [re, rep] of PHRASES) s = s.replace(re, rep);
+    s = s.replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
+    if (!s || isJunk(s)) return '';
+    return s;
+  }
+
   function append(raw) {
+    const clean = normalizeText(raw);
+    if (!clean) return;
     const div = document.createElement('div');
     div.className = 'line';
-    div.appendChild(renderNodes(raw));
+    div.textContent = clean;
     logEl.appendChild(div);
     logEl.scrollTop = logEl.scrollHeight;
     fitLog();
