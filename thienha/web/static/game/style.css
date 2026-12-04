@@ -253,6 +253,8 @@ body {
 .points span { color: var(--jade-bright); font-weight: 700; }
 .modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
 .modal-error { color: #ffd9d9; background: rgba(178, 59, 59, .15); border: 1px solid var(--bad); border-radius: var(--radius-sm); padding: 8px 10px; margin: 10px 0 0; font-size: 13px; }
+.llama-box { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+.llama-head { display: flex; align-items: center; justify-content: space-between; color: var(--jade-bright); font-size: 13px; margin-bottom: 8px; }
 
 /* Evennia colors */
 .c-0 { color: #555; } .c-1 { color: #b05555; } .c-2 { color: #6ab04c; } .c-3 { color: #b8a038; }

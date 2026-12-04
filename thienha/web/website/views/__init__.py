@@ -38,15 +38,9 @@ def _plain(obj):
 
 def _has_model():
     try:
-        import sys
-        from pathlib import Path
+        from ai import llama
 
-        root = str(Path(__file__).resolve().parents[4])
-        if root not in sys.path:
-            sys.path.insert(0, root)
-        from launcher import paths
-
-        return paths.MODELS.exists() and any(paths.MODELS.glob("*.gguf"))
+        return bool(llama.list_models())
     except Exception:
         return False
 
@@ -131,9 +125,9 @@ def game_state(request):
     item_map = {it["id"]: it for it in game_data.items()}
     quest_map = {q["id"]: q.get("title") for q in game_data.quests()}
     npc_name_map = {n["id"]: n.get("name") for n in game_data.npcs()}
-    from ai.client import AIClient
+    from ai import llama
 
-    local_ready = AIClient(getattr(settings, "AI_BASE_URL", "http://127.0.0.1:8080")).available()
+    local_ready = llama.is_ready()
 
     exits = []
     if char.location:
@@ -563,15 +557,8 @@ def ai_models(request):
 
 @login_required
 def ai_local_model(request):
-    """Upload a .gguf model, save it, and start llama.cpp (best-effort)."""
-    import sys
-    from pathlib import Path
-
-    root = str(Path(__file__).resolve().parents[4])
-    if root not in sys.path:
-        sys.path.insert(0, root)
-    from launcher import config as lcfg
-    from launcher import paths, process as lproc
+    """Upload a .gguf, save it, and start llama.cpp immediately."""
+    from ai import llama
 
     f = request.FILES.get("file")
     if not f:
@@ -580,50 +567,65 @@ def ai_local_model(request):
     if not name.lower().endswith(".gguf"):
         return JsonResponse({"error": "Chỉ chấp nhận file .gguf."}, status=400)
 
-    paths.MODELS.mkdir(parents=True, exist_ok=True)
-    dest = paths.MODELS / name
+    llama.MODELS.mkdir(parents=True, exist_ok=True)
+    dest = llama.MODELS / name
     with open(dest, "wb") as out:
         for chunk in f.chunks():
             out.write(chunk)
 
-    cfg = lcfg.load()
+    cfg = llama.load()
     cfg["model"] = str(dest)
-    cfg["model_path"] = str(dest)
-    lcfg.save(cfg)
+    llama.save(cfg)
 
     started = False
     error = None
     try:
-        lproc.start_llama(cfg)
+        llama.start(cfg)
         started = True
     except Exception as e:
         error = str(e)
 
-    return JsonResponse({"ok": True, "path": str(dest), "started": started, "error": error})
+    return JsonResponse(
+        {"ok": True, "model": str(dest), "started": started, "error": error, "ready": llama.is_ready()}
+    )
 
 
 @login_required
 def ai_start(request):
-    import sys
-    from pathlib import Path
+    from ai import llama
 
-    root = str(Path(__file__).resolve().parents[4])
-    if root not in sys.path:
-        sys.path.insert(0, root)
-    from launcher import config as lcfg, process as lproc
-
-    cfg = lcfg.load()
-    model = cfg.get("model") or cfg.get("model_path") or ""
-    if not model:
+    cfg = llama.load()
+    try:
+        data = json.loads(request.body or "{}")
+    except Exception:
+        data = {}
+    if data.get("model"):
+        cfg["model"] = data["model"]
+        llama.save(cfg)
+    if not cfg.get("model"):
         return JsonResponse({"error": "Chưa có model"}, status=400)
     started = False
     error = None
     try:
-        lproc.start_llama(cfg)
+        llama.start(cfg)
         started = True
     except Exception as e:
         error = str(e)
-    return JsonResponse({"ok": True, "started": started, "error": error})
+    return JsonResponse({"ok": True, "started": started, "error": error, "ready": llama.is_ready()})
+
+
+@login_required
+def llama_status(request):
+    from ai import llama
+
+    return JsonResponse(llama.status())
+
+
+@login_required
+def llama_stop(request):
+    from ai import llama
+
+    return JsonResponse({"ok": True, "stopped": llama.stop()})
 
 
 @login_required

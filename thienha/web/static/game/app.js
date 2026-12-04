@@ -316,20 +316,72 @@
       const r = await fetch('/game/api/ai/local_model', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: fd });
       let data = {}; try { data = await r.json(); } catch (err) {}
       if (!r.ok) { append('Lỗi: ' + (data.error || r.status)); return; }
-      append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : ('chưa chạy: ' + (data.error || 'mở launcher'))));
+      append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : ('lỗi: ' + (data.error || 'không chạy được'))));
+      loadLlama();
       setTimeout(refresh, 1500);
     } catch (err) { append('Lỗi: ' + err); }
   }
 
   async function startLlama() {
     append('Đang khởi động llama…');
+    const model = document.getElementById('llama-model').value;
     try {
-      const r = await fetch('/game/api/ai/start', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: '{}' });
+      const r = await fetch('/game/api/ai/start', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ model }) });
       let d = {}; try { d = await r.json(); } catch (e) {}
       if (!r.ok) { append('Lỗi: ' + (d.error || r.status)); return; }
       append(d.started ? 'Llama đã khởi động.' : ('Lỗi: ' + (d.error || 'không chạy được')));
+      loadLlama();
       setTimeout(refresh, 1500);
     } catch (e) { append('Lỗi: ' + e); }
+  }
+
+  async function loadLlama() {
+    try {
+      const d = await fetch('/game/api/llama', { credentials:'include' }).then(r => r.json());
+      fillSelect(document.getElementById('llama-model'), d.models || [], (d.config && d.config.model) || '');
+      const st = document.getElementById('llama-status');
+      st.textContent = d.ready ? 'Sẵn sàng' : (d.running ? 'Đang chạy' : 'Không chạy');
+      st.className = 'badge ' + (d.ready ? 'ok' : (d.running ? 'gold' : 'bad'));
+    } catch (e) {}
+  }
+
+  async function llamaStart() {
+    const err = document.getElementById('llama-error');
+    if (err) err.classList.add('hidden');
+    const model = document.getElementById('llama-model').value;
+    try {
+      const r = await fetch('/game/api/ai/start', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ model }) });
+      let d = {}; try { d = await r.json(); } catch (e) {}
+      if (!r.ok) { if (err) { err.textContent = d.error || r.status; err.classList.remove('hidden'); } return; }
+      if (!d.started && err) { err.textContent = d.error || 'không chạy được'; err.classList.remove('hidden'); }
+      loadLlama();
+      setTimeout(refresh, 1200);
+    } catch (e) { if (err) { err.textContent = 'Lỗi: ' + e; err.classList.remove('hidden'); } }
+  }
+
+  async function llamaStop() {
+    try {
+      await fetch('/game/api/llama/stop', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: '{}' });
+      loadLlama();
+      refresh();
+    } catch (e) {}
+  }
+
+  async function llamaUpload(e) {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    append('Đang tải model ' + file.name + '…');
+    const fd = new FormData();
+    fd.append('file', file);
+    try {
+      const r = await fetch('/game/api/ai/local_model', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: fd });
+      let d = {}; try { d = await r.json(); } catch (err) {}
+      if (!r.ok) { append('Lỗi: ' + (d.error || r.status)); return; }
+      append(d.started ? 'Llama đã khởi động.' : ('Lỗi: ' + (d.error || 'không chạy được')));
+      loadLlama();
+      setTimeout(refresh, 1500);
+    } catch (err) { append('Lỗi: ' + err); }
   }
 
   function fillSelect(sel, items, selected) {
@@ -379,6 +431,7 @@
       await fetchAiModels(cfg.provider);
       if (cfg.model) document.getElementById('ai-model').value = cfg.model;
       document.getElementById('ai-modal').classList.remove('hidden');
+      loadLlama();
     } catch (e) { append('Lỗi: ' + e); }
   }
 
@@ -651,6 +704,10 @@
   document.getElementById('ai-config').addEventListener('click', openAiConfig);
   document.getElementById('ai-cancel').addEventListener('click', () => document.getElementById('ai-modal').classList.add('hidden'));
   document.getElementById('ai-save').addEventListener('click', saveAiConfig);
+  document.getElementById('llama-upload').addEventListener('click', () => document.getElementById('llama-file').click());
+  document.getElementById('llama-file').addEventListener('change', llamaUpload);
+  document.getElementById('llama-start').addEventListener('click', llamaStart);
+  document.getElementById('llama-stop').addEventListener('click', llamaStop);
   document.getElementById('ai-provider').addEventListener('change', onAiProviderChange);
   document.getElementById('ai-mode').addEventListener('change', onAiProviderChange);
   document.getElementById('ai-key').addEventListener('input', scheduleAiModels);

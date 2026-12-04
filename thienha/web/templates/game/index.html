@@ -9,7 +9,7 @@
   <title>Thiên Hạ Kiêu Hùng</title>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#0c0f0d">
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=23">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=24">
 </head>
 <body>
   <header class="topbar">
@@ -84,6 +84,17 @@
       <label class="field" id="ai-base-url-row">Base URL <input id="ai-base-url" placeholder="https://.../v1"></label>
       <label class="field">API Key <input id="ai-key" type="password" placeholder="Bỏ trống để giữ key cũ"></label>
       <label class="field">Model <select id="ai-model"></select></label>
+      <div class="llama-box">
+        <div class="llama-head">Model Local (llama.cpp) <span id="llama-status" class="badge">?</span></div>
+        <select id="llama-model" class="select" aria-label="Model local"></select>
+        <input id="llama-file" type="file" accept=".gguf" hidden>
+        <div class="modal-actions">
+          <button id="llama-upload" class="btn" type="button">Tải file .gguf</button>
+          <button id="llama-start" class="btn primary" type="button">Khởi động</button>
+          <button id="llama-stop" class="btn" type="button">Dừng</button>
+        </div>
+        <p id="llama-error" class="modal-error hidden" role="alert"></p>
+      </div>
       <p id="ai-error" class="modal-error hidden" role="alert"></p>
       <div class="modal-actions">
         <button id="ai-cancel" class="btn" type="button">Hủy</button>
@@ -133,6 +144,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=23"></script>
+  <script src="{% static 'game/app.js' %}?v=24"></script>
 </body>
 </html>
