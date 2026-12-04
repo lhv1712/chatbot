@@ -8,8 +8,8 @@
   <meta http-equiv="Pragma" content="no-cache">
   <title>Thiên Hạ Kiêu Hùng</title>
   <link rel="manifest" href="/manifest.webmanifest">
-  <meta name="theme-color" content="#0b0d12">
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=19">
+  <meta name="theme-color" content="#0c0f0d">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=20">
 </head>
 <body>
   <header class="topbar">
@@ -34,12 +34,30 @@
     </div>
   </header>
 
+  <main class="app">
+    <section class="story">
+      <div class="story-head">Ký sự</div>
+      <div id="story-log" class="log" aria-live="polite"></div>
+      <form id="input-form" class="input">
+        <input id="command" autocomplete="off" list="cmd-list" placeholder="Nhập lệnh (look, go north, talk …)">
+        <datalist id="cmd-list"></datalist>
+        <button class="btn primary">Gửi</button>
+      </form>
+    </section>
+
+    <aside class="side">
+      <details class="card" open><summary>Nhân vật</summary><div id="npcs" class="card-body"></div></details>
+      <details class="card"><summary>Trạng thái</summary><div id="status" class="card-body"></div></details>
+      <details class="card"><summary>Bản đồ</summary><div id="map" class="card-body"></div></details>
+      <details class="card"><summary>Túi đồ</summary><div id="inventory" class="card-body"></div></details>
+      <details class="card"><summary>Quest</summary><div id="quests" class="card-body"></div></details>
+      <details class="card"><summary>Sự kiện</summary><div id="events" class="card-body"></div></details>
+    </aside>
+  </main>
+
   <div id="char-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="char-modal-title">
     <div class="modal-box">
-      <div class="modal-head">
-        <span class="seal small" aria-hidden="true">創</span>
-        <h3 id="char-modal-title">Tạo nhân vật</h3>
-      </div>
+      <div class="modal-head"><span class="seal small" aria-hidden="true">創</span><h3 id="char-modal-title">Tạo nhân vật</h3></div>
       <label class="field">Tên <input id="c-name" maxlength="20" placeholder="2–20 ký tự"></label>
       <label class="field">Xuất thân <select id="c-origin"></select></label>
       <div class="attrs">
@@ -60,9 +78,7 @@
 
   <div id="ai-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="ai-modal-title">
     <div class="modal-box">
-      <div class="modal-head">
-        <h3 id="ai-modal-title">Cấu hình AI API</h3>
-      </div>
+      <div class="modal-head"><h3 id="ai-modal-title">Cấu hình AI API</h3></div>
       <label class="field">Chế độ <select id="ai-mode"><option value="local">Local (llama.cpp)</option><option value="api">API</option></select></label>
       <label class="field">Nhà cung cấp <select id="ai-provider"></select></label>
       <label class="field" id="ai-base-url-row">Base URL <input id="ai-base-url" placeholder="https://.../v1"></label>
@@ -113,31 +129,10 @@
     </div>
   </div>
 
-  <main class="layout">
-    <section class="story panel">
-      <div class="panel-title">Ký sự</div>
-      <div id="story-log" class="log" aria-live="polite"></div>
-      <form id="input-form" class="input">
-        <input id="command" autocomplete="off" list="cmd-list" placeholder="Nhập lệnh (look, go north, talk …)">
-        <datalist id="cmd-list"></datalist>
-        <button class="btn primary">Gửi</button>
-      </form>
-    </section>
-
-    <aside class="side">
-      <section class="panel" id="npcs"></section>
-      <section class="panel" id="status"></section>
-      <section class="panel" id="map"></section>
-      <section class="panel" id="inventory"></section>
-      <section class="panel" id="quests"></section>
-      <section class="panel" id="events"></section>
-    </aside>
-  </main>
-
   <script>
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=19"></script>
+  <script src="{% static 'game/app.js' %}?v=20"></script>
 </body>
 </html>

@@ -6,15 +6,7 @@
   let ws = null;
   let retries = 0;
   let aiLocalReady = false;
-
-  function cuid() {
-    return Math.random().toString(36).substring(2) + Math.random().toString(36).substring(2);
-  }
-
-  function csrfToken() {
-    const m = document.cookie.match(/(?:^|;\s*)csrftoken=([^;]+)/);
-    return m ? decodeURIComponent(m[1]) : '';
-  }
+  let currentItem = null;
 
   const ATTR_LABELS = {
     hp: ['Sinh Lực', 'Máu tối đa; về 0 thì gục ngã.'],
@@ -25,10 +17,30 @@
     leadership: ['Uy Nghi', 'Khả năng lãnh đạo, ảnh hưởng đồng đội và quest.']
   };
 
+  function cuid() {
+    return Math.random().toString(36).substring(2) + Math.random().toString(36).substring(2);
+  }
+
+  function csrfToken() {
+    const m = document.cookie.match(/(?:^|;\s*)csrftoken=([^;]+)/);
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+
+  function fitLog() {
+    const log = document.getElementById('story-log');
+    if (!log) return;
+    const story = log.closest('.story');
+    if (!story) return;
+    const head = story.querySelector('.story-head');
+    const input = story.querySelector('.input');
+    const h = story.clientHeight - (head ? head.offsetHeight : 0) - (input ? input.offsetHeight : 0) - 24;
+    const px = Math.max(140, h) + 'px';
+    log.style.minHeight = px;
+    log.style.height = px;
+  }
+
   function convertNode(node) {
-    if (node.nodeType === Node.TEXT_NODE) {
-      return document.createTextNode(node.nodeValue);
-    }
+    if (node.nodeType === Node.TEXT_NODE) return document.createTextNode(node.nodeValue);
     if (node.nodeType === Node.ELEMENT_NODE) {
       const tag = node.tagName.toLowerCase();
       if (tag === 'br') return document.createElement('br');
@@ -63,6 +75,7 @@
     div.appendChild(renderNodes(raw));
     logEl.appendChild(div);
     logEl.scrollTop = logEl.scrollHeight;
+    fitLog();
   }
 
   function connect() {
@@ -84,20 +97,14 @@
     ws.onclose = () => {
       connEl.textContent = 'Mất kết nối';
       connEl.className = 'badge bad';
-      if (retries < 5) {
-        retries++;
-        setTimeout(connect, 3000);
-      }
+      if (retries < 5) { retries++; setTimeout(connect, 3000); }
     };
   }
 
   function send(text) {
     if (!text.trim()) return;
-    if (ws && ws.readyState === WebSocket.OPEN) {
-      ws.send(JSON.stringify(['cmd', [text], {}]));
-    } else {
-      append('(chưa kết nối)');
-    }
+    if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(['cmd', [text], {}]));
+    else append('(chưa kết nối)');
   }
 
   async function refresh() {
@@ -114,26 +121,30 @@
       `<div class="card-head"><span class="char-name">${s.char.name}</span><span class="realm">${s.char.realm}</span></div>` +
       `<div class="expbar"><i style="width:${pct}%"></i></div>` +
       `<div class="stat-grid">` +
-        Object.keys(ATTR_LABELS).map(k => `<div class="stat" title="${ATTR_LABELS[k][1]}"><span>${ATTR_LABELS[k][0]}</span><b>${s.char.stats[k]}</b></div>`).join('') +
+        Object.keys(ATTR_LABELS).map(k => `<div class="stat" title="${ATTR_LABELS[k][1]}"><span>${ATTR_LABELS[k][0]}</span><b>${s.char.stats[k] || 0}</b></div>`).join('') +
       `</div>` +
       `<div class="stat" style="margin-top:6px"><span>Exp</span><b>${s.char.exp}/${s.char.exp_to_next}</b></div>` +
       `<div class="stat"><span>Vàng</span><b class="gold-line">${s.char.gold}</b></div>`;
+
     document.getElementById('map').innerHTML =
       `<h3>${s.room.name || s.room.key || '?'}</h3><p>${s.room.description || ''}</p>` +
       `<div class="chips">` + (s.exits.length
         ? s.exits.map(e => `<span class="chip">${e.direction} → ${e.to || '?'}</span>`).join('')
         : '<span class="chip">(không)</span>') + `</div>`;
+
     document.getElementById('inventory').innerHTML =
-      `<h3>Túi đồ</h3><div class="chips">` + (s.inventory.length
+      `<div class="chips">` + (s.inventory.length
         ? s.inventory.map(i => `<span class="chip" data-item="${i.id}">${i.name}</span>`).join('')
         : '<span class="chip">(trống)</span>') + `</div>`;
+
     document.getElementById('quests').innerHTML =
-      `<h3>Quest</h3>` + (s.quests.length
+      (s.quests.length
         ? s.quests.map(q => {
             const cls = q.status === 'done' ? 'ok' : (q.status === 'failed' ? 'bad' : 'gold');
             return `<div class="quest-row"><span>${q.title || q.id}</span><span class="pill ${cls}">${q.status || ''} · ${q.stage}</span></div>`;
           }).join('')
         : '<p class="realm">(không)</p>');
+
     const npcRow = (n) => `<div class="npc-row">` +
       `<span class="npc-name">${n.name}</span>` +
       `<span class="npc-loc">${n.location}</span>` +
@@ -143,41 +154,15 @@
     const hereNpcs = (s.npcs || []).filter(n => n.here);
     const otherNpcs = (s.npcs || []).filter(n => !n.here);
     document.getElementById('npcs').innerHTML =
-      `<h3>Nhân vật</h3>` +
       (hereNpcs.length ? hereNpcs.map(npcRow).join('') : '<p class="realm">(không có NPC cùng phòng)</p>') +
       (otherNpcs.length ? `<details class="npc-more"><summary>NPC khác (${otherNpcs.length})</summary>${otherNpcs.map(npcRow).join('')}</details>` : '');
+
     aiBtn.textContent = 'AI local: ' + (s.ai_local_ready ? 'sẵn sàng' : 'không sẵn sàng');
     aiBtn.classList.toggle('ready', !!s.ai_local_ready);
     aiBtn.classList.toggle('bad', !s.ai_local_ready);
     aiLocalReady = !!s.ai_local_ready;
     fitLog();
   }
-
-  document.getElementById('input-form').addEventListener('submit', (e) => {
-    e.preventDefault();
-    send(cmdEl.value);
-    cmdEl.value = '';
-  });
-  aiBtn.addEventListener('click', () => {
-    if (!aiLocalReady) { document.getElementById('local-model-file').click(); }
-    else { send('ai status'); }
-  });
-  document.getElementById('local-model-file').addEventListener('change', uploadLocalModel);
-  document.getElementById('npcs').addEventListener('click', async (ev) => {
-    const talkBtn = ev.target.closest('[data-talk]');
-    const acceptBtn = ev.target.closest('[data-accept]');
-    try {
-      if (talkBtn) {
-        await talkNpc(talkBtn.dataset.talk);
-      } else if (acceptBtn) {
-        const r = await fetch('/game/api/quest/accept', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ quest_id: acceptBtn.dataset.accept }) });
-        let d = {}; try { d = await r.json(); } catch (e) {}
-        append(d.message || ('Lỗi ' + r.status));
-        refresh();
-      }
-    } catch (e) { append('Lỗi: ' + e); }
-  });
-  document.getElementById('narrative').addEventListener('click', () => send('narrative'));
 
   let attrPoints = 5;
   let origins = [];
@@ -189,11 +174,9 @@
       const data = await r.json();
       attrPoints = data.attribute_points || 5;
       origins = data.origins || [];
-      const sel = document.getElementById('char-select');
-      sel.innerHTML = data.characters.map(c =>
+      document.getElementById('char-select').innerHTML = data.characters.map(c =>
         `<option value="${c.id}" ${c.active ? 'selected' : ''}>${c.name}</option>`).join('');
-      const os = document.getElementById('c-origin');
-      os.innerHTML = origins.map(o => `<option value="${o.id}">${o.name}</option>`).join('');
+      document.getElementById('c-origin').innerHTML = origins.map(o => `<option value="${o.id}">${o.name}</option>`).join('');
       updatePoints();
     } catch (e) {}
   }
@@ -212,10 +195,7 @@
 
   async function submitChar() {
     const errEl = document.getElementById('c-error');
-    const showErr = (msg) => {
-      if (errEl) { errEl.textContent = msg; errEl.classList.remove('hidden'); }
-      append('Lỗi: ' + msg);
-    };
+    const showErr = (msg) => { if (errEl) { errEl.textContent = msg; errEl.classList.remove('hidden'); } append('Lỗi: ' + msg); };
     if (errEl) errEl.classList.add('hidden');
     const body = {
       name: document.getElementById('c-name').value,
@@ -230,18 +210,14 @@
     };
     try {
       const r = await fetch('/game/api/create', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify(body) });
-      let data = {};
-      try { data = await r.json(); } catch (e) { data = {}; }
+      let data = {}; try { data = await r.json(); } catch (e) {}
       if (!r.ok) { showErr(data.error || ('Lỗi ' + r.status)); return; }
       document.getElementById('char-modal').classList.add('hidden');
       await loadChars();
       refresh();
-      // Reconnect so the WS session puppets the new active character.
       if (ws) { try { ws.close(); } catch (e) {} }
       connect();
-    } catch (e) {
-      showErr('Lỗi kết nối: ' + e);
-    }
+    } catch (e) { showErr('Lỗi kết nối: ' + e); }
   }
 
   async function exportChar() {
@@ -251,11 +227,8 @@
       const blob = await r.blob();
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url;
-      a.download = 'thienha-character.json';
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
+      a.href = url; a.download = 'thienha-character.json';
+      document.body.appendChild(a); a.click(); a.remove();
       URL.revokeObjectURL(url);
       append('Đã xuất nhân vật.');
     } catch (e) { append('Lỗi: ' + e); }
@@ -268,14 +241,27 @@
     try {
       const text = await file.text();
       const r = await fetch('/game/api/import', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: text });
-      let data = {};
-      try { data = await r.json(); } catch (err) { data = {}; }
-      if (!r.ok) { append('Lỗi: ' + (data.error || ('Lỗi ' + r.status))); return; }
+      let data = {}; try { data = await r.json(); } catch (err) {}
+      if (!r.ok) { append('Lỗi: ' + (data.error || r.status)); return; }
       append('Đã nhập nhân vật: ' + (data.name || ''));
-      await loadChars();
-      refresh();
-      if (ws) { try { ws.close(); } catch (err) {} }
-      connect();
+      await loadChars(); refresh();
+      if (ws) { try { ws.close(); } catch (err) {} } connect();
+    } catch (err) { append('Lỗi: ' + err); }
+  }
+
+  async function uploadLocalModel(e) {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    append('Đang tải model ' + file.name + '…');
+    const fd = new FormData();
+    fd.append('file', file);
+    try {
+      const r = await fetch('/game/api/ai/local_model', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: fd });
+      let data = {}; try { data = await r.json(); } catch (err) {}
+      if (!r.ok) { append('Lỗi: ' + (data.error || r.status)); return; }
+      append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : 'sẽ chạy khi mở launcher.'));
+      setTimeout(refresh, 1500);
     } catch (err) { append('Lỗi: ' + err); }
   }
 
@@ -315,8 +301,7 @@
     const err = document.getElementById('ai-error');
     if (err) err.classList.add('hidden');
     try {
-      const r = await fetch('/game/api/ai/config', { credentials: 'include' });
-      const cfg = await r.json();
+      const cfg = await fetch('/game/api/ai/config', { credentials: 'include' }).then(r => r.json());
       fillSelect(document.getElementById('ai-provider'), cfg.providers || [], cfg.provider);
       document.getElementById('ai-mode').value = cfg.mode || 'local';
       document.getElementById('ai-base-url').value = cfg.base_url || '';
@@ -350,24 +335,6 @@
     } catch (e) { if (err) { err.textContent = 'Lỗi: ' + e; err.classList.remove('hidden'); } }
   }
 
-  async function uploadLocalModel(e) {
-    const file = e.target.files && e.target.files[0];
-    e.target.value = '';
-    if (!file) return;
-    append('Đang tải model ' + file.name + '…');
-    const fd = new FormData();
-    fd.append('file', file);
-    try {
-      const r = await fetch('/game/api/ai/local_model', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: fd });
-      let data = {}; try { data = await r.json(); } catch (err) {}
-      if (!r.ok) { append('Lỗi: ' + (data.error || r.status)); return; }
-      append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : 'sẽ chạy khi mở launcher.'));
-      setTimeout(refresh, 1500);
-    } catch (err) { append('Lỗi: ' + err); }
-  }
-
-  let currentItem = null;
-
   function showTopicButtons(npcId, topics) {
     const div = document.createElement('div');
     div.className = 'line';
@@ -380,6 +347,7 @@
     });
     logEl.appendChild(div);
     logEl.scrollTop = logEl.scrollHeight;
+    fitLog();
   }
 
   async function talkNpc(npcId, text) {
@@ -503,7 +471,7 @@
     try {
       const d = await fetch('/game/api/events', { credentials:'include' }).then(r => r.json());
       const evs = (d.events || []).slice(-8).reverse();
-      document.getElementById('events').innerHTML = '<h3>Sự kiện</h3>' +
+      document.getElementById('events').innerHTML =
         (evs.length ? evs.map(e => `<div class="line">「${e.title || ''}」${e.message || ''}</div>`).join('') : '<p class="realm">(chưa có)</p>') +
         '<button class="btn tiny" id="story-ai">Sự kiện AI</button>';
     } catch (e) {}
@@ -522,24 +490,30 @@
   document.getElementById('cmd-list').innerHTML = COMMANDS.map(c => `<option value="${c}">`).join('');
   let cmdHistory = [];
   try { cmdHistory = JSON.parse(localStorage.getItem('cmd-history') || '[]'); } catch (e) { cmdHistory = []; }
+
+  document.getElementById('input-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const v = cmdEl.value.trim();
+    if (v) { cmdHistory.push(v); if (cmdHistory.length > 50) cmdHistory.shift(); localStorage.setItem('cmd-history', JSON.stringify(cmdHistory)); }
+    send(cmdEl.value);
+    cmdEl.value = '';
+  });
   cmdEl.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowUp') { e.preventDefault(); if (cmdHistory.length) { cmdEl.value = cmdHistory[cmdHistory.length - 1]; } }
+    if (e.key === 'ArrowUp') { e.preventDefault(); if (cmdHistory.length) cmdEl.value = cmdHistory[cmdHistory.length - 1]; }
     else if (e.key === 'ArrowDown') { e.preventDefault(); cmdEl.value = ''; }
   });
 
+  document.getElementById('narrative').addEventListener('click', () => send('narrative'));
+  aiBtn.addEventListener('click', () => {
+    if (!aiLocalReady) document.getElementById('local-model-file').click();
+    else send('ai status');
+  });
+  document.getElementById('local-model-file').addEventListener('change', uploadLocalModel);
   document.getElementById('new-char').addEventListener('click', openCharModal);
   document.getElementById('export-char').addEventListener('click', exportChar);
   document.getElementById('import-char').addEventListener('click', () => document.getElementById('import-file').click());
   document.getElementById('import-file').addEventListener('change', importChar);
-  document.getElementById('ai-config').addEventListener('click', openAiConfig);
-  document.getElementById('ai-cancel').addEventListener('click', () => document.getElementById('ai-modal').classList.add('hidden'));
-  document.getElementById('ai-save').addEventListener('click', saveAiConfig);
-  document.getElementById('ai-provider').addEventListener('change', onAiProviderChange);
-  document.getElementById('ai-mode').addEventListener('change', onAiProviderChange);
-  document.getElementById('ai-key').addEventListener('input', scheduleAiModels);
-  document.getElementById('ai-base-url').addEventListener('input', scheduleAiModels);
-  document.getElementById('c-cancel').addEventListener('click', () => document.getElementById('char-modal').classList.add('hidden'));
-  document.getElementById('c-submit').addEventListener('click', submitChar);
+
   ['atk','def','spd','int','ldr'].forEach(id => document.getElementById('c-'+id).addEventListener('input', updatePoints));
   document.querySelectorAll('.stepper button[data-step]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -551,11 +525,13 @@
       input.dispatchEvent(new Event('input', { bubbles: true }));
     });
   });
+  document.getElementById('c-cancel').addEventListener('click', () => document.getElementById('char-modal').classList.add('hidden'));
+  document.getElementById('c-submit').addEventListener('click', submitChar);
+
   document.getElementById('char-select').addEventListener('change', async (e) => {
-    await fetch('/game/api/activate', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({char_id: parseInt(e.target.value)}) });
+    await fetch('/game/api/activate', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ char_id: parseInt(e.target.value) }) });
     refresh();
-    if (ws) { try { ws.close(); } catch (err) {} }
-    connect();
+    if (ws) { try { ws.close(); } catch (err) {} } connect();
   });
 
   document.getElementById('inventory').addEventListener('click', (e) => {
@@ -566,9 +542,25 @@
     document.getElementById(id).addEventListener('click', () => doItem(id.replace('item-', '')));
   });
   document.getElementById('item-close').addEventListener('click', () => document.getElementById('item-modal').classList.add('hidden'));
+
+  document.getElementById('npcs').addEventListener('click', async (ev) => {
+    const talkBtn = ev.target.closest('[data-talk]');
+    const acceptBtn = ev.target.closest('[data-accept]');
+    try {
+      if (talkBtn) await talkNpc(talkBtn.dataset.talk);
+      else if (acceptBtn) {
+        const r = await fetch('/game/api/quest/accept', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ quest_id: acceptBtn.dataset.accept }) });
+        let d = {}; try { d = await r.json(); } catch (e) {}
+        append(d.message || ('Lỗi ' + r.status));
+        refresh();
+      }
+    } catch (e) { append('Lỗi: ' + e); }
+  });
+
   document.getElementById('open-map').addEventListener('click', openMap);
   document.getElementById('map-close').addEventListener('click', () => document.getElementById('map-modal').classList.add('hidden'));
   document.getElementById('map-list').addEventListener('click', (e) => { const b = e.target.closest('[data-room]'); if (b && !b.disabled) travelTo(b.dataset.room); });
+
   document.getElementById('open-slots').addEventListener('click', openSlots);
   document.getElementById('slots-close').addEventListener('click', () => document.getElementById('slots-modal').classList.add('hidden'));
   document.getElementById('slot-save').addEventListener('click', saveSlot);
@@ -579,26 +571,20 @@
     if (r) restoreSlot(r.dataset.restore);
     else if (d) deleteSlot(d.dataset.slotdel);
   });
-  document.getElementById('events').addEventListener('click', (e) => { if (e.target.closest('#story-ai')) storyAI(); });
-  document.getElementById('input-form').addEventListener('submit', () => {
-    const v = cmdEl.value.trim();
-    if (v) { cmdHistory.push(v); if (cmdHistory.length > 50) cmdHistory.shift(); localStorage.setItem('cmd-history', JSON.stringify(cmdHistory)); }
-  });
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 
-  function fitLog() {
-    const log = document.getElementById('story-log');
-    if (!log) return;
-    const story = log.closest('.story');
-    if (!story) return;
-    const title = story.querySelector('.panel-title');
-    const input = story.querySelector('.input');
-    const h = story.clientHeight - (title ? title.offsetHeight : 0) - (input ? input.offsetHeight : 0) - 22;
-    log.style.minHeight = Math.max(140, h) + 'px';
-    log.style.height = Math.max(140, h) + 'px';
-  }
+  document.getElementById('ai-config').addEventListener('click', openAiConfig);
+  document.getElementById('ai-cancel').addEventListener('click', () => document.getElementById('ai-modal').classList.add('hidden'));
+  document.getElementById('ai-save').addEventListener('click', saveAiConfig);
+  document.getElementById('ai-provider').addEventListener('change', onAiProviderChange);
+  document.getElementById('ai-mode').addEventListener('change', onAiProviderChange);
+  document.getElementById('ai-key').addEventListener('input', scheduleAiModels);
+  document.getElementById('ai-base-url').addEventListener('input', scheduleAiModels);
+
+  document.getElementById('events').addEventListener('click', (e) => { if (e.target.closest('#story-ai')) storyAI(); });
+
   window.addEventListener('resize', fitLog);
   setTimeout(fitLog, 60);
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 
   connect();
   loadChars();

@@ -935,7 +935,7 @@ def story_director(request):
 # ----------------------------------------------------------------------
 
 _SW_JS = """
-const CACHE = 'thienha-v1';
+const CACHE = 'thienha-v2';
 const SHELL = ['/game/', '/static/game/style.css', '/static/game/app.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
