@@ -22,6 +22,20 @@ from typeclasses.worldstate import get_world_state
 GUEST_BACKEND = "evennia.web.utils.backends.CaseInsensitiveModelBackend"
 
 
+def _plain(obj):
+    """Recursively convert Evennia SaverList/SaverDict to plain list/dict."""
+    if isinstance(obj, dict):
+        return {k: _plain(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [_plain(v) for v in obj]
+    cls = obj.__class__.__name__
+    if cls == "_SaverDict":
+        return {k: _plain(v) for k, v in obj.items()}
+    if cls == "_SaverList":
+        return [_plain(v) for v in obj]
+    return obj
+
+
 def _ensure_puppet_lock(char, account):
     """Grant the account permission to puppet its character."""
     try:
@@ -332,19 +346,21 @@ def _clamp_int(value, low=0, high=99999):
 
 
 def _char_to_dict(char):
-    return {
-        "name": char.name,
-        "realm": char.realm,
-        "exp": char.exp,
-        "gold": char.gold,
-        "stats": dict(char.stats),
-        "inventory": list(char.inventory),
-        "equipment": dict(char.equipment),
-        "traits": list(char.db.traits or []),
-        "quests": dict(char.db.quests or {}),
-        "flags": dict(char.db.flags or {}),
-        "location": char.location.key if char.location else None,
-    }
+    return _plain(
+        {
+            "name": char.name,
+            "realm": char.realm,
+            "exp": char.exp,
+            "gold": char.gold,
+            "stats": dict(char.stats),
+            "inventory": list(char.inventory),
+            "equipment": dict(char.equipment),
+            "traits": list(char.db.traits or []),
+            "quests": dict(char.db.quests or {}),
+            "flags": dict(char.db.flags or {}),
+            "location": char.location.key if char.location else None,
+        }
+    )
 
 
 @login_required
@@ -603,8 +619,8 @@ def talk(request):
             "ok": True,
             "reply": reply,
             "offers": offers,
-            "topics": (npc.db.dialogue or {}).get("topics", []),
-            "relationship": npc.db.relationship or {},
+            "topics": [dict(t) for t in ((npc.db.dialogue or {}).get("topics") or [])],
+            "relationship": dict(npc.db.relationship or {}),
         }
     )
 
@@ -906,8 +922,8 @@ def events(request):
     state = get_world_state()
     return JsonResponse(
         {
-            "timeline": game_data.timeline()[-20:],
-            "events": (state.db.events if state else [])[-20:],
+            "timeline": _plain(game_data.timeline()[-20:]),
+            "events": _plain((state.db.events if state else [])[-20:]),
         }
     )
 
