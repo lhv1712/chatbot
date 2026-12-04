@@ -18,6 +18,19 @@ QUEST_SYS = (
     "Không thêm khóa khác."
 )
 
+EVENT_SYS = (
+    "Bạn là người dẫn chuyện. Sinh một sự kiện thế giới ngắn dựa trên bối cảnh. "
+    "Chỉ trả về JSON {\"title\":\"...\",\"message\":\"...\"}."
+)
+
+
+def event_prompt(char, context):
+    return (
+        f"Người chơi {char.name} (realm {char.realm}) đang ở "
+        f"{char.location.key if char.location else '?'}.\nContext:\n{context}\n"
+        "Hãy tạo một sự kiện mới (title + message) phù hợp bối cảnh."
+    )
+
 
 def dialogue_prompt(char, npc, text, context, memory):
     return (

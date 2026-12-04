@@ -102,6 +102,23 @@ def generate_narrative(char):
         return fallback.narrative(char)
 
 
+def generate_event(char):
+    context = _context(char.location.key if char.location else "")
+    if not is_enabled():
+        return {"title": "Sự kiện", "message": fallback.narrative(char)}
+    try:
+        raw = get_client().complete(
+            prompts.EVENT_SYS, prompts.event_prompt(char, context), max_tokens=400
+        )
+        data = validate.extract_json(raw) or {}
+        return {
+            "title": data.get("title") or "Sự kiện",
+            "message": data.get("message") or fallback.narrative(char),
+        }
+    except Exception:
+        return {"title": "Sự kiện", "message": fallback.narrative(char)}
+
+
 def propose_quest(char):
     if not is_enabled():
         return None

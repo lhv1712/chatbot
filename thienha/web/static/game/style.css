@@ -213,6 +213,13 @@ body {
   color: var(--fg);
   font-size: 12px;
 }
+.chip[data-item] { cursor: pointer; }
+.chip[data-item]:hover { border-color: var(--gold); color: var(--gold-bright); }
+.map-list { display: flex; flex-direction: column; gap: 6px; max-height: 50vh; overflow: auto; }
+.map-region { color: var(--gold); font-family: var(--font-serif); margin-top: 8px; font-size: 13px; }
+.slot-row { display: flex; gap: 6px; align-items: center; padding: 6px 0; border-bottom: 1px solid rgba(255, 255, 255, .04); }
+.slot-row span { flex: 1; font-size: 13px; }
+#events .line { font-size: 12px; }
 
 .quest-row {
   display: flex;

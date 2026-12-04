@@ -5,7 +5,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thiên Hạ Kiêu Hùng</title>
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=13">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=14">
 </head>
 <body>
   <header class="topbar">
@@ -24,6 +26,8 @@
       <span id="conn" class="badge">Đang kết nối…</span>
       <button id="ai-toggle" class="btn">AI: ?</button>
       <button id="ai-config" class="btn">Cấu hình AI API</button>
+      <button id="open-map" class="btn">Bản đồ</button>
+      <button id="open-slots" class="btn">Lưu</button>
       <button id="narrative" class="btn">Mô tả</button>
     </div>
   </header>
@@ -70,12 +74,50 @@
     </div>
   </div>
 
+  <div id="item-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><h3 id="item-title">Item</h3></div>
+      <p id="item-desc" class="realm"></p>
+      <p id="item-stats" class="realm"></p>
+      <p id="item-price" class="realm"></p>
+      <div class="modal-actions">
+        <button id="item-equip" class="btn" type="button">Trang bị</button>
+        <button id="item-use" class="btn" type="button">Dùng</button>
+        <button id="item-sell" class="btn" type="button">Bán</button>
+        <button id="item-drop" class="btn" type="button">Bỏ</button>
+        <button id="item-close" class="btn" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="map-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><h3>Bản đồ</h3></div>
+      <div id="map-list" class="map-list"></div>
+      <div class="modal-actions"><button id="map-close" class="btn" type="button">Đóng</button></div>
+    </div>
+  </div>
+
+  <div id="slots-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><h3>Lưu / Nhân vật</h3></div>
+      <label class="field">Tên slot <input id="slot-name" placeholder="slot-1"></label>
+      <div id="slot-list" class="slot-list"></div>
+      <div class="modal-actions">
+        <button id="slot-save" class="btn primary" type="button">Lưu</button>
+        <button id="char-delete" class="btn" type="button">Xóa nhân vật</button>
+        <button id="slots-close" class="btn" type="button">Đóng</button>
+      </div>
+    </div>
+  </div>
+
   <main class="layout">
     <section class="story panel">
       <div class="panel-title">Ký sự</div>
       <div id="story-log" class="log" aria-live="polite"></div>
       <form id="input-form" class="input">
-        <input id="command" autocomplete="off" placeholder="Nhập lệnh (look, go north, talk …)">
+        <input id="command" autocomplete="off" list="cmd-list" placeholder="Nhập lệnh (look, go north, talk …)">
+        <datalist id="cmd-list"></datalist>
         <button class="btn primary">Gửi</button>
       </form>
     </section>
@@ -86,6 +128,7 @@
       <section class="panel" id="map"></section>
       <section class="panel" id="inventory"></section>
       <section class="panel" id="quests"></section>
+      <section class="panel" id="events"></section>
     </aside>
   </main>
 
@@ -93,6 +136,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=13"></script>
+  <script src="{% static 'game/app.js' %}?v=14"></script>
 </body>
 </html>

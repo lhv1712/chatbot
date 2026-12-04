@@ -362,6 +362,23 @@ class CmdWorldAdvance(Command):
         events.append({"day": state.db.day, "type": "time", "message": f"advance {n}"})
         state.db.events = events
         self.caller.msg(f"Đã tăng {n} ngày. Ngày hiện tại: {state.db.day}")
+        try:
+            from ai import gateway
+
+            ev = gateway.generate_event(self.caller)
+            evs = list(state.db.events or [])
+            evs.append(
+                {
+                    "day": state.db.day,
+                    "type": "story",
+                    "message": ev.get("message", ""),
+                    "title": ev.get("title", ""),
+                }
+            )
+            state.db.events = evs
+            self.caller.msg(f"Sự kiện: {ev.get('title', '')} — {ev.get('message', '')}")
+        except Exception:
+            pass
 
 
 class CmdWorldLog(Command):

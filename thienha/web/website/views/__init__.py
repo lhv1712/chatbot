@@ -99,7 +99,7 @@ def game_state(request):
         return JsonResponse({"error": "no character"}, status=400)
 
     world_map = {loc["id"]: loc.get("name") for loc in game_data.world().get("locations", [])}
-    item_map = {it["id"]: it.get("name") for it in game_data.items()}
+    item_map = {it["id"]: it for it in game_data.items()}
     quest_map = {q["id"]: q.get("title") for q in game_data.quests()}
     from ai.client import AIClient
 
@@ -168,7 +168,17 @@ def game_state(request):
                 "region_id": (char.location.db.region_id if char.location else None),
             },
             "exits": exits,
-            "inventory": [item_map.get(i, i) for i in char.inventory],
+            "inventory": [
+                {
+                    "id": i,
+                    "name": (item_map.get(i) or {}).get("name", i),
+                    "type": (item_map.get(i) or {}).get("type"),
+                    "stats": (item_map.get(i) or {}).get("stats") or {},
+                    "price": (item_map.get(i) or {}).get("price") or 0,
+                    "description": (item_map.get(i) or {}).get("description") or "",
+                }
+                for i in char.inventory
+            ],
             "quests": quests,
             "npcs": npcs,
             "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
@@ -587,7 +597,15 @@ def talk(request):
         q = Quest.objects.filter(db_key=qid).first()
         if q and q.is_available(char):
             offers.append({"id": qid, "title": qmap.get(qid, qid)})
-    return JsonResponse({"ok": True, "reply": reply, "offers": offers})
+    return JsonResponse(
+        {
+            "ok": True,
+            "reply": reply,
+            "offers": offers,
+            "topics": (npc.db.dialogue or {}).get("topics", []),
+            "relationship": npc.db.relationship or {},
+        }
+    )
 
 
 @login_required
@@ -603,3 +621,354 @@ def quest_accept(request):
         return JsonResponse({"error": "quest_id không hợp lệ."}, status=400)
     ok, msg = char.accept_quest(qid)
     return JsonResponse({"ok": ok, "message": msg}, status=200 if ok else 400)
+
+
+# ----------------------------------------------------------------------
+# Inventory interaction
+# ----------------------------------------------------------------------
+
+
+@login_required
+def item_action(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    try:
+        data = json.loads(request.body or "{}")
+        item_id = str(data.get("item_id"))
+        action = str(data.get("action"))
+    except Exception:
+        return JsonResponse({"error": "dữ liệu không hợp lệ."}, status=400)
+    if item_id not in char.inventory:
+        return JsonResponse({"error": "Không có item trong túi."}, status=400)
+
+    item = Item.objects.filter(db_key=item_id).first()
+    if action == "equip":
+        ok = char.equip(item_id)
+        msg = "Đã trang bị." if ok else "Không thể trang bị."
+    elif action == "unequip":
+        ok = char.unequip(item.db.item_type if item else "")
+        msg = "Đã gỡ." if ok else "Slot không hợp lệ."
+    elif action == "use":
+        stats = (item.db.item_stats if item else {}) or {}
+        if "hp" in stats:
+            cur = dict(char.stats)
+            cur["hp"] = min(cur.get("max_hp", cur.get("hp", 100)), cur.get("hp", 0) + int(stats["hp"]))
+            char.db.stats = cur
+            char.remove_item(item_id)
+            ok, msg = True, "Đã dùng item."
+        else:
+            ok, msg = False, "Item này không dùng được."
+    elif action == "sell":
+        price = int(((item.db.price if item else 0) or 0) * 0.6)
+        char.remove_item(item_id)
+        char.db.gold = char.gold + price
+        ok, msg = True, f"Đã bán được {price} vàng."
+    elif action == "drop":
+        char.remove_item(item_id)
+        ok, msg = True, "Đã bỏ item."
+    else:
+        ok, msg = False, "Hành động không hợp lệ."
+    return JsonResponse({"ok": ok, "message": msg}, status=200 if ok else 400)
+
+
+# ----------------------------------------------------------------------
+# Map & travel
+# ----------------------------------------------------------------------
+
+
+@login_required
+def api_map(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    wmap = {loc["id"]: loc for loc in game_data.world().get("locations", [])}
+    rooms = [{"key": k, "name": v.get("name", k), "region": v.get("region_id", "")} for k, v in wmap.items()]
+    exits = []
+    if char.location:
+        from evennia.objects.models import ObjectDB
+
+        for e in Exit.objects.filter(db_location=char.location):
+            dest = ObjectDB.objects.filter(id=e.db_destination_id).first() if e.db_destination_id else None
+            exits.append(
+                {
+                    "direction": e.key,
+                    "to_key": dest.key if dest else None,
+                    "to_name": (wmap.get(dest.key, {}).get("name") or dest.name) if dest else None,
+                }
+            )
+    cur = wmap.get(char.location.key, {}) if char.location else {}
+    return JsonResponse(
+        {
+            "current": {"key": char.location.key if char.location else None, "name": cur.get("name"), "region": cur.get("region_id")},
+            "rooms": rooms,
+            "exits": exits,
+        }
+    )
+
+
+@login_required
+def travel(request):
+    import time
+
+    account = request.user
+    char = _active_char(account)
+    if not char or not char.location:
+        return JsonResponse({"error": "no character"}, status=400)
+    try:
+        data = json.loads(request.body or "{}")
+        target_key = data.get("room_key")
+        direction = data.get("direction")
+    except Exception:
+        return JsonResponse({"error": "dữ liệu không hợp lệ."}, status=400)
+
+    from evennia.objects.models import ObjectDB
+
+    start = char.location
+    if direction:
+        e = Exit.objects.filter(db_location=start, db_key=direction).first()
+        target = ObjectDB.objects.filter(id=e.db_destination_id).first() if e and e.db_destination_id else None
+    else:
+        target = Room.objects.filter(db_key=target_key).first()
+    if not target:
+        return JsonResponse({"error": "Không tìm thấy đích."}, status=404)
+    if target == start:
+        return JsonResponse({"ok": True, "path": []})
+
+    # BFS over exits
+    from collections import deque
+
+    q = deque([start])
+    prev = {start.id: None}
+    while q:
+        room = q.popleft()
+        if room.id == target.id:
+            break
+        for e in Exit.objects.filter(db_location=room):
+            if not e.db_destination_id:
+                continue
+            nxt = ObjectDB.objects.filter(id=e.db_destination_id).first()
+            if nxt and nxt.id not in prev:
+                prev[nxt.id] = room.id
+                q.append(nxt)
+    if target.id not in prev:
+        return JsonResponse({"error": "Không có đường tới đó."}, status=400)
+
+    path = []
+    cur = target.id
+    while cur is not None:
+        path.append(ObjectDB.objects.get(id=cur))
+        cur = prev[cur]
+    path.reverse()
+
+    names = []
+    for dest in path[1:]:
+        char.move_to(dest)
+        names.append(dest.key)
+        time.sleep(0.25)
+    return JsonResponse({"ok": True, "path": names})
+
+
+# ----------------------------------------------------------------------
+# Save slots + delete
+# ----------------------------------------------------------------------
+
+
+def _saves_dir(account):
+    from pathlib import Path
+
+    d = Path(__file__).resolve().parents[3] / "data" / "saves" / str(account.id)
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+@login_required
+def slots(request):
+    account = request.user
+    out = []
+    for f in _saves_dir(account).glob("*.json"):
+        try:
+            with open(f, encoding="utf-8") as fh:
+                meta = json.load(fh)
+            out.append({"name": f.stem, "created_at": meta.get("created_at"), "char_name": meta.get("character", {}).get("name")})
+        except Exception:
+            continue
+    return JsonResponse({"slots": out})
+
+
+@login_required
+def slot_save(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    try:
+        name = str(json.loads(request.body or "{}").get("name") or "").strip()
+    except Exception:
+        name = ""
+    if not name:
+        return JsonResponse({"error": "Tên slot không hợp lệ."}, status=400)
+    from datetime import datetime, timezone
+
+    payload = {"created_at": datetime.now(timezone.utc).isoformat(), "character": _char_to_dict(char)}
+    with open(_saves_dir(account) / f"{name}.json", "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    return JsonResponse({"ok": True, "name": name})
+
+
+@login_required
+def slot_restore(request):
+    account = request.user
+    try:
+        name = str(json.loads(request.body or "{}").get("name") or "").strip()
+    except Exception:
+        name = ""
+    f = _saves_dir(account) / f"{name}.json"
+    if not f.exists():
+        return JsonResponse({"error": "Không có slot."}, status=404)
+    with open(f, encoding="utf-8") as fh:
+        data = json.load(fh).get("character") or {}
+    name = _unique_name(account, data.get("name") or "NhanVat")
+    start = Room.objects.filter(db_key="duong-phu").first()
+    char = Character.objects.create(db_key=name, db_typeclass_path="typeclasses.characters.Character", db_location=start, db_home=start)
+    char.account = account
+    _ensure_puppet_lock(char, account)
+    char.db.stats = data.get("stats") or char.db.stats
+    char.db.realm = data.get("realm") or "realm-1"
+    char.db.exp = int(data.get("exp") or 0)
+    char.db.gold = int(data.get("gold") or 0)
+    char.db.inventory = data.get("inventory") or []
+    char.db.equipment = data.get("equipment") or {"weapon": None, "armor": None}
+    char.db.traits = data.get("traits") or []
+    char.db.quests = data.get("quests") or {}
+    char.db.flags = data.get("flags") or {}
+    char.save()
+    account.db.active_char_id = char.id
+    account.db._last_puppet = char
+    account.save()
+    return JsonResponse({"ok": True, "char_id": char.id, "name": name})
+
+
+def _unique_name(account, base):
+    name = base
+    if Character.objects.filter(db_account=account, db_key__iexact=name).exists():
+        name = f"{base} (restored)"
+        n = 2
+        while Character.objects.filter(db_account=account, db_key__iexact=name).exists():
+            name = f"{base} (restored {n})"
+            n += 1
+    return name
+
+
+@login_required
+def slot_delete(request):
+    account = request.user
+    try:
+        name = str(json.loads(request.body or "{}").get("name") or "").strip()
+    except Exception:
+        name = ""
+    f = _saves_dir(account) / f"{name}.json"
+    if f.exists():
+        f.unlink()
+    return JsonResponse({"ok": True})
+
+
+@login_required
+def char_delete(request):
+    account = request.user
+    try:
+        char_id = int(json.loads(request.body or "{}").get("char_id"))
+    except Exception:
+        return JsonResponse({"error": "char_id không hợp lệ."}, status=400)
+    char = Character.objects.filter(id=char_id, db_account=account).first()
+    if not char:
+        return JsonResponse({"error": "Không có nhân vật."}, status=404)
+    if account.db.active_char_id == char.id:
+        account.db.active_char_id = None
+        account.db._last_puppet = None
+        account.save()
+    char.delete()
+    return JsonResponse({"ok": True})
+
+
+# ----------------------------------------------------------------------
+# World events + AI story director
+# ----------------------------------------------------------------------
+
+
+@login_required
+def events(request):
+    from typeclasses.worldstate import get_world_state
+
+    state = get_world_state()
+    return JsonResponse(
+        {
+            "timeline": game_data.timeline()[-20:],
+            "events": (state.db.events if state else [])[-20:],
+        }
+    )
+
+
+@login_required
+def story_director(request):
+    from ai import gateway
+    from typeclasses.worldstate import get_world_state
+
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    ev = gateway.generate_event(char)
+    state = get_world_state()
+    if state:
+        events = list(state.db.events or [])
+        events.append({"day": state.db.day, "type": "story", "message": ev.get("message", ""), "title": ev.get("title", "")})
+        state.db.events = events
+    return JsonResponse({"ok": True, "event": ev})
+
+
+# ----------------------------------------------------------------------
+# PWA
+# ----------------------------------------------------------------------
+
+_SW_JS = """
+const CACHE = 'thienha-v1';
+const SHELL = ['/game/', '/static/game/style.css', '/static/game/app.js'];
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', e => {
+  const url = new URL(e.request.url);
+  if (url.pathname.startsWith('/game/api/')) return;
+  e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(resp => {
+    const copy = resp.clone();
+    caches.open(CACHE).then(c => c.put(e.request, copy));
+    return resp;
+  }).catch(() => caches.match('/game/'))));
+});
+"""
+
+
+def service_worker(request):
+    from django.http import HttpResponse
+
+    return HttpResponse(_SW_JS, content_type="application/javascript")
+
+
+def app_manifest(request):
+    return JsonResponse(
+        {
+            "name": "Thiên Hạ Kiêu Hùng",
+            "short_name": "THKH",
+            "start_url": "/game/",
+            "display": "standalone",
+            "background_color": "#0b0d12",
+            "theme_color": "#0b0d12",
+            "icons": [{"src": "/static/game/icon.svg", "sizes": "any", "type": "image/svg+xml"}],
+        }
+    )
