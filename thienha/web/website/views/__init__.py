@@ -569,17 +569,19 @@ def ai_local_model(request):
             out.write(chunk)
 
     cfg = lcfg.load()
+    cfg["model"] = str(dest)
     cfg["model_path"] = str(dest)
     lcfg.save(cfg)
 
     started = False
+    error = None
     try:
         lproc.start_llama(cfg)
         started = True
-    except Exception:
-        started = False
+    except Exception as e:
+        error = str(e)
 
-    return JsonResponse({"ok": True, "path": str(dest), "started": started})
+    return JsonResponse({"ok": True, "path": str(dest), "started": started, "error": error})
 
 
 @login_required

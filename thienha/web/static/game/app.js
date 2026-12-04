@@ -314,7 +314,7 @@
       const r = await fetch('/game/api/ai/local_model', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: fd });
       let data = {}; try { data = await r.json(); } catch (err) {}
       if (!r.ok) { append('Lỗi: ' + (data.error || r.status)); return; }
-      append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : 'sẽ chạy khi mở launcher.'));
+      append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : ('chưa chạy: ' + (data.error || 'mở launcher'))));
       setTimeout(refresh, 1500);
     } catch (err) { append('Lỗi: ' + err); }
   }
@@ -541,6 +541,7 @@
   }
 
   const COMMANDS = ['look','status','inventory','map','quest','quest accept','quest abandon','equip','unequip','use','sell','buy','attack','skill','talk','narrative','ai','world time','world advance','world log','help'];
+  const CMD_WORDS = new Set(['look','l','status','inventory','inv','map','quest','equip','unequip','use','sell','buy','attack','skill','talk','narrative','ai','world','help','go','north','south','east','west','northeast','northwest','southeast','southwest','n','s','e','w','ne','nw','se','sw']);
   document.getElementById('cmd-list').innerHTML = COMMANDS.map(c => `<option value="${c}">`).join('');
   let cmdHistory = [];
   try { cmdHistory = JSON.parse(localStorage.getItem('cmd-history') || '[]'); } catch (e) { cmdHistory = []; }
@@ -548,8 +549,14 @@
   document.getElementById('input-form').addEventListener('submit', (e) => {
     e.preventDefault();
     const v = cmdEl.value.trim();
-    if (v) { cmdHistory.push(v); if (cmdHistory.length > 50) cmdHistory.shift(); localStorage.setItem('cmd-history', JSON.stringify(cmdHistory)); }
-    send(cmdEl.value);
+    if (v) {
+      cmdHistory.push(v);
+      if (cmdHistory.length > 50) cmdHistory.shift();
+      localStorage.setItem('cmd-history', JSON.stringify(cmdHistory));
+      const first = v.split(/\s+/)[0].toLowerCase();
+      if (CMD_WORDS.has(first)) send(v);
+      else send('ai ' + v);
+    }
     cmdEl.value = '';
   });
   cmdEl.addEventListener('keydown', (e) => {
