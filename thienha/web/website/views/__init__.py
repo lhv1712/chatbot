@@ -414,15 +414,17 @@ def game_import(request):
     if not isinstance(data, dict):
         return JsonResponse({"error": "Thiếu dữ liệu nhân vật."}, status=400)
 
-    name = str(data.get("name") or "").strip()
-    if not (2 <= len(name) <= 20):
+    name = str(data.get("name") or "").strip()[:20].strip()
+    if len(name) < 2:
         return JsonResponse({"error": "Tên phải 2–20 ký tự."}, status=400)
     base = name
     if Character.objects.filter(db_account=account, db_key__iexact=name).exists():
-        name = f"{base} (import)"
+        suffix = " (import)"
+        name = base[: 20 - len(suffix)] + suffix
         n = 2
         while Character.objects.filter(db_account=account, db_key__iexact=name).exists():
-            name = f"{base} ({n})"
+            suffix = f" ({n})"
+            name = base[: 20 - len(suffix)] + suffix
             n += 1
 
     realm_ids = {r["id"] for r in game_data.realms()}
@@ -911,12 +913,15 @@ def slot_restore(request):
 
 
 def _unique_name(account, base):
+    base = (base or "NhanVat")[:20].strip() or "NhanVat"
     name = base
     if Character.objects.filter(db_account=account, db_key__iexact=name).exists():
-        name = f"{base} (restored)"
+        suffix = " (restored)"
+        name = base[: 20 - len(suffix)] + suffix
         n = 2
         while Character.objects.filter(db_account=account, db_key__iexact=name).exists():
-            name = f"{base} (restored {n})"
+            suffix = f" (restored {n})"
+            name = base[: 20 - len(suffix)] + suffix
             n += 1
     return name
 
