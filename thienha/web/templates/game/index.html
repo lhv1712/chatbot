@@ -9,7 +9,7 @@
   <title>Thiên Hạ Kiêu Hùng</title>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#0b0d12">
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=18">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=19">
 </head>
 <body>
   <header class="topbar">
@@ -138,6 +138,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=18"></script>
+  <script src="{% static 'game/app.js' %}?v=19"></script>
 </body>
 </html>

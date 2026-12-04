@@ -150,6 +150,7 @@
     aiBtn.classList.toggle('ready', !!s.ai_local_ready);
     aiBtn.classList.toggle('bad', !s.ai_local_ready);
     aiLocalReady = !!s.ai_local_ready;
+    fitLog();
   }
 
   document.getElementById('input-form').addEventListener('submit', (e) => {
@@ -584,6 +585,20 @@
     if (v) { cmdHistory.push(v); if (cmdHistory.length > 50) cmdHistory.shift(); localStorage.setItem('cmd-history', JSON.stringify(cmdHistory)); }
   });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
+
+  function fitLog() {
+    const log = document.getElementById('story-log');
+    if (!log) return;
+    const story = log.closest('.story');
+    if (!story) return;
+    const title = story.querySelector('.panel-title');
+    const input = story.querySelector('.input');
+    const h = story.clientHeight - (title ? title.offsetHeight : 0) - (input ? input.offsetHeight : 0) - 22;
+    log.style.minHeight = Math.max(140, h) + 'px';
+    log.style.height = Math.max(140, h) + 'px';
+  }
+  window.addEventListener('resize', fitLog);
+  setTimeout(fitLog, 60);
 
   connect();
   loadChars();
