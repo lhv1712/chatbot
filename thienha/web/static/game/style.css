@@ -165,7 +165,7 @@ body {
 .log {
   flex: 1;
   overflow: auto;
-  white-space: pre-wrap;
+  white-space: normal;
   line-height: 1.6;
   padding-right: 6px;
 }
@@ -241,6 +241,9 @@ body {
 .npc-loc { color: var(--muted); font-size: 11px; }
 .btn.tiny { padding: 3px 8px; font-size: 11px; }
 .btn.tiny:disabled { opacity: .5; cursor: not-allowed; }
+.npc-more { margin-top: 8px; }
+.npc-more summary { cursor: pointer; color: var(--gold); font-size: 13px; padding: 4px 0; }
+.npc-more .npc-row { padding-left: 6px; }
 .pill {
   padding: 1px 8px;
   border-radius: 999px;

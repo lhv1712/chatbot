@@ -134,15 +134,18 @@
             return `<div class="quest-row"><span>${q.title || q.id}</span><span class="pill ${cls}">${q.status || ''} · ${q.stage}</span></div>`;
           }).join('')
         : '<p class="realm">(không)</p>');
+    const npcRow = (n) => `<div class="npc-row">` +
+      `<span class="npc-name">${n.name}</span>` +
+      `<span class="npc-loc">${n.location}</span>` +
+      `<button class="btn tiny" data-talk="${n.id}" ${n.here ? '' : 'disabled'} title="${n.here ? 'Nói chuyện' : 'Hãy tới ' + n.location}">Nói</button>` +
+      ((n.quests && n.quests.length) ? `<button class="btn tiny primary" data-accept="${n.quests[0].id}" title="${n.quests[0].title}">Nhận</button>` : '') +
+    `</div>`;
+    const hereNpcs = (s.npcs || []).filter(n => n.here);
+    const otherNpcs = (s.npcs || []).filter(n => !n.here);
     document.getElementById('npcs').innerHTML =
-      `<h3>Nhân vật</h3>` + (s.npcs && s.npcs.length
-        ? s.npcs.map(n => `<div class="npc-row">` +
-            `<span class="npc-name">${n.name}</span>` +
-            `<span class="npc-loc">${n.location}</span>` +
-            `<button class="btn tiny" data-talk="${n.id}" ${n.here ? '' : 'disabled'} title="${n.here ? 'Nói chuyện' : 'Hãy tới ' + n.location}">Nói</button>` +
-            ((n.quests && n.quests.length) ? `<button class="btn tiny primary" data-accept="${n.quests[0].id}" title="${n.quests[0].title}">Nhận</button>` : '') +
-          `</div>`).join('')
-        : '<p class="realm">(không)</p>');
+      `<h3>Nhân vật</h3>` +
+      (hereNpcs.length ? hereNpcs.map(npcRow).join('') : '<p class="realm">(không có NPC cùng phòng)</p>') +
+      (otherNpcs.length ? `<details class="npc-more"><summary>NPC khác (${otherNpcs.length})</summary>${otherNpcs.map(npcRow).join('')}</details>` : '');
     aiBtn.textContent = 'AI local: ' + (s.ai_local_ready ? 'sẵn sàng' : 'không sẵn sàng');
     aiBtn.classList.toggle('ready', !!s.ai_local_ready);
     aiBtn.classList.toggle('bad', !s.ai_local_ready);
