@@ -36,6 +36,21 @@ def _plain(obj):
     return obj
 
 
+def _has_model():
+    try:
+        import sys
+        from pathlib import Path
+
+        root = str(Path(__file__).resolve().parents[4])
+        if root not in sys.path:
+            sys.path.insert(0, root)
+        from launcher import paths
+
+        return paths.MODELS.exists() and any(paths.MODELS.glob("*.gguf"))
+    except Exception:
+        return False
+
+
 def _ensure_puppet_lock(char, account):
     """Grant the account permission to puppet its character."""
     try:
@@ -198,6 +213,7 @@ def game_state(request):
             "npcs": npcs,
             "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
             "ai_local_ready": bool(local_ready),
+            "ai_has_model": _has_model(),
         }
     )
 
@@ -582,6 +598,30 @@ def ai_local_model(request):
         error = str(e)
 
     return JsonResponse({"ok": True, "path": str(dest), "started": started, "error": error})
+
+
+@login_required
+def ai_start(request):
+    import sys
+    from pathlib import Path
+
+    root = str(Path(__file__).resolve().parents[4])
+    if root not in sys.path:
+        sys.path.insert(0, root)
+    from launcher import config as lcfg, process as lproc
+
+    cfg = lcfg.load()
+    model = cfg.get("model") or cfg.get("model_path") or ""
+    if not model:
+        return JsonResponse({"error": "Chưa có model"}, status=400)
+    started = False
+    error = None
+    try:
+        lproc.start_llama(cfg)
+        started = True
+    except Exception as e:
+        error = str(e)
+    return JsonResponse({"ok": True, "started": started, "error": error})
 
 
 @login_required

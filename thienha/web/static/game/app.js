@@ -6,6 +6,7 @@
   let ws = null;
   let retries = 0;
   let aiLocalReady = false;
+  let aiHasModel = false;
   let currentItem = null;
 
   const ATTR_LABELS = {
@@ -215,6 +216,7 @@
     aiBtn.classList.toggle('ready', !!s.ai_local_ready);
     aiBtn.classList.toggle('bad', !s.ai_local_ready);
     aiLocalReady = !!s.ai_local_ready;
+    aiHasModel = !!s.ai_has_model;
     fitLog();
   }
 
@@ -317,6 +319,17 @@
       append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : ('chưa chạy: ' + (data.error || 'mở launcher'))));
       setTimeout(refresh, 1500);
     } catch (err) { append('Lỗi: ' + err); }
+  }
+
+  async function startLlama() {
+    append('Đang khởi động llama…');
+    try {
+      const r = await fetch('/game/api/ai/start', { method:'POST', credentials:'include', headers:{'X-CSRFToken':csrfToken()}, body: '{}' });
+      let d = {}; try { d = await r.json(); } catch (e) {}
+      if (!r.ok) { append('Lỗi: ' + (d.error || r.status)); return; }
+      append(d.started ? 'Llama đã khởi động.' : ('Lỗi: ' + (d.error || 'không chạy được')));
+      setTimeout(refresh, 1500);
+    } catch (e) { append('Lỗi: ' + e); }
   }
 
   function fillSelect(sel, items, selected) {
@@ -566,8 +579,10 @@
 
   document.getElementById('narrative').addEventListener('click', () => send('narrative'));
   aiBtn.addEventListener('click', () => {
-    if (!aiLocalReady) document.getElementById('local-model-file').click();
-    else send('ai status');
+    if (!aiLocalReady) {
+      if (aiHasModel) startLlama();
+      else document.getElementById('local-model-file').click();
+    } else send('ai status');
   });
   document.getElementById('local-model-file').addEventListener('change', uploadLocalModel);
   document.getElementById('new-char').addEventListener('click', openCharModal);

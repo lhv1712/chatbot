@@ -5,13 +5,14 @@ from . import paths
 
 
 def start_llama(cfg):
-    if not paths.LLAMA.exists():
-        raise FileNotFoundError(paths.LLAMA)
-    model = cfg.get("model") or ""
+    llama = paths.LLAMA if paths.LLAMA.exists() else (paths.LLAMA_DIR / "llama-server.exe")
+    if not llama.exists():
+        raise FileNotFoundError(str(llama))
+    model = cfg.get("model") or cfg.get("model_path") or ""
     if not model or not paths.Path(model).exists():
         raise FileNotFoundError(model)
     args = [
-        str(paths.LLAMA),
+        str(llama),
         "-m",
         model,
         "--host",
@@ -30,7 +31,16 @@ def start_llama(cfg):
     lora = cfg.get("lora")
     if lora and paths.Path(lora).exists():
         args += ["--lora", lora]
-    return subprocess.Popen(args, cwd=str(paths.MODELS))
+    flags = 0
+    if hasattr(subprocess, "CREATE_NO_WINDOW"):
+        flags |= subprocess.CREATE_NO_WINDOW
+    try:
+        return subprocess.Popen(
+            args, cwd=str(paths.MODELS), creationflags=flags, start_new_session=True
+        )
+    except OSError:
+        # Some hosts (service/twistd) reject the extra flags.
+        return subprocess.Popen(args, cwd=str(paths.MODELS))
 
 
 def stop_llama(proc):
