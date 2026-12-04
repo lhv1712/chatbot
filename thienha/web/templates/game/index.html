@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thiên Hạ Kiêu Hùng</title>
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=12">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=13">
 </head>
 <body>
   <header class="topbar">
@@ -81,6 +81,7 @@
     </section>
 
     <aside class="side">
+      <section class="panel" id="npcs"></section>
       <section class="panel" id="status"></section>
       <section class="panel" id="map"></section>
       <section class="panel" id="inventory"></section>
@@ -92,6 +93,6 @@
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=12"></script>
+  <script src="{% static 'game/app.js' %}?v=13"></script>
 </body>
 </html>

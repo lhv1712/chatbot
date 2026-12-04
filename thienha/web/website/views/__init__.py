@@ -128,6 +128,29 @@ def game_state(request):
 
     stats = char.effective_stats()
     realm = char.realm_data()
+
+    from typeclasses.quests import Quest
+
+    npcs = []
+    for npc in [c for c in Character.objects.all() if c.db.is_npc]:
+        loc_key = npc.location.key if npc.location else None
+        here = bool(npc.db_location_id and char.db_location_id and npc.db_location_id == char.db_location_id)
+        offers = []
+        if here:
+            for qid in npc.db.quest_ids or []:
+                q = Quest.objects.filter(db_key=qid).first()
+                if q and q.is_available(char):
+                    offers.append({"id": qid, "title": quest_map.get(qid, qid)})
+        npcs.append(
+            {
+                "id": npc.id,
+                "name": npc.name,
+                "location": world_map.get(loc_key) or (npc.location.name if npc.location else "?"),
+                "here": here,
+                "quests": offers,
+            }
+        )
+
     return JsonResponse(
         {
             "char": {
@@ -147,6 +170,7 @@ def game_state(request):
             "exits": exits,
             "inventory": [item_map.get(i, i) for i in char.inventory],
             "quests": quests,
+            "npcs": npcs,
             "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
             "ai_local_ready": bool(local_ready),
         }
@@ -529,3 +553,53 @@ def ai_local_model(request):
         started = False
 
     return JsonResponse({"ok": True, "path": str(dest), "started": started})
+
+
+@login_required
+def talk(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    try:
+        data = json.loads(request.body or "{}")
+        npc_id = int(data.get("npc_id"))
+    except Exception:
+        return JsonResponse({"error": "npc_id không hợp lệ."}, status=400)
+    npc = Character.objects.filter(id=npc_id).first()
+    if not npc or not npc.db.is_npc:
+        return JsonResponse({"error": "Không có NPC."}, status=404)
+    if not char.db_location_id or npc.db_location_id != char.db_location_id:
+        loc = npc.location.name if npc.location else "?"
+        return JsonResponse({"error": f"NPC ở {loc}. Hãy tới đó để nói chuyện."}, status=400)
+
+    char.progress_quest("talk", npc.id)
+    from ai import gateway
+
+    text = data.get("text") or (npc.db.dialogue or {}).get("greeting", "...")
+    reply = gateway.generate_dialogue(char, npc, text)
+
+    from typeclasses.quests import Quest
+
+    qmap = {q["id"]: q.get("title") for q in game_data.quests()}
+    offers = []
+    for qid in npc.db.quest_ids or []:
+        q = Quest.objects.filter(db_key=qid).first()
+        if q and q.is_available(char):
+            offers.append({"id": qid, "title": qmap.get(qid, qid)})
+    return JsonResponse({"ok": True, "reply": reply, "offers": offers})
+
+
+@login_required
+def quest_accept(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    try:
+        data = json.loads(request.body or "{}")
+        qid = str(data.get("quest_id"))
+    except Exception:
+        return JsonResponse({"error": "quest_id không hợp lệ."}, status=400)
+    ok, msg = char.accept_quest(qid)
+    return JsonResponse({"ok": ok, "message": msg}, status=200 if ok else 400)

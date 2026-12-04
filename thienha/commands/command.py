@@ -427,6 +427,15 @@ class CmdTalk(Command):
 
         reply = gateway.generate_dialogue(c, target, self.args.strip())
         c.msg(f"{target.name}: {reply}")
+        from typeclasses.quests import Quest
+
+        offers = []
+        for qid in target.db.quest_ids or []:
+            q = Quest.objects.filter(db_key=qid).first()
+            if q and q.is_available(c):
+                offers.append(qid)
+        if offers:
+            c.msg("Có nhiệm vụ: " + ", ".join(offers) + " (dùng 'quest accept <id>')")
 
 
 class CmdAI(Command):

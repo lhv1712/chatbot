@@ -134,6 +134,15 @@
             return `<div class="quest-row"><span>${q.title || q.id}</span><span class="pill ${cls}">${q.status || ''} · ${q.stage}</span></div>`;
           }).join('')
         : '<p class="realm">(không)</p>');
+    document.getElementById('npcs').innerHTML =
+      `<h3>Nhân vật</h3>` + (s.npcs && s.npcs.length
+        ? s.npcs.map(n => `<div class="npc-row">` +
+            `<span class="npc-name">${n.name}</span>` +
+            `<span class="npc-loc">${n.location}</span>` +
+            `<button class="btn tiny" data-talk="${n.id}" ${n.here ? '' : 'disabled'} title="${n.here ? 'Nói chuyện' : 'Hãy tới ' + n.location}">Nói</button>` +
+            ((n.quests && n.quests.length) ? `<button class="btn tiny primary" data-accept="${n.quests[0].id}" title="${n.quests[0].title}">Nhận</button>` : '') +
+          `</div>`).join('')
+        : '<p class="realm">(không)</p>');
     aiBtn.textContent = 'AI local: ' + (s.ai_local_ready ? 'sẵn sàng' : 'không sẵn sàng');
     aiBtn.classList.toggle('ready', !!s.ai_local_ready);
     aiBtn.classList.toggle('bad', !s.ai_local_ready);
@@ -150,6 +159,25 @@
     else { send('ai status'); }
   });
   document.getElementById('local-model-file').addEventListener('change', uploadLocalModel);
+  document.getElementById('npcs').addEventListener('click', async (ev) => {
+    const talkBtn = ev.target.closest('[data-talk]');
+    const acceptBtn = ev.target.closest('[data-accept]');
+    try {
+      if (talkBtn) {
+        const r = await fetch('/game/api/talk', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ npc_id: parseInt(talkBtn.dataset.talk) }) });
+        let d = {}; try { d = await r.json(); } catch (e) {}
+        if (!r.ok) { append('Lỗi: ' + (d.error || r.status)); return; }
+        if (d.reply) append(d.reply);
+        if (d.offers && d.offers.length) append('Có nhiệm vụ: ' + d.offers.map(o => o.title).join(', '));
+        refresh();
+      } else if (acceptBtn) {
+        const r = await fetch('/game/api/quest/accept', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ quest_id: acceptBtn.dataset.accept }) });
+        let d = {}; try { d = await r.json(); } catch (e) {}
+        append(d.message || ('Lỗi ' + r.status));
+        refresh();
+      }
+    } catch (e) { append('Lỗi: ' + e); }
+  });
   document.getElementById('narrative').addEventListener('click', () => send('narrative'));
 
   let attrPoints = 5;

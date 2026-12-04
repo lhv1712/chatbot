@@ -17,6 +17,8 @@ from .views import (
     game_state,
     guest_login,
     guest_play,
+    quest_accept,
+    talk,
 )
 
 urlpatterns = [
@@ -32,6 +34,8 @@ urlpatterns = [
     path("game/api/ai/config", ai_config, name="game-ai-config"),
     path("game/api/ai/models", ai_models, name="game-ai-models"),
     path("game/api/ai/local_model", ai_local_model, name="game-ai-local-model"),
+    path("game/api/talk", talk, name="game-talk"),
+    path("game/api/quest/accept", quest_accept, name="game-quest-accept"),
 ]
 
 urlpatterns = urlpatterns + evennia_website_urlpatterns

@@ -222,6 +222,18 @@ body {
   padding: 6px 0;
   border-bottom: 1px solid rgba(255, 255, 255, .04);
 }
+.npc-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 6px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, .04);
+}
+.npc-name { color: var(--fg); font-size: 13px; }
+.npc-loc { color: var(--muted); font-size: 11px; }
+.btn.tiny { padding: 3px 8px; font-size: 11px; }
+.btn.tiny:disabled { opacity: .5; cursor: not-allowed; }
 .pill {
   padding: 1px 8px;
   border-radius: 999px;

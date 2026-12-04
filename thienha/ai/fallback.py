@@ -4,7 +4,11 @@ import random
 
 
 def dialogue(npc, text):
-    greeting = (npc.db.dialogue or {}).get("greeting", "...")
+    data = npc.db.dialogue or {}
+    greeting = data.get("greeting", "...")
+    topics = data.get("topics") or []
+    if topics:
+        return greeting + " " + random.choice(topics).get("text", "")
     return greeting
 
 
