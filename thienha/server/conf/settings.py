@@ -65,6 +65,18 @@ AUTH_PASSWORD_VALIDATORS = []
 ######################################################################
 WEBSOCKET_CLIENT_URL = "ws://127.0.0.1:4002"
 
+######################################################################
+# File upload limits for local model (.gguf) uploads
+######################################################################
+# Default DATA_UPLOAD_MAX_MEMORY_SIZE is 2.5 MiB, which rejects any
+# request body larger than that with a 400 before the view runs. Local
+# .gguf models are 1–2 GB, so disable the limit entirely.
+DATA_UPLOAD_MAX_MEMORY_SIZE = None
+# FILE_UPLOAD_MAX_MEMORY_SIZE = 0 forces all uploads to temporary files
+# on disk (avoids TypeError comparing int <= None in MemoryFileUploadHandler).
+FILE_UPLOAD_MAX_MEMORY_SIZE = 0
+FILE_UPLOAD_MAX_NUMBER_FILES = 1000
+
 
 ######################################################################
 # Settings given in secret_settings.py override those in this file.

@@ -1,6 +1,8 @@
 """P07 web views: SPA + read-only state API + character creation."""
 
 import json
+import logging
+import os
 
 from django.conf import settings
 from django.contrib.auth import login
@@ -20,6 +22,8 @@ from typeclasses.rooms import Room
 from typeclasses.worldstate import get_world_state
 
 GUEST_BACKEND = "evennia.web.utils.backends.CaseInsensitiveModelBackend"
+
+logger = logging.getLogger(__name__)
 
 
 def _plain(obj):
@@ -567,11 +571,16 @@ def ai_local_model(request):
     if not name.lower().endswith(".gguf"):
         return JsonResponse({"error": "Chỉ chấp nhận file .gguf."}, status=400)
 
-    llama.MODELS.mkdir(parents=True, exist_ok=True)
-    dest = llama.MODELS / name
-    with open(dest, "wb") as out:
-        for chunk in f.chunks():
-            out.write(chunk)
+    try:
+        llama.MODELS.mkdir(parents=True, exist_ok=True)
+        dest = llama.MODELS / name
+        with open(dest, "wb") as out:
+            for chunk in f.chunks():
+                out.write(chunk)
+        logger.info("Model uploaded: %s (%.1f MB)", dest, f.size / 1024 / 1024)
+    except Exception as e:
+        logger.exception("Failed to save uploaded model %s", name)
+        return JsonResponse({"error": f"Không lưu được file: {e}"}, status=500)
 
     cfg = llama.load()
     cfg["model"] = str(dest)
@@ -584,6 +593,7 @@ def ai_local_model(request):
         started = True
     except Exception as e:
         error = str(e)
+        logger.exception("Failed to start llama for model %s", dest)
 
     return JsonResponse(
         {"ok": True, "model": str(dest), "started": started, "error": error, "ready": llama.is_ready()}

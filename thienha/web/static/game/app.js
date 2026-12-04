@@ -319,7 +319,12 @@
       append('Đã tải model. Llama ' + (data.started ? 'đã khởi động.' : ('lỗi: ' + (data.error || 'không chạy được'))));
       loadLlama();
       setTimeout(refresh, 1500);
-    } catch (err) { append('Lỗi: ' + err); }
+    } catch (err) {
+      const msg = err instanceof TypeError && err.message === 'Failed to fetch'
+        ? 'Không kết nối được server (máy chủ chưa chạy hoặc bị tường lửa/antivirus chặn).'
+        : 'Lỗi: ' + err;
+      append(msg);
+    }
   }
 
   async function startLlama() {
@@ -381,7 +386,12 @@
       append(d.started ? 'Llama đã khởi động.' : ('Lỗi: ' + (d.error || 'không chạy được')));
       loadLlama();
       setTimeout(refresh, 1500);
-    } catch (err) { append('Lỗi: ' + err); }
+    } catch (err) {
+      const msg = err instanceof TypeError && err.message === 'Failed to fetch'
+        ? 'Không kết nối được server (máy chủ chưa chạy hoặc bị tường lửa/antivirus chặn).'
+        : 'Lỗi: ' + err;
+      append(msg);
+    }
   }
 
   function fillSelect(sel, items, selected) {
