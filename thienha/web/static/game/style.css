@@ -133,6 +133,7 @@ body {
   gap: 16px;
   padding: 16px;
   min-height: 0;
+  overflow: hidden;
 }
 .panel {
   background: linear-gradient(180deg, var(--ink-800), var(--ink-900));
@@ -178,7 +179,7 @@ body {
 .input input { flex: 1; }
 
 /* ---------- Side cards ---------- */
-.side { overflow: auto; display: flex; flex-direction: column; gap: 12px; }
+.side { overflow: auto; display: flex; flex-direction: column; gap: 12px; min-height: 0; }
 .side .panel { margin: 0; }
 
 .card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }

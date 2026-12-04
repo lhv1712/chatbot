@@ -101,6 +101,7 @@ def game_state(request):
     world_map = {loc["id"]: loc.get("name") for loc in game_data.world().get("locations", [])}
     item_map = {it["id"]: it for it in game_data.items()}
     quest_map = {q["id"]: q.get("title") for q in game_data.quests()}
+    npc_name_map = {n["id"]: n.get("name") for n in game_data.npcs()}
     from ai.client import AIClient
 
     local_ready = AIClient(getattr(settings, "AI_BASE_URL", "http://127.0.0.1:8080")).available()
@@ -144,7 +145,7 @@ def game_state(request):
         npcs.append(
             {
                 "id": npc.id,
-                "name": npc.name,
+                "name": npc_name_map.get(npc.key) or npc.name,
                 "location": world_map.get(loc_key) or (npc.location.name if npc.location else "?"),
                 "here": here,
                 "quests": offers,
