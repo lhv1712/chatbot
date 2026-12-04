@@ -130,6 +130,7 @@ body {
   flex: 1;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 360px;
+  grid-template-rows: 1fr;
   gap: 16px;
   padding: 16px;
   min-height: 0;
@@ -162,9 +163,10 @@ body {
 }
 
 /* ---------- Story ---------- */
-.story { display: flex; flex-direction: column; min-height: 0; }
+.story { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
 .log {
   flex: 1;
+  min-height: 0;
   overflow: auto;
   white-space: normal;
   line-height: 1.6;
