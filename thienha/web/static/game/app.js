@@ -158,7 +158,7 @@
 
   function send(text) {
     if (!text.trim()) return;
-    if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(['cmd', [text], {}]));
+    if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(['text', [text], {}]));
     else append('(chưa kết nối)');
   }
 
