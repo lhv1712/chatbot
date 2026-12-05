@@ -11,21 +11,27 @@
       "name": "Chém cơ bản",
       "type": "melee",
       "power": 1.0,
-      "cost": 0
+      "cost": 0,
+      "resource": null,
+      "cooldown": 0
     },
     {
       "id": "ban-cung",
       "name": "Bắn cung",
       "type": "ranged",
       "power": 0.8,
-      "cost": 0
+      "cost": 5,
+      "resource": "mana",
+      "cooldown": 1
     },
     {
       "id": "ho-chi",
       "name": "Hô chi",
       "type": "support",
       "power": 0.0,
-      "cost": 10
+      "cost": 10,
+      "resource": "mana",
+      "cooldown": 3
     }
   ]
 }

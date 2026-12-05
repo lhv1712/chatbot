@@ -33,6 +33,7 @@ models/
 dist/
 release/
 build/
+installer/Output/
 
 # Env
 .env

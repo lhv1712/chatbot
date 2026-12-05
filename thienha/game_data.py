@@ -60,3 +60,15 @@ def timeline():
 
 def player():
     return _load("player.json")
+
+
+def recipes():
+    return _load("recipes.json")
+
+
+def loot():
+    return _load("loot.json")
+
+
+def daily():
+    return _load("daily.json")

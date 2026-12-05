@@ -1,6 +1,6 @@
 ; Portable, no registry, optional install dir.
 #define MyAppName "Thien Ha Kieu Hung"
-#define MyAppVersion "0.1.0"
+#define MyAppVersion "0.2.0"
 #define MyAppPublisher "Thien Ha Kieu Hung"
 #define MyAppExeName "ThienHaKieuHung.exe"
 
@@ -13,7 +13,6 @@ DefaultGroupName=Thien Ha Kieu Hung
 DisableDirPage=no
 PrivilegesRequired=lowest
 Uninstallable=no
-CreateUninstall=no
 ChangesAssociations=no
 OutputDir=Output
 OutputBaseFilename=ThienHaKieuHung-Setup

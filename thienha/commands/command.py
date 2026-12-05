@@ -446,11 +446,12 @@ class CmdTalk(Command):
         c.msg(f"{target.name}: {reply}")
         from typeclasses.quests import Quest
 
+        qmap = {q["id"]: q.get("title") for q in game_data.quests()}
         offers = []
         for qid in target.db.quest_ids or []:
             q = Quest.objects.filter(db_key=qid).first()
             if q and q.is_available(c):
-                offers.append(qid)
+                offers.append(f"{qmap.get(qid, qid)} ({qid})")
         if offers:
             c.msg("Có nhiệm vụ: " + ", ".join(offers) + " (dùng 'quest accept <id>')")
 
@@ -485,3 +486,95 @@ class CmdNarrative(Command):
         from ai import gateway
 
         self.caller.msg(gateway.generate_narrative(self.caller))
+
+
+# ---------------------------------------------------------------------
+# v0.2.0 gameplay commands
+# ---------------------------------------------------------------------
+
+
+class CmdCultivate(Command):
+    """Tu luyện: cultivate."""
+
+    def func(self):
+        self.caller.msg(self.caller.cultivate())
+
+
+class CmdBreakthrough(Command):
+    """Đột phá cảnh giới: breakthrough."""
+
+    def func(self):
+        ok, msg = self.caller.breakthrough()
+        self.caller.msg(msg)
+
+
+class CmdShop(Command):
+    """Xem cửa hàng NPC: shop."""
+
+    def func(self):
+        c = self.caller
+        if not c.location:
+            c.msg("Bạn không ở trong phòng.")
+            return
+        npc = None
+        for o in c.location.contents_get(exclude=c):
+            if getattr(o, "db", None) and o.db.is_npc:
+                npc = o
+                break
+        if not npc:
+            c.msg("Không có NPC bán hàng ở đây.")
+            return
+        from typeclasses.items import Item
+
+        items = Item.objects.all()
+        c.msg(f"Cửa hàng của {npc.name}:")
+        for it in items:
+            c.msg(f"  {it.db_key} — {it.db.price or 0} vàng (buy {it.db_key})")
+
+
+class CmdReputation(Command):
+    """Xem danh vọng: reputation | reputation <faction_id>."""
+
+    def func(self):
+        c = self.caller
+        arg = self.args.strip()
+        if arg:
+            c.msg(f"Danh vọng {arg}: {c.reputation_of(arg)}")
+            return
+        rep = c.reputation
+        if not rep:
+            c.msg("Chưa có danh vọng.")
+            return
+        for fid, val in rep.items():
+            c.msg(f"  {fid}: {val}")
+
+
+class CmdCraft(Command):
+    """Chế tạo: craft | craft <recipe_id>."""
+
+    def func(self):
+        import game_data
+
+        c = self.caller
+        arg = self.args.strip()
+        if not arg:
+            c.msg("Công thức: " + ", ".join(r["id"] for r in game_data.recipes()))
+            return
+        ok, msg = c.craft(arg)
+        c.msg(msg)
+
+
+class CmdDaily(Command):
+    """Quest hằng ngày: daily | daily accept <quest_id>."""
+
+    def func(self):
+        import game_data
+
+        c = self.caller
+        c.refresh_daily()
+        parts = self.args.strip().split(None, 1)
+        if parts and parts[0] == "accept" and len(parts) > 1:
+            ok, msg = c.accept_daily(parts[1])
+            c.msg(msg)
+            return
+        c.msg("Quest hằng ngày: " + ", ".join(d["quest_id"] for d in game_data.daily()))

@@ -1,0 +1,22 @@
+{
+  "*": [
+    {
+      "item_id": "hoa-truong",
+      "chance": 0.5,
+      "qty_min": 1,
+      "qty_max": 1,
+      "gold_min": 5,
+      "gold_max": 20
+    }
+  ],
+  "duong-nguyen-khanh": [
+    {
+      "item_id": "minh-quang-giap",
+      "chance": 0.2,
+      "qty_min": 1,
+      "qty_max": 1,
+      "gold_min": 50,
+      "gold_max": 120
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "che-tao-hoa-truong",
+    "name": "Chế tạo Hỏa Trưởng",
+    "station": "camp",
+    "materials": {
+      "luong-thao-quan-nhu": 2
+    },
+    "result": {
+      "item_id": "hoa-truong",
+      "qty": 1
+    },
+    "gold_cost": 20
+  },
+  {
+    "id": "che-tao-oi-thuong-han-hai",
+    "name": "Chế tạo Đội Thương Hãn Hải",
+    "station": "forge",
+    "materials": {
+      "tien-te-tai-nguyen": 2
+    },
+    "result": {
+      "item_id": "oi-thuong-han-hai",
+      "qty": 1
+    },
+    "gold_cost": 80
+  },
+  {
+    "id": "che-tao-binh-phu",
+    "name": "Chế tạo Binh Phù",
+    "station": "forge",
+    "materials": {
+      "tien-te-tai-nguyen": 4
+    },
+    "result": {
+      "item_id": "binh-phu-ho-phu",
+      "qty": 1
+    },
+    "gold_cost": 150
+  },
+  {
+    "id": "che-tao-minh-quang-giap",
+    "name": "Chế tạo Minh Quang Giáp",
+    "station": "forge",
+    "materials": {
+      "tien-te-tai-nguyen": 3,
+      "luong-thao-quan-nhu": 2
+    },
+    "result": {
+      "item_id": "minh-quang-giap",
+      "qty": 1
+    },
+    "gold_cost": 200
+  }
+]

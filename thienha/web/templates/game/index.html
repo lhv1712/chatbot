@@ -9,7 +9,7 @@
   <title>Thiên Hạ Kiêu Hùng</title>
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#0c0f0d">
-  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=24">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}?v=25">
 </head>
 <body>
   <header class="topbar">
@@ -30,6 +30,10 @@
       <button id="ai-config" class="btn">Cấu hình AI API</button>
       <button id="open-map" class="btn">Bản đồ</button>
       <button id="open-slots" class="btn">Lưu</button>
+      <button id="open-shop" class="btn">Cửa hàng</button>
+      <button id="open-craft" class="btn">Chế tạo</button>
+      <button id="open-reputation" class="btn">Danh vọng</button>
+      <button id="open-daily" class="btn">Hằng ngày</button>
       <button id="narrative" class="btn">Mô tả</button>
     </div>
   </header>
@@ -140,10 +144,47 @@
     </div>
   </div>
 
+  <div id="shop-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><h3>Cửa hàng</h3></div>
+      <p class="realm">Vàng: <b class="gold-line" id="shop-gold">0</b></p>
+      <div id="shop-list" class="slot-list"></div>
+      <p id="shop-error" class="modal-error hidden" role="alert"></p>
+      <div class="modal-actions"><button id="shop-close" class="btn" type="button">Đóng</button></div>
+    </div>
+  </div>
+
+  <div id="craft-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><h3>Chế tạo</h3></div>
+      <p class="realm">Vàng: <b class="gold-line" id="craft-gold">0</b></p>
+      <div id="craft-list" class="slot-list"></div>
+      <p id="craft-error" class="modal-error hidden" role="alert"></p>
+      <div class="modal-actions"><button id="craft-close" class="btn" type="button">Đóng</button></div>
+    </div>
+  </div>
+
+  <div id="reputation-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><h3>Danh vọng</h3></div>
+      <div id="reputation-list" class="slot-list"></div>
+      <div class="modal-actions"><button id="reputation-close" class="btn" type="button">Đóng</button></div>
+    </div>
+  </div>
+
+  <div id="daily-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><h3>Quest hằng ngày</h3></div>
+      <div id="daily-list" class="slot-list"></div>
+      <p id="daily-error" class="modal-error hidden" role="alert"></p>
+      <div class="modal-actions"><button id="daily-close" class="btn" type="button">Đóng</button></div>
+    </div>
+  </div>
+
   <script>
     window.wsurl = "{{ websocket_url|default:'' }}";
     window.csessid = "{{ browser_sessid|default:'' }}";
   </script>
-  <script src="{% static 'game/app.js' %}?v=24"></script>
+  <script src="{% static 'game/app.js' %}?v=25"></script>
 </body>
 </html>

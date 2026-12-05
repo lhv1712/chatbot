@@ -18,10 +18,16 @@ from evennia import default_cmds
 
 from .command import (
     CmdAttack,
+    CmdBreakthrough,
     CmdBuy,
+    CmdCraft,
+    CmdCultivate,
+    CmdDaily,
     CmdEquip,
     CmdInventory,
+    CmdReputation,
     CmdSell,
+    CmdShop,
     CmdSkill,
     CmdStatus,
     CmdUnequip,
@@ -69,6 +75,12 @@ class CharacterCmdSet(default_cmds.CharacterCmdSet):
         self.add(CmdTalk)
         self.add(CmdAI)
         self.add(CmdNarrative)
+        self.add(CmdCultivate)
+        self.add(CmdBreakthrough)
+        self.add(CmdShop)
+        self.add(CmdReputation)
+        self.add(CmdCraft)
+        self.add(CmdDaily)
 
 
 class AccountCmdSet(default_cmds.AccountCmdSet):

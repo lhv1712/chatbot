@@ -172,6 +172,10 @@
 
   function render(s) {
     const pct = s.char.exp_to_next ? Math.min(100, (s.char.exp / s.char.exp_to_next) * 100) : 0;
+    const cpct = s.char.cultivation_max ? Math.min(100, (s.char.cultivation / s.char.cultivation_max) * 100) : 0;
+    const hp = s.char.stats.hp || 0;
+    const mhp = s.char.stats.max_hp || hp || 1;
+    const hpct = Math.min(100, (hp / mhp) * 100);
     document.getElementById('status').innerHTML =
       `<div class="card-head"><span class="char-name">${s.char.name}</span><span class="realm">${s.char.realm}</span></div>` +
       `<div class="expbar"><i style="width:${pct}%"></i></div>` +
@@ -179,6 +183,12 @@
         Object.keys(ATTR_LABELS).map(k => `<div class="stat" title="${ATTR_LABELS[k][1]}"><span>${ATTR_LABELS[k][0]}</span><b>${s.char.stats[k] || 0}</b></div>`).join('') +
       `</div>` +
       `<div class="stat" style="margin-top:6px"><span>Exp</span><b>${s.char.exp}/${s.char.exp_to_next}</b></div>` +
+      `<div class="stat"><span>Tu Vi</span><b>${s.char.cultivation}/${s.char.cultivation_max}</b></div>` +
+      `<div class="expbar"><i style="width:${cpct}%"></i></div>` +
+      `<div class="stat"><span>Sinh Lực</span><b>${hp}/${mhp}</b></div>` +
+      `<div class="expbar"><i style="width:${hpct}%;background:linear-gradient(90deg,#7d2c2c,#d65a5a)"></i></div>` +
+      `<div class="stat"><span>Mana</span><b>${s.char.mana}/${s.char.max_mana}</b></div>` +
+      `<div style="margin-top:8px;display:flex;gap:6px"><button class="btn tiny" id="btn-cultivate">Tu luyện</button><button class="btn tiny primary" id="btn-breakthrough">Đột phá</button></div>` +
       `<div class="stat"><span>Vàng</span><b class="gold-line">${s.char.gold}</b></div>`;
 
     document.getElementById('map').innerHTML =
@@ -616,8 +626,94 @@
     } catch (e) { append('Lỗi: ' + e); }
   }
 
-  const COMMANDS = ['look','status','inventory','map','quest','quest accept','quest abandon','equip','unequip','use','sell','buy','attack','skill','talk','narrative','ai','world time','world advance','world log','help'];
-  const CMD_WORDS = new Set(['look','l','status','inventory','inv','map','quest','equip','unequip','use','sell','buy','attack','skill','talk','narrative','ai','world','help','go','north','south','east','west','northeast','northwest','southeast','southwest','n','s','e','w','ne','nw','se','sw']);
+  async function openShop() {
+    try {
+      const d = await fetch('/game/api/shop', { credentials: 'include' }).then(r => r.json());
+      document.getElementById('shop-gold').textContent = d.gold || 0;
+      document.getElementById('shop-list').innerHTML = (d.items || []).map(it =>
+        `<div class="slot-row"><span>${it.name} — ${it.price} vàng</span>` +
+        `<button class="btn tiny" data-buy="${it.id}">Mua</button></div>`).join('') || '<p class="realm">(trống)</p>';
+      const err = document.getElementById('shop-error'); if (err) err.classList.add('hidden');
+      document.getElementById('shop-modal').classList.remove('hidden');
+    } catch (e) { append('Lỗi: ' + e); }
+  }
+
+  async function doBuy(itemId) {
+    const err = document.getElementById('shop-error');
+    if (err) err.classList.add('hidden');
+    try {
+      const r = await fetch('/game/api/shop', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ item_id: itemId }) });
+      let d = {}; try { d = await r.json(); } catch (e) {}
+      if (!r.ok || !d.ok) { if (err) { err.textContent = d.message || ('Lỗi ' + r.status); err.classList.remove('hidden'); } return; }
+      append(d.message || 'Đã mua.'); openShop(); refresh();
+    } catch (e) { if (err) { err.textContent = 'Lỗi: ' + e; err.classList.remove('hidden'); } }
+  }
+
+  async function openCraft() {
+    try {
+      const d = await fetch('/game/api/craft', { credentials: 'include' }).then(r => r.json());
+      document.getElementById('craft-gold').textContent = d.gold || 0;
+      const mats = d.materials || {};
+      const matStr = Object.keys(mats).length ? Object.entries(mats).map(([k, v]) => `${k} x${v}`).join(', ') : '(trống)';
+      document.getElementById('craft-list').innerHTML =
+        `<p class="realm">Nguyên liệu: ${matStr}</p>` +
+        ((d.recipes || []).map(r =>
+          `<div class="slot-row"><span>${r.name} — ${r.gold_cost} vàng</span>` +
+          `<button class="btn tiny" data-craft="${r.id}">Chế</button></div>`).join('') || '<p class="realm">(không có công thức)</p>');
+      const err = document.getElementById('craft-error'); if (err) err.classList.add('hidden');
+      document.getElementById('craft-modal').classList.remove('hidden');
+    } catch (e) { append('Lỗi: ' + e); }
+  }
+
+  async function doCraft(recipeId) {
+    const err = document.getElementById('craft-error');
+    if (err) err.classList.add('hidden');
+    try {
+      const r = await fetch('/game/api/craft', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ recipe_id: recipeId }) });
+      let d = {}; try { d = await r.json(); } catch (e) {}
+      if (!r.ok || !d.ok) { if (err) { err.textContent = d.message || ('Lỗi ' + r.status); err.classList.remove('hidden'); } return; }
+      append(d.message || 'Đã chế tạo.'); openCraft(); refresh();
+    } catch (e) { if (err) { err.textContent = 'Lỗi: ' + e; err.classList.remove('hidden'); } }
+  }
+
+  async function openReputation() {
+    try {
+      const d = await fetch('/game/api/reputation', { credentials: 'include' }).then(r => r.json());
+      document.getElementById('reputation-list').innerHTML =
+        (d.reputation || []).map(x =>
+          `<div class="slot-row"><span>${x.name}</span><b class="${x.value >= 0 ? 'gold-line' : ''}">${x.value}</b></div>`).join('') || '<p class="realm">(chưa có)</p>';
+      document.getElementById('reputation-modal').classList.remove('hidden');
+    } catch (e) { append('Lỗi: ' + e); }
+  }
+
+  async function openDaily() {
+    try {
+      const d = await fetch('/game/api/daily', { credentials: 'include' }).then(r => r.json());
+      document.getElementById('daily-list').innerHTML =
+        (d.daily || []).map(q =>
+          `<div class="slot-row"><span>${q.title}</span>` +
+          (q.status === 'active' ? '<span class="pill gold">đang làm</span>' :
+            q.status === 'completed' ? '<span class="pill ok">hoàn thành</span>' :
+              `<button class="btn tiny primary" data-daily="${q.id}">Nhận</button>`) +
+          `</div>`).join('') || '<p class="realm">(không có)</p>';
+      const err = document.getElementById('daily-error'); if (err) err.classList.add('hidden');
+      document.getElementById('daily-modal').classList.remove('hidden');
+    } catch (e) { append('Lỗi: ' + e); }
+  }
+
+  async function acceptDaily(qid) {
+    const err = document.getElementById('daily-error');
+    if (err) err.classList.add('hidden');
+    try {
+      const r = await fetch('/game/api/daily', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify({ quest_id: qid }) });
+      let d = {}; try { d = await r.json(); } catch (e) {}
+      if (!r.ok || !d.ok) { if (err) { err.textContent = d.message || ('Lỗi ' + r.status); err.classList.remove('hidden'); } return; }
+      append(d.message || 'Đã nhận.'); openDaily(); refresh();
+    } catch (e) { if (err) { err.textContent = 'Lỗi: ' + e; err.classList.remove('hidden'); } }
+  }
+
+  const COMMANDS = ['look','status','inventory','map','quest','quest accept','quest abandon','equip','unequip','use','sell','buy','attack','skill','talk','narrative','ai','world time','world advance','world log','help','cultivate','breakthrough','shop','reputation','craft','daily'];
+  const CMD_WORDS = new Set(['look','l','status','inventory','inv','map','quest','equip','unequip','use','sell','buy','attack','skill','talk','narrative','ai','world','help','cultivate','breakthrough','shop','reputation','craft','daily','go','north','south','east','west','northeast','northwest','southeast','southwest','n','s','e','w','ne','nw','se','sw']);
   document.getElementById('cmd-list').innerHTML = COMMANDS.map(c => `<option value="${c}">`).join('');
   let cmdHistory = [];
   try { cmdHistory = JSON.parse(localStorage.getItem('cmd-history') || '[]'); } catch (e) { cmdHistory = []; }
@@ -701,6 +797,26 @@
   document.getElementById('map-list').addEventListener('click', (e) => { const b = e.target.closest('[data-room]'); if (b && !b.disabled) travelTo(b.dataset.room); });
 
   document.getElementById('open-slots').addEventListener('click', openSlots);
+
+  document.getElementById('open-shop').addEventListener('click', openShop);
+  document.getElementById('shop-close').addEventListener('click', () => document.getElementById('shop-modal').classList.add('hidden'));
+  document.getElementById('shop-list').addEventListener('click', (e) => { const b = e.target.closest('[data-buy]'); if (b) doBuy(b.dataset.buy); });
+
+  document.getElementById('open-craft').addEventListener('click', openCraft);
+  document.getElementById('craft-close').addEventListener('click', () => document.getElementById('craft-modal').classList.add('hidden'));
+  document.getElementById('craft-list').addEventListener('click', (e) => { const b = e.target.closest('[data-craft]'); if (b) doCraft(b.dataset.craft); });
+
+  document.getElementById('open-reputation').addEventListener('click', openReputation);
+  document.getElementById('reputation-close').addEventListener('click', () => document.getElementById('reputation-modal').classList.add('hidden'));
+
+  document.getElementById('open-daily').addEventListener('click', openDaily);
+  document.getElementById('daily-close').addEventListener('click', () => document.getElementById('daily-modal').classList.add('hidden'));
+  document.getElementById('daily-list').addEventListener('click', (e) => { const b = e.target.closest('[data-daily]'); if (b) acceptDaily(b.dataset.daily); });
+
+  document.getElementById('status').addEventListener('click', (e) => {
+    if (e.target.closest('#btn-cultivate')) send('cultivate');
+    else if (e.target.closest('#btn-breakthrough')) send('breakthrough');
+  });
   document.getElementById('slots-close').addEventListener('click', () => document.getElementById('slots-modal').classList.add('hidden'));
   document.getElementById('slot-save').addEventListener('click', saveSlot);
   document.getElementById('char-delete').addEventListener('click', deleteChar);

@@ -49,6 +49,23 @@ def _has_model():
         return False
 
 
+def _daily_state(char):
+    qmap = {q["id"]: q.get("title") for q in game_data.quests()}
+    quests = char.db.quests or {}
+    out = []
+    for d in game_data.daily():
+        qid = d.get("quest_id")
+        state = quests.get(qid) or {}
+        out.append(
+            {
+                "id": qid,
+                "title": qmap.get(qid, qid),
+                "status": state.get("status", "available"),
+            }
+        )
+    return out
+
+
 def _ensure_puppet_lock(char, account):
     """Grant the account permission to puppet its character."""
     try:
@@ -188,6 +205,10 @@ def game_state(request):
                 "exp_to_next": char.exp_to_next(),
                 "gold": char.gold,
                 "stats": stats,
+                "cultivation": char.cultivation,
+                "cultivation_max": char.cultivation_max(),
+                "mana": char.mana,
+                "max_mana": char.max_mana,
             },
             "room": {
                 "key": char.location.key if char.location else None,
@@ -209,6 +230,10 @@ def game_state(request):
             ],
             "quests": quests,
             "npcs": npcs,
+            "reputation": _plain(char.reputation),
+            "materials": _plain(char.materials),
+            "spawn": char.spawn,
+            "daily": _daily_state(char),
             "ai_enabled": bool(getattr(settings, "AI_ENABLED", False)),
             "ai_local_ready": bool(local_ready),
             "ai_has_model": _has_model(),
@@ -697,6 +722,110 @@ def quest_accept(request):
 
 
 # ----------------------------------------------------------------------
+# v0.2.0 gameplay: shop / craft / reputation / daily
+# ----------------------------------------------------------------------
+
+
+@login_required
+def shop(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+
+    if request.method == "POST":
+        try:
+            data = json.loads(request.body or "{}")
+            item_id = str(data.get("item_id"))
+        except Exception:
+            return JsonResponse({"error": "dữ liệu không hợp lệ."}, status=400)
+        item = Item.objects.filter(db_key=item_id).first()
+        if not item:
+            return JsonResponse({"ok": False, "message": "Không có item này."}, status=404)
+        price = int(item.db.price or 0)
+        if char.gold < price:
+            return JsonResponse({"ok": False, "message": "Không đủ vàng."}, status=400)
+        char.db.gold = char.gold - price
+        char.add_item(item_id)
+        return JsonResponse({"ok": True, "message": f"Đã mua {item_id} với {price} vàng."})
+
+    imap = {it["id"]: it for it in game_data.items()}
+    items = [
+        {
+            "id": it.db_key,
+            "name": (imap.get(it.db_key) or {}).get("name", it.db_key),
+            "price": int(it.db.price or 0),
+            "type": it.db.item_type,
+        }
+        for it in Item.objects.all()
+    ]
+    return JsonResponse({"items": items, "gold": char.gold})
+
+
+@login_required
+def craft(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+
+    if request.method == "POST":
+        try:
+            data = json.loads(request.body or "{}")
+            recipe_id = str(data.get("recipe_id"))
+        except Exception:
+            return JsonResponse({"error": "dữ liệu không hợp lệ."}, status=400)
+        ok, msg = char.craft(recipe_id)
+        return JsonResponse({"ok": ok, "message": msg}, status=200 if ok else 400)
+
+    return JsonResponse(
+        {
+            "recipes": _plain(game_data.recipes()),
+            "materials": _plain(char.materials),
+            "gold": char.gold,
+        }
+    )
+
+
+@login_required
+def reputation(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+    fmap = {f["id"]: f.get("name", f["id"]) for f in game_data.factions()}
+    rep = char.reputation
+    return JsonResponse(
+        {
+            "reputation": [
+                {"id": fid, "name": fmap.get(fid, fid), "value": val}
+                for fid, val in rep.items()
+            ]
+        }
+    )
+
+
+@login_required
+def daily(request):
+    account = request.user
+    char = _active_char(account)
+    if not char:
+        return JsonResponse({"error": "no character"}, status=400)
+
+    if request.method == "POST":
+        try:
+            data = json.loads(request.body or "{}")
+            qid = str(data.get("quest_id"))
+        except Exception:
+            return JsonResponse({"error": "dữ liệu không hợp lệ."}, status=400)
+        ok, msg = char.accept_daily(qid)
+        return JsonResponse({"ok": ok, "message": msg}, status=200 if ok else 400)
+
+    char.refresh_daily()
+    return JsonResponse({"daily": _daily_state(char)})
+
+
+# ----------------------------------------------------------------------
 # Inventory interaction
 # ----------------------------------------------------------------------
 
@@ -1010,7 +1139,7 @@ def story_director(request):
 # ----------------------------------------------------------------------
 
 _SW_JS = """
-const CACHE = 'thienha-v2';
+const CACHE = 'thienha-v3';
 const SHELL = ['/game/', '/static/game/style.css', '/static/game/app.js'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
