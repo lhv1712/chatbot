@@ -25,6 +25,8 @@ GUEST_BACKEND = "evennia.web.utils.backends.CaseInsensitiveModelBackend"
 
 logger = logging.getLogger(__name__)
 
+from ai import gateway  # noqa: E402
+
 
 def _plain(obj):
     """Recursively convert Evennia SaverList/SaverDict to plain list/dict."""
@@ -348,6 +350,22 @@ def game_create(request):
         state.db.world_events = events
 
     return JsonResponse({"ok": True, "char_id": char.id, "name": name})
+
+
+@login_required
+def ai_custom_origin(request):
+    """Xử lý mô tả xuất thân custom bằng AI, trả về bonus stats."""
+    if request.method != "POST":
+        return JsonResponse({"error": "Chỉ hỗ trợ POST."}, status=405)
+    try:
+        data = json.loads(request.body or "{}")
+        description = (data.get("description") or "").strip()
+    except Exception:
+        return JsonResponse({"error": "JSON không hợp lệ."}, status=400)
+    if not description:
+        return JsonResponse({"error": "Vui lòng nhập mô tả xuất thân."}, status=400)
+    result = gateway.process_custom_origin(description)
+    return JsonResponse(result)
 
 
 @login_required

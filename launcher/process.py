@@ -1,15 +1,26 @@
 """Process manager for Evennia + llama.cpp."""
 import subprocess
+from pathlib import Path
 
 from . import paths
 
 
 def start_llama(cfg):
-    llama = paths.LLAMA if paths.LLAMA.exists() else (paths.LLAMA_DIR / "llama-server.exe")
-    if not llama.exists():
-        raise FileNotFoundError(str(llama))
+    llama_dir = cfg.get("llama_dir") or ""
+    candidates = []
+    if llama_dir:
+        candidates.append(Path(llama_dir) / "llama-server.exe")
+    candidates.append(paths.LLAMA)
+    candidates.append(paths.LLAMA_DIR / "llama-server.exe")
+    llama = None
+    for c in candidates:
+        if c.exists():
+            llama = c
+            break
+    if not llama:
+        raise FileNotFoundError("llama-server.exe (chưa chọn thư mục runtime/llama)")
     model = cfg.get("model") or cfg.get("model_path") or ""
-    if not model or not paths.Path(model).exists():
+    if not model or not Path(model).exists():
         raise FileNotFoundError(model)
     args = [
         str(llama),
@@ -29,7 +40,7 @@ def start_llama(cfg):
     if cfg.get("threads"):
         args += ["--threads", str(cfg["threads"])]
     lora = cfg.get("lora")
-    if lora and paths.Path(lora).exists():
+    if lora and Path(lora).exists():
         args += ["--lora", lora]
     flags = 0
     if hasattr(subprocess, "CREATE_NO_WINDOW"):

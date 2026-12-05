@@ -28,6 +28,7 @@ class Launcher(QtWidgets.QWidget):
         btns = QtWidgets.QHBoxLayout()
         for name, slot in [
             ("Start", self.start),
+            ("Chọn llama", self.choose_llama),
             ("Stop", self.stop),
             ("Open Game", self.open_game),
             ("Backup", self.do_backup),
@@ -46,6 +47,24 @@ class Launcher(QtWidgets.QWidget):
 
     def log_line(self, text):
         self.log.appendPlainText(text)
+
+    def choose_llama(self):
+        from pathlib import Path
+
+        llama_dir = QtWidgets.QFileDialog.getExistingDirectory(
+            self, "Chọn thư mục chứa llama-server.exe", str(paths.LLAMA_DIR)
+        )
+        if not llama_dir:
+            return
+        exe = Path(llama_dir) / "llama-server.exe"
+        if not exe.exists():
+            self.log_line(f"llama: không thấy llama-server.exe trong {llama_dir}")
+            self.status.setText("Chọn llama thất bại")
+            return
+        self.cfg["llama_dir"] = llama_dir
+        config.save(self.cfg)
+        self.log_line(f"llama thư mục: {llama_dir}")
+        self.status.setText("Đã chọn thư mục llama")
 
     def start(self):
         self.cfg["model"] = str(paths.MODELS / self.model.currentText()) if self.model.currentText() else ""

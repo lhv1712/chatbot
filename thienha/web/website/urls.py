@@ -6,6 +6,7 @@ from evennia.web.website.urls import urlpatterns as evennia_website_urlpatterns
 
 from .views import (
     ai_config,
+    ai_custom_origin,
     ai_local_model,
     ai_models,
     ai_start,
@@ -51,6 +52,7 @@ urlpatterns = [
     path("game/api/export", game_export, name="game-export"),
     path("game/api/import", game_import, name="game-import"),
     path("game/api/ai/config", ai_config, name="game-ai-config"),
+    path("game/api/ai/custom-origin", ai_custom_origin, name="game-ai-custom-origin"),
     path("game/api/ai/models", ai_models, name="game-ai-models"),
     path("game/api/ai/local_model", ai_local_model, name="game-ai-local-model"),
     path("game/api/ai/start", ai_start, name="game-ai-start"),

@@ -243,6 +243,10 @@
       document.getElementById('char-select').innerHTML = data.characters.map(c =>
         `<option value="${c.id}" ${c.active ? 'selected' : ''}>${c.name}</option>`).join('');
       document.getElementById('c-origin').innerHTML = origins.map(o => `<option value="${o.id}">${o.name}</option>`).join('');
+      const descEl = document.getElementById('c-origin-desc');
+      if (descEl) {
+        descEl.style.display = 'block';
+      }
       updatePoints();
     } catch (e) {}
   }
@@ -263,16 +267,41 @@
     const errEl = document.getElementById('c-error');
     const showErr = (msg) => { if (errEl) { errEl.textContent = msg; errEl.classList.remove('hidden'); } append('Lỗi: ' + msg); };
     if (errEl) errEl.classList.add('hidden');
+    const name = document.getElementById('c-name').value;
+    const origin = document.getElementById('c-origin').value;
+    const descEl = document.getElementById('c-origin-desc');
+    const desc = (descEl && descEl.style.display !== 'none') ? (descEl.value || '').trim() : '';
+
+    let attrs = {
+      atk: parseInt(document.getElementById('c-atk').value)||0,
+      def: parseInt(document.getElementById('c-def').value)||0,
+      speed: parseInt(document.getElementById('c-spd').value)||0,
+      intelligence: parseInt(document.getElementById('c-int').value)||0,
+      leadership: parseInt(document.getElementById('c-ldr').value)||0
+    };
+
+    // Nếu chọn xuất thân custom, gọi AI xử lý mô tả thành bonus stats
+    if (origin === '__custom__') {
+      if (!desc) { showErr('Vui lòng nhập mô tả xuất thân.'); return; }
+      try {
+        const r = await fetch('/game/api/ai/custom-origin', {
+          method: 'POST', credentials: 'include',
+          headers: {'Content-Type': 'application/json', 'X-CSRFToken': csrfToken()},
+          body: JSON.stringify({ description: desc })
+        });
+        let data = {}; try { data = await r.json(); } catch (e) {}
+        if (!r.ok) { showErr(data.error || ('Lỗi AI ' + r.status)); return; }
+        const bonus = data.bonus || {};
+        const keys = ['atk','def','speed','intelligence','leadership'];
+        keys.forEach(k => { attrs[k] = (attrs[k] || 0) + (parseInt(bonus[k]) || 0); });
+        append('AI đã xử lý xuất thân custom: ' + (data.message || ''));
+      } catch (e) { showErr('Lỗi AI: ' + e); return; }
+    }
+
     const body = {
-      name: document.getElementById('c-name').value,
-      origin: document.getElementById('c-origin').value,
-      attrs: {
-        atk: parseInt(document.getElementById('c-atk').value)||0,
-        def: parseInt(document.getElementById('c-def').value)||0,
-        speed: parseInt(document.getElementById('c-spd').value)||0,
-        intelligence: parseInt(document.getElementById('c-int').value)||0,
-        leadership: parseInt(document.getElementById('c-ldr').value)||0
-      }
+      name: name,
+      origin: origin,
+      attrs: attrs
     };
     try {
       const r = await fetch('/game/api/create', { method:'POST', credentials:'include', headers:{'Content-Type':'application/json','X-CSRFToken':csrfToken()}, body: JSON.stringify(body) });

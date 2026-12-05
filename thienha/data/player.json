@@ -26,6 +26,39 @@
         "speed": 2,
         "atk": 1
       }
+    },
+    {
+      "id": "tu-tu-thien-ha",
+      "name": "Tử Tử Thiên Hạ",
+      "description": "Tuławtulaw, tu vi cao, giỏi tu luyện.",
+      "bonus": {
+        "hp": 15,
+        "intelligence": 1,
+        "leadership": 1
+      }
+    },
+    {
+      "id": "vu-linh-du-kien",
+      "name": "Vũ Linh Du Kiến",
+      "description": "Nhân vật võ linh du kiệt, giỏi martial arts.",
+      "bonus": {
+        "atk": 2,
+        "speed": 2,
+        "def": 1
+      }
+    },
+    {
+      "id": "thien-nhan-co-duyen",
+      "name": "Thiên Nhân Cơ Duyên",
+      "description": "Có thiên phú, gặp duyên tu hành.",
+      "bonus": {
+        "intelligence": 3
+      }
+    },
+    {
+      "id": "__custom__",
+      "name": "Custom (nhập mô tả)",
+      "description": "Viết mô tả xuất thân của bạn, AI sẽ xử lý thành stat bonus."
     }
   ],
   "attribute_points": 5,

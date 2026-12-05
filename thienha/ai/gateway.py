@@ -119,9 +119,33 @@ def generate_event(char):
         return {"title": "Sự kiện", "message": fallback.narrative(char)}
 
 
-def propose_quest(char):
+def process_custom_origin(description):
+    """Xử lý mô tả xuất thân custom bằng AI, trả về bonus stats."""
     if not is_enabled():
-        return None
+        return {"bonus": {}, "message": "AI tắt, dùng mặc định."}
+    try:
+        raw = get_client().complete(
+            prompts.DIALOGUE_SYS,
+            f"Phân tích mô tả xuất thân sau đây và trả về JSON chỉ có các khóa: bonus (object với atk, def, speed, intelligence, leadership, mỗi giá trị là số nguyên 0-5), message (tóm tắt). Mô tả: {description}",
+            max_tokens=200,
+        )
+        data = validate.extract_json(raw) or {}
+        bonus = data.get("bonus") or {}
+        # Clamp các giá trị bonus
+        keys = ["atk", "def", "speed", "intelligence", "leadership"]
+        clean = {}
+        for k in keys:
+            try:
+                v = int(bonus.get(k, 0))
+                clean[k] = max(0, min(5, v))
+            except Exception:
+                clean[k] = 0
+        return {"bonus": clean, "message": data.get("message") or "Đã xử lý xuất thân."}
+    except Exception:
+        return {"bonus": {}, "message": "AI lỗi khi xử lý xuất thân."}
+
+
+def propose_quest(char):
     context = _context(char.location.key if char.location else "")
     try:
         raw = get_client().complete(
