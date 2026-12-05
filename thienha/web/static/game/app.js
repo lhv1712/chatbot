@@ -158,8 +158,10 @@
 
   function send(text) {
     if (!text.trim()) return;
-    if (ws && ws.readyState === WebSocket.OPEN) ws.send(JSON.stringify(['text', [text], {}]));
-    else append('(chưa kết nối)');
+    if (ws && ws.readyState === WebSocket.OPEN) {
+      ws.send(JSON.stringify(['text', [text], {}]));
+      append('Đã nhận lệnh: ' + text);
+    } else append('(chưa kết nối)');
   }
 
   async function refresh() {
