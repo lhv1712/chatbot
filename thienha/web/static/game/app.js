@@ -160,7 +160,7 @@
     if (!text.trim()) return;
     if (ws && ws.readyState === WebSocket.OPEN) {
       ws.send(JSON.stringify(['text', [text], {}]));
-      append('Đã nhận lệnh: ' + text);
+      console.log('[debug] Đã nhận lệnh:', text);
     } else append('(chưa kết nối)');
   }
 
